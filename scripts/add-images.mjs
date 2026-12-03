@@ -52,8 +52,16 @@ const findImage = async url => {
   return ogImage(html, r.url) || bodyImage(html, r.url);
 };
 
+// The article's own photo first; else the same story's other report or YouTube video ("imageFrom").
+const YT = /^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|live\/)|youtu\.be\/)([\w-]{11})(?![\w-])/;
+const photo = async it => {
+  const own = await findImage(it.url).catch(() => null);
+  if (own || !it.imageFrom) return own;
+  const y = YT.exec(it.imageFrom);
+  return y ? `https://i.ytimg.com/vi/${y[1]}/hqdefault.jpg` : findImage(it.imageFrom).catch(() => null);
+};
 const items = news.categories.flatMap(c => c.items).filter(it => !it.image);
-const got = await Promise.all(items.map(it => findImage(it.url).catch(() => null)));
+const got = await Promise.all(items.map(photo));
 let n = 0;
 items.forEach((it, i) => { if (got[i]) { it.image = got[i]; n++; } });
 if (n) writeFileSync(file, JSON.stringify(news, null, 1) + '\n');

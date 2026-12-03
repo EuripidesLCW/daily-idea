@@ -1,6 +1,8 @@
 // Usage: node scripts/add-news.mjs <news.json> [YYYY-MM-DD]
 // news.json: { "categories": [ { "name": "台灣", "items": [ { "title", "summary", "source", "url", "published" (M/D) } ] } ] }
 // Optional per item: "video" — a YouTube url (verbatim from search) of a TV news clip on that same story.
+// Optional per item: "imageFrom" — https url (verbatim from search) of another report or YouTube video on the same story,
+// used for the photo when the article's own site blocks automated requests (e.g. 遊戲大亂鬥).
 // Exactly 3 items across all categories carry "top": true and "why" (one line: why it matters to the reader).
 // Validates and writes data/news/<date>.json, then adds the date to data/news/index.json.
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -37,6 +39,7 @@ for (const c of cats) {
     if (!(a >= -1 && a <= 2)) fail(`${c.name}: 「${it.title}」 published ${it.published} is not within 2 days of ${date} (use M/D, drop stale items)`);
     if (it.top && (typeof it.why !== 'string' || !it.why.trim() || it.why.length > 60 || /[<>\n]/.test(it.why))) fail(`${c.name}: top item needs why (one line, max 60 chars)`);
     if (it.video != null && !YT.test(it.video)) fail(`${c.name}: 「${it.title}」 video must be a YouTube video url from the search result, got ${it.video}`);
+    if (it.imageFrom != null && !/^https:\/\/[^\s"'<>]+$/.test(it.imageFrom)) fail(`${c.name}: 「${it.title}」 imageFrom must be an https url from the search result`);
     if (seen.has(it.url)) fail(`duplicate url ${it.url}`);
     seen.add(it.url);
   }
@@ -69,7 +72,7 @@ for (const c of cats) {
   for (const it of c.items) if ((per[it.source.trim()] = (per[it.source.trim()] || 0) + 1) > 2) fail(`${c.name}: more than 2 items from ${it.source}`);
 }
 
-const out = { date, generated: new Date().toISOString(), categories: cats.map(c => ({ name: c.name.trim(), items: c.items.map(({ title, summary, source, url, published, top, why, video }) => Object.assign({ title, summary, source, url, published }, top ? { top: true, why } : {}, video ? { yt: YT.exec(video)[1] } : {})) })) };
+const out = { date, generated: new Date().toISOString(), categories: cats.map(c => ({ name: c.name.trim(), items: c.items.map(({ title, summary, source, url, published, top, why, video, imageFrom }) => Object.assign({ title, summary, source, url, published }, top ? { top: true, why } : {}, video ? { yt: YT.exec(video)[1] } : {}, imageFrom ? { imageFrom } : {})) })) };
 if (videos.length) out.videos = videos;
 writeFileSync(`data/news/${date}.json`, JSON.stringify(out, null, 1) + '\n');
 
