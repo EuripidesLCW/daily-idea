@@ -1,0 +1,148 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-03T17:04:15.698Z",
+ "categories": [
+  {
+   "name": "台灣",
+   "items": [
+    {
+     "title": "國民黨主席鄭麗文選後首場中常會向支持者鞠躬致歉",
+     "summary": "國民黨在九合一選舉後召開首場中常會，主席鄭麗文公開道歉並表示將通盤檢討，黨內也有人提議徵召韓國瑜等人投入立委補選，仍待中常會討論定案。",
+     "source": "公視新聞網",
+     "url": "https://news.pts.org.tw/article/838272",
+     "published": "12/2"
+    },
+    {
+     "title": "雲林縣長選舉票數差距極小，選舉人名冊與用餘票一度遺失",
+     "summary": "雲林縣長選舉兩位候選人得票僅差173票，斗六市選務單位卻出現選票用餘票與選舉人名冊遺失狀況，其中2袋用餘票已尋回，預計12月7日驗票。",
+     "source": "公視新聞網",
+     "url": "https://news.pts.org.tw/article/838528",
+     "published": "12/3"
+    },
+    {
+     "title": "林森北路砍人案：因線上遊戲糾紛約見，30歲男子不治",
+     "summary": "台北市中山區林森北路昨晚發生街頭砍人案，兩名男子疑因線上遊戲糾紛相約見面，被砍傷的顏姓男子今天下午不治，檢方改以殺人罪嫌聲請羈押禁見。",
+     "source": "聯合新聞網",
+     "url": "https://udn.com/news/story/7315/9914574",
+     "published": "12/3"
+    }
+   ]
+  },
+  {
+   "name": "國際",
+   "items": [
+    {
+     "title": "日本擬投入約3000億日圓，開發南鳥島近海海底稀土",
+     "summary": "共同社引述政府相關人士指出，日本計畫從2027年度起五年內投入約3000億日圓，開發南鳥島近海的海底稀土，以降低對外國供應的依賴。",
+     "source": "華視新聞網",
+     "url": "https://news.cts.com.tw/cna/international/202612/202612033108187.html",
+     "published": "12/3"
+    },
+    {
+     "title": "德媒：德國將推67億歐元太空武器計畫，國防部未證實",
+     "summary": "德國多家媒體報導，政府規劃在年底前推動規模達67億歐元的太空軍備投資，但國防部並未證實相關報導，後續動向值得關注。",
+     "source": "華視新聞網",
+     "url": "https://news.cts.com.tw/cna/international/202612/202612033108249.html",
+     "published": "12/3"
+    },
+    {
+     "title": "史上最強聖嬰現象估12月至1月達高峰，聯合國警告",
+     "summary": "世界氣象組織警告，有紀錄以來最強的聖嬰現象預計在12月至明年1月達到高峰，聯合國形容全球正處於「行星級壓力鍋」。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/aopl/202612030203.aspx",
+     "published": "12/3"
+    }
+   ]
+  },
+  {
+   "name": "財經",
+   "items": [
+    {
+     "title": "黃仁勳赴國會聽證，美股漲跌不一、台股期夜盤觀望",
+     "summary": "輝達執行長黃仁勳出席國會聽證，美股主要指數漲跌互見，台股期貨夜盤也以盤待變，市場持續關注AI晶片出口管制的後續發展。",
+     "source": "經濟日報",
+     "url": "https://money.udn.com/money/story/11112/9916473",
+     "published": "12/3"
+    },
+    {
+     "title": "台股開盤台積電休息，PCB與被動元件撐盤漲逾200點",
+     "summary": "台股開盤後一度走低，隨後在PCB及被動元件類股帶動下翻紅，指數上漲逾200點，台積電當天則暫時休息。",
+     "source": "鉅亨網",
+     "url": "https://news.cnyes.com/news/id/6678935",
+     "published": "12/3"
+    },
+    {
+     "title": "土耳其11月通膨率再度突破30%，食品與居住成本推升",
+     "summary": "土耳其官方數據顯示，11月通膨率從10月的29.77%微幅上升，再度突破30%，主要受食品與居住成本上漲帶動。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/aopl/202612030290.aspx",
+     "published": "12/3"
+    }
+   ]
+  },
+  {
+   "name": "科技",
+   "items": [
+    {
+     "title": "美國科技巨頭聯手示警量子安全風險，加密貨幣價格重挫",
+     "summary": "多家美國科技企業共同呼籲採用更強的加密技術，加密貨幣市場聞訊不安，價格明顯下挫，凸顯量子運算對現行加密的潛在威脅。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/aopl/202612030277.aspx",
+     "published": "12/3"
+    },
+    {
+     "title": "暗網兜售170萬筆台灣購物訂單個資，限時3天開價",
+     "summary": "駭客在暗網兜售號稱170萬筆的台灣購物訂單合集，限時3天開價，民眾須留意可能出現的詐騙來電與簡訊。",
+     "source": "聯合新聞網",
+     "url": "https://udn.com/news/story/124490/9918590",
+     "published": "12/3"
+    }
+   ]
+  },
+  {
+   "name": "AI",
+   "items": [
+    {
+     "title": "傑夫·迪恩新創Discovery Loop完成12億美元種子輪",
+     "summary": "前Google首席科學家傑夫·迪恩共同創辦的Discovery Loop宣布募得12億美元種子輪，由Radical Ventures與Khosla Ventures領投，目前尚未公布產品。",
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+     "published": "12/3"
+    },
+    {
+     "title": "報導：OpenAI曾洽談收購AI代理人新創Cowboy Labs",
+     "summary": "The Information獨家報導，OpenAI曾與經營開發者AI代理人市集的新創Cowboy Labs洽談收購，目前交易進展與價格都尚未明朗。",
+     "source": "The Information",
+     "url": "https://www.theinformation.com/briefings/exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs",
+     "published": "12/3"
+    },
+    {
+     "title": "CNBC：輝達晶片曾用於訓練中國製伊朗衛星AI，可鎖定美軍目標",
+     "summary": "CNBC查閱文件發現，輝達晶片曾協助訓練一套由中國製造、伊朗擁有的衛星AI系統，該系統可用來鎖定中東的美軍基地，引發出口管制討論。",
+     "source": "華視新聞網",
+     "url": "https://news.cts.com.tw/cna/international/202612/202612033108264.html",
+     "published": "12/3"
+    }
+   ]
+  },
+  {
+   "name": "科學與健康",
+   "items": [
+    {
+     "title": "蓋亞望遠鏡釋出新銀河系地圖，涵蓋約28億個天體",
+     "summary": "歐洲太空總署公布蓋亞第四次資料釋出，涵蓋數十億顆恆星與天體，並發現多個隱藏的休眠黑洞與大量系外行星候選天體。",
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/02/gaia-space-telescope-data-map-milky-way",
+     "published": "12/2"
+    },
+    {
+     "title": "貝努小行星樣本首度發現磷酸酯，為生命起源提供線索",
+     "summary": "日本團隊在《自然》發表研究，於OSIRIS-REx帶回的貝努小行星樣本中首度發現天然磷酸酯，這類化學鍵是DNA與ATP的關鍵，顯示可能存在非生物形成途徑。",
+     "source": "Asia Research News",
+     "url": "https://www.asiaresearchnews.com/content/phosphorus-compounds-bennu-hint-how-organic-molecules-formed",
+     "published": "12/2"
+    }
+   ]
+  }
+ ]
+}
