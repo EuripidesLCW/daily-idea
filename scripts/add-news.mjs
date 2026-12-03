@@ -1,5 +1,6 @@
 // Usage: node scripts/add-news.mjs <news.json> [YYYY-MM-DD]
-// news.json: { "categories": [ { "name": "台灣", "items": [ { "title", "summary", "source", "url", "published" } ] } ] }
+// news.json: { "categories": [ { "name": "台灣", "items": [ { "title", "summary", "source", "url", "published" (M/D) } ] } ] }
+// Exactly 3 items across all categories carry "top": true and "why" (one line: why it matters to the reader).
 // Validates and writes data/news/<date>.json, then adds the date to data/news/index.json.
 import { readFileSync, writeFileSync } from 'node:fs';
 
@@ -10,7 +11,16 @@ const fail = m => { console.error('FAIL: ' + m); process.exit(1); };
 const date = dateArg || new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
 const news = JSON.parse(readFileSync(newsPath, 'utf8'));
 const cats = news.categories;
-if (!Array.isArray(cats) || cats.length < 3) fail('need at least 3 categories');
+if (!Array.isArray(cats) || cats.length < 3 || cats.length > 10) fail('need 3-10 categories');
+
+// Freshness: published (M/D) must be the briefing date or up to 2 days before it.
+const day = new Date(date + 'T00:00:00Z');
+const age = pub => {
+  const m = /^(\d{1,2})\/(\d{1,2})(\s+\d{1,2}:\d{2})?$/.exec(pub.trim()); if (!m) return NaN;
+  let d = Date.UTC(day.getUTCFullYear(), m[1] - 1, m[2]);
+  if (d > day.getTime() + 864e5) d = Date.UTC(day.getUTCFullYear() - 1, m[1] - 1, m[2]);
+  return (day.getTime() - d) / 864e5;
+};
 
 const seen = new Set();
 for (const c of cats) {
@@ -21,10 +31,17 @@ for (const c of cats) {
     if (!/^https:\/\/[^\s"'<>]+$/.test(it.url)) fail(`${c.name}: bad url ${it.url}`);
     if (/[<>]/.test(it.title + it.summary)) fail(`${c.name}: no HTML in text`);
     if (it.summary.length > 160) fail(`${c.name}: summary too long (${it.summary.length})`);
+    const a = age(it.published);
+    if (!(a >= -1 && a <= 2)) fail(`${c.name}: 「${it.title}」 published ${it.published} is not within 2 days of ${date} (use M/D, drop stale items)`);
+    if (it.top && (typeof it.why !== 'string' || !it.why.trim() || it.why.length > 60 || /[<>\n]/.test(it.why))) fail(`${c.name}: top item needs why (one line, max 60 chars)`);
     if (seen.has(it.url)) fail(`duplicate url ${it.url}`);
     seen.add(it.url);
   }
 }
+
+const tops = cats.flatMap(c => c.items.filter(it => it.top));
+if (tops.length !== 3) fail(`mark exactly 3 items "top": true (today's three most important), got ${tops.length}`);
+if (cats.some(c => c.name.trim() === '八卦' && c.items.some(it => it.top))) fail('八卦 items cannot be top stories');
 
 // Source diversity: many outlets, none dominating.
 const all = cats.flatMap(c => c.items.map(it => it.source.trim()));
@@ -39,7 +56,7 @@ for (const c of cats) {
   for (const it of c.items) if ((per[it.source.trim()] = (per[it.source.trim()] || 0) + 1) > 2) fail(`${c.name}: more than 2 items from ${it.source}`);
 }
 
-const out = { date, generated: new Date().toISOString(), categories: cats.map(c => ({ name: c.name.trim(), items: c.items.map(({ title, summary, source, url, published }) => ({ title, summary, source, url, published })) })) };
+const out = { date, generated: new Date().toISOString(), categories: cats.map(c => ({ name: c.name.trim(), items: c.items.map(({ title, summary, source, url, published, top, why }) => Object.assign({ title, summary, source, url, published }, top ? { top: true, why } : {})) })) };
 writeFileSync(`data/news/${date}.json`, JSON.stringify(out, null, 1) + '\n');
 
 const idxFile = 'data/news/index.json';
