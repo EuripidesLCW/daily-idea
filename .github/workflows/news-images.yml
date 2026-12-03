@@ -1,0 +1,23 @@
+# After the cloud task pushes a day's news, add each article's own photo (og:image).
+# Runs here because the cloud sandbox can't reach news sites. Pushes made with GITHUB_TOKEN don't re-trigger this.
+name: news images
+on:
+  push:
+    branches: [main]
+    paths: ['data/news/*.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/add-images.mjs "$(node -p 'require("./data/news/index.json")[0]')"
+      - run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "新聞配圖" && git pull -q --rebase && git push -q

@@ -1,5 +1,6 @@
 // Usage: node scripts/add-news.mjs <news.json> [YYYY-MM-DD]
 // news.json: { "categories": [ { "name": "台灣", "items": [ { "title", "summary", "source", "url", "published" (M/D) } ] } ] }
+// Optional per item: "video" — a YouTube url (verbatim from search) of a TV news clip on that same story.
 // Exactly 3 items across all categories carry "top": true and "why" (one line: why it matters to the reader).
 // Validates and writes data/news/<date>.json, then adds the date to data/news/index.json.
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -22,6 +23,7 @@ const age = pub => {
   return (day.getTime() - d) / 864e5;
 };
 
+const YT = /^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|live\/)|youtu\.be\/)([\w-]{11})(?![\w-])/;
 const seen = new Set();
 for (const c of cats) {
   if (typeof c.name !== 'string' || !c.name.trim()) fail('category without name');
@@ -34,6 +36,7 @@ for (const c of cats) {
     const a = age(it.published);
     if (!(a >= -1 && a <= 2)) fail(`${c.name}: 「${it.title}」 published ${it.published} is not within 2 days of ${date} (use M/D, drop stale items)`);
     if (it.top && (typeof it.why !== 'string' || !it.why.trim() || it.why.length > 60 || /[<>\n]/.test(it.why))) fail(`${c.name}: top item needs why (one line, max 60 chars)`);
+    if (it.video != null && !YT.test(it.video)) fail(`${c.name}: 「${it.title}」 video must be a YouTube video url from the search result, got ${it.video}`);
     if (seen.has(it.url)) fail(`duplicate url ${it.url}`);
     seen.add(it.url);
   }
@@ -44,7 +47,6 @@ if (tops.length !== 3) fail(`mark exactly 3 items "top": true (today's three mos
 if (cats.some(c => c.name.trim() === '八卦' && c.items.some(it => it.top))) fail('八卦 items cannot be top stories');
 
 // Optional "videos": 0-5 YouTube clips for the 今日影片 strip, each { title, source (channel), url } — url verbatim from search.
-const YT = /^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|live\/)|youtu\.be\/)([\w-]{11})(?![\w-])/;
 const vlist = news.videos == null ? [] : news.videos;
 if (!Array.isArray(vlist) || vlist.length > 5) fail('videos must be an array of at most 5');
 const videos = vlist.map(v => {
@@ -67,7 +69,7 @@ for (const c of cats) {
   for (const it of c.items) if ((per[it.source.trim()] = (per[it.source.trim()] || 0) + 1) > 2) fail(`${c.name}: more than 2 items from ${it.source}`);
 }
 
-const out = { date, generated: new Date().toISOString(), categories: cats.map(c => ({ name: c.name.trim(), items: c.items.map(({ title, summary, source, url, published, top, why }) => Object.assign({ title, summary, source, url, published }, top ? { top: true, why } : {})) })) };
+const out = { date, generated: new Date().toISOString(), categories: cats.map(c => ({ name: c.name.trim(), items: c.items.map(({ title, summary, source, url, published, top, why, video }) => Object.assign({ title, summary, source, url, published }, top ? { top: true, why } : {}, video ? { yt: YT.exec(video)[1] } : {})) })) };
 if (videos.length) out.videos = videos;
 writeFileSync(`data/news/${date}.json`, JSON.stringify(out, null, 1) + '\n');
 

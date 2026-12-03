@@ -164,6 +164,11 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
 .vthumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
 .vthumb:hover img{transform:scale(1.03)}
 .vthumb .play{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;color:#fff}
+.nmedia{display:block;margin:0 0 10px}
+.nimg{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:var(--soft)}
+.nimg img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.nimg:hover img{transform:scale(1.03)}
+.tops li{flex-wrap:wrap}.tops li .nmedia{flex:0 0 100%;margin:0}.tops li>div:not(.nmedia){flex:1;min-width:0}
 .vthumb:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
 .vid b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:8px 0 2px;font-size:15px;line-height:1.45}
 .vid .meta a{color:var(--acc);text-decoration:none;white-space:nowrap}
@@ -302,8 +307,12 @@ const pullRatings = () => {
 };
 // Videos: a thumbnail until tapped (keeps old phones fast), then the YouTube player in place.
 const okVid = v => !!v && /^[\w-]{11}$/.test(v.yt);
-const vcard = v => `<div class="vid"><div class="vbox"><button class="vthumb" type="button" data-yt="${v.yt}" aria-label="播放：${esc(v.title)}"><img src="https://i.ytimg.com/vi/${v.yt}/mqdefault.jpg" alt="" loading="lazy"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div>
+const vbox = (yt, title, cls) => `<div class="vbox${cls || ''}"><button class="vthumb" type="button" data-yt="${yt}" aria-label="播放：${esc(title)}"><img src="https://i.ytimg.com/vi/${yt}/mqdefault.jpg" alt="" loading="lazy"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div>`;
+const vcard = v => `<div class="vid">${vbox(v.yt, v.title)}
   <b>${esc(v.title)}</b><div class="meta">${esc(v.source)}・<a href="https://www.youtube.com/watch?v=${v.yt}" target="_blank" rel="noopener">到 YouTube 看 ↗</a></div></div>`;
+// News card media: the story's own TV clip if there is one, else the outlet's photo; neither = text only.
+const nmedia = x => okVid(x) ? vbox(x.yt, x.title, ' nmedia') : /^https:\/\//.test(x.image || '') ?
+  `<a class="nimg nmedia" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>` : '';
 document.addEventListener('click', e => {
   const b = e.target.closest && e.target.closest('.vthumb'); if (!b) return;
   const f = document.createElement('iframe');
@@ -314,9 +323,12 @@ document.addEventListener('click', e => {
   b.parentNode.replaceChild(f, b);
 });
 // A dead video id gets YouTube's 120x90 grey placeholder (or an error): drop that card (and an emptied strip).
+// A news photo that fails (hotlink block, expired link, old iOS without WebP) or is a tiny tracker is dropped too.
 const vidCheck = e => {
-  const t = e.target; if (!t || t.tagName !== 'IMG' || !t.closest || !t.closest('.vthumb')) return;
-  if (e.type === 'load' && t.naturalWidth > 200) return;
+  const t = e.target; if (!t || t.tagName !== 'IMG' || !t.closest) return;
+  const m = t.closest('.nmedia');
+  if (m) { if (e.type === 'error' || t.naturalWidth <= (m.className.indexOf('nimg') >= 0 ? 100 : 200)) m.parentNode.removeChild(m); return; }
+  if (!t.closest('.vthumb') || (e.type === 'load' && t.naturalWidth > 200)) return;
   const c = t.closest('.vid'), box = c.closest('.vids, .sec'); c.parentNode.removeChild(c);
   if (box && !box.querySelector('.vid')) box.hidden = true;
 };
@@ -374,13 +386,13 @@ async function renderToday() {
   const link = x => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>`;
   const tops = n ? n.categories.reduce((acc, c) => acc.concat(c.items.filter(x => x.top).map(x => ({ x: x, c: c.name }))), []) : [];
   $('tops').innerHTML = tops.length ? `<p class="kicker">今天三件事</p><ol>${tops.map((t, i) =>
-    `<li><b>${i + 1}</b><div>${link(t.x)}<p>${esc(t.x.why)}</p><div class="meta">${esc(t.c)}・${esc(t.x.source)}</div></div></li>`).join('')}</ol>` : '';
+    `<li>${nmedia(t.x)}<b>${i + 1}</b><div>${link(t.x)}<p>${esc(t.x.why)}</p><div class="meta">${esc(t.c)}・${esc(t.x.source)}</div></div></li>`).join('')}</ol>` : '';
   $('tops').hidden = !tops.length;
   $('cats').innerHTML = n ? n.categories.map((c, i) => `<button class="fbtn" type="button" data-c="${i}" aria-pressed="false">${esc(c.name)}</button>`).join('') : '';
   $('cats').hidden = !n;
   $('news').innerHTML = n ? n.categories.map((c, i) => `<section class="cat" id="cat${i}"><h2>${esc(c.name)}<span>${c.items.length} 則</span></h2>${
     c.name === '八卦' ? '<p class="rumor">網友爆料・未經證實，看看就好</p>' : ''}<ol>${
-    c.items.map(x => `<li>${link(x)}<p class="sum">${esc(x.summary)}</p><div class="meta">${esc(x.source)}・${esc(x.published)}</div></li>`).join('')
+    c.items.map(x => `<li>${nmedia(x)}${link(x)}<p class="sum">${esc(x.summary)}</p><div class="meta">${esc(x.source)}・${esc(x.published)}</div></li>`).join('')
   }</ol></section>`).join('') : '<p class="empty">這天的新聞還沒整理好，每天早上 7 點更新。</p>';
   const vs = n && Array.isArray(n.videos) ? n.videos.filter(okVid) : [];
   $('vids').innerHTML = vs.length ? `<p class="kicker">今日影片</p><div class="vrow">${vs.map(vcard).join('')}</div>` : '';
