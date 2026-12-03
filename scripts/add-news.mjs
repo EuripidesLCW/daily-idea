@@ -26,6 +26,19 @@ for (const c of cats) {
   }
 }
 
+// Source diversity: many outlets, none dominating.
+const all = cats.flatMap(c => c.items.map(it => it.source.trim()));
+const tally = {};
+for (const s of all) tally[s] = (tally[s] || 0) + 1;
+const outlets = Object.keys(tally);
+if (outlets.length < 5) fail(`need at least 5 different sources, got ${outlets.length}: ${outlets.join('、')}`);
+const capAll = Math.ceil(all.length * 0.25);
+for (const [s, n] of Object.entries(tally)) if (n > capAll) fail(`source ${s} has ${n} items; max ${capAll} (25%) — use other outlets`);
+for (const c of cats) {
+  const per = {};
+  for (const it of c.items) if ((per[it.source.trim()] = (per[it.source.trim()] || 0) + 1) > 2) fail(`${c.name}: more than 2 items from ${it.source}`);
+}
+
 const out = { date, generated: new Date().toISOString(), categories: cats.map(c => ({ name: c.name.trim(), items: c.items.map(({ title, summary, source, url, published }) => ({ title, summary, source, url, published })) })) };
 writeFileSync(`data/news/${date}.json`, JSON.stringify(out, null, 1) + '\n');
 
