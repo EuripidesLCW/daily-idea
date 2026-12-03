@@ -1,5 +1,5 @@
 // Usage: node scripts/add-idea.mjs <idea.json> <demo.html> [YYYY-MM-DD]
-// Validates a new idea + demo and inserts it at the top of IDEAS in index.html.
+// Validates a new idea + interactive demo and prepends it to data/ideas.json.
 import { readFileSync, writeFileSync } from 'node:fs';
 import vm from 'node:vm';
 
@@ -17,27 +17,17 @@ if (demo.length > 6000) fail(`demo too long (${demo.length} chars)`);
 if (/<(html|head|body|!doctype)/i.test(demo)) fail('demo must be a fragment (no html/head/body/doctype)');
 if (/\b(src|href)\s*=\s*["']?https?:/i.test(demo) || /fetch\(|localStorage|alert\(|prompt\(|confirm\(/.test(demo)) fail('demo must be self-contained (no remote resources, fetch, storage or dialogs)');
 
-// Syntax-check every inline script in the demo.
 const scripts = [...demo.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
 if (!scripts.length) fail('demo needs a <script> so it is interactive');
 for (const s of scripts) { try { new vm.Script(s); } catch (e) { fail('demo script syntax: ' + e.message); } }
 
-const html = readFileSync('index.html', 'utf8').replace(/\r\n/g, '\n');
-const anchor = 'const IDEAS = [\n';
-if (html.split(anchor).length !== 2) fail('anchor not found exactly once in index.html');
-const block = html.split('/*IDEAS-START*/')[1].split('/*IDEAS-END*/')[0];
-const existing = vm.runInNewContext(block.replace('const IDEAS', 'IDEAS') + ';IDEAS', {});
-if (existing.some(x => x.date === date)) { console.log(`SKIP: idea for ${date} already exists`); process.exit(0); }
-if (existing.some(x => x.title === idea.title)) fail('duplicate title');
+const file = 'data/ideas.json';
+const ideas = JSON.parse(readFileSync(file, 'utf8'));
+if (ideas.some(x => x.date === date)) { console.log(`SKIP: idea for ${date} already exists`); process.exit(0); }
+if (ideas.some(x => x.title === idea.title)) fail('duplicate title');
 
-const entry = { date, tag: idea.tag, title: idea.title, pitch: idea.pitch, why: idea.why, try: idea.try, twist: idea.twist, how: idea.how, demo };
-const line = JSON.stringify(entry).replace(/<\//g, '<\\/') + ',';
-const out = html.replace(anchor, anchor + line + '\n');
-
-// Re-parse the whole data block to be sure the page will still load.
-const check = vm.runInNewContext(out.split('/*IDEAS-START*/')[1].split('/*IDEAS-END*/')[0].replace('const IDEAS', 'IDEAS') + ';IDEAS', {});
-if (check[0].date !== date || check.length !== existing.length + 1) fail('post-insert check failed');
-if (out.split('/*IDEAS-START*/')[1].split('/*IDEAS-END*/')[0].includes('</script')) fail('raw </script in data block');
-
-writeFileSync('index.html', out);
-console.log(`OK: added ${date} 「${idea.title}」 (${check.length} ideas total)`);
+ideas.unshift({ date, tag: idea.tag, title: idea.title, pitch: idea.pitch, why: idea.why, try: idea.try, twist: idea.twist, how: idea.how, demo });
+ideas.sort((a, b) => b.date.localeCompare(a.date));
+writeFileSync(file, '[\n' + ideas.map(x => JSON.stringify(x)).join(',\n') + '\n]\n');
+JSON.parse(readFileSync(file, 'utf8'));
+console.log(`OK: added ${date} 「${idea.title}」 (${ideas.length} ideas total)`);

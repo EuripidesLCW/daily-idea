@@ -3,172 +3,212 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>每日一個點子</title>
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1416">
+<title>每日簡報</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE everyday, playful but calm: one idea a day, read in a minute
-   IDEA a tear-off day calendar (撕日曆): each day is one sheet with a huge date and the idea printed on it
-   PICTURE the calendar block itself, big red header + sheet, sheets stacked behind; flips to past days
-   COLOUR calendar red #d7261e dominant band, paper white sheet, ink #17130f, mustard #f2b705 accent
-   TYPE Archivo Black for the date numerals + Noto Sans TC for everything else
-   LAYOUT red band full width with the calendar centred-left and the idea text inside the sheet; archive grid below; phone: sheet full width */
-:root{color-scheme:light dark;--bg:light-dark(#f4f1ec,#15110f);--ink:light-dark(#17130f,#f3eee8);--mute:light-dark(#6b625a,#a99f95);--red:light-dark(#d7261e,#b81f18);--paper:light-dark(#ffffff,#221c19);--line:light-dark(#e4ddd4,#3a312c);--acc:#f2b705}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE everyday morning briefing: calm, read in five minutes, no shouting
+   IDEA a well-set morning newspaper: dated masthead, ruled sections, one idea column
+   PICTURE today's idea as the lead box, its hands-on demo inside; news as ruled category columns
+   COLOUR white / near-black ground following the system, ink, one deep teal accent; nothing else in the chrome
+   TYPE Noto Serif TC for headlines + Noto Sans TC for text
+   LAYOUT masthead + tabs; desktop: idea lead full width, news in two columns; phone: one column, same order */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1416);--card:light-dark(#ffffff,#131b1e);--soft:light-dark(#f3f6f6,#172124);
+--ink:light-dark(#15191c,#e5eaeb);--mute:light-dark(#5b646a,#93a0a5);--line:light-dark(#e2e6e8,#243034);
+--acc:light-dark(#0b5d63,#5cbfc4);--accsoft:light-dark(#e6f1f1,#14292b);--warn:light-dark(#b07b00,#f2b705)}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.top{background:var(--red);color:#fff}
-.wrap{max-width:1080px;margin:0 auto}
-.brand{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:20px}
-.brand h1{margin:0;font-size:clamp(22px,3vw,28px);font-weight:900;letter-spacing:-.01em}
-.brand span{opacity:.85;font-size:14px}
-.pad{position:relative;max-width:820px}
-.pad::before,.pad::after{content:"";position:absolute;left:10px;right:10px;bottom:-8px;height:12px;background:color-mix(in srgb,var(--paper) 80%,#000);border-radius:0 0 6px 6px;z-index:0}
-.pad::after{left:20px;right:20px;bottom:-15px;opacity:.6}
-.sheet{position:relative;z-index:1;background:var(--paper);color:var(--ink);border-radius:6px;box-shadow:0 2px 0 rgba(0,0,0,.15);overflow:hidden}
-.rings{display:flex;justify-content:space-around;padding:10px 18% 0;background:var(--ink)}
-.rings i{width:14px;height:22px;border-radius:7px;background:var(--bg);margin-bottom:-12px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}
-.head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:center;padding:clamp(20px,3vw,32px);border-bottom:2px dashed var(--line)}
-.day{font-family:"Archivo Black",Impact,sans-serif;font-size:clamp(84px,14vw,148px);line-height:.85;color:var(--red);letter-spacing:-.04em}
-.meta{display:grid;gap:4px}
-.meta .ym{font-weight:700;font-size:18px}
-.meta .wd{color:var(--mute);font-size:15px}
-.tag{justify-self:start;background:var(--acc);color:#17130f;font-weight:700;font-size:13px;padding:2px 10px;border-radius:99px;margin-top:6px}
-.body{padding:clamp(20px,3vw,32px)}
-.body h2{margin:0 0 10px;font-size:clamp(26px,3.6vw,40px);line-height:1.15;letter-spacing:-.02em;font-weight:900;text-wrap:balance}
-.pitch{font-size:17px;margin:0 0 20px;max-width:62ch}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
-.cols div{border-top:2px solid var(--ink);padding-top:10px}
-.cols h3{margin:0 0 4px;font-size:15px;font-weight:900}
-.cols p{margin:0;font-size:15.5px;color:color-mix(in srgb,var(--ink) 85%,var(--bg))}
-.note{margin:-6px 0 16px;font-size:13.5px;color:var(--mute)}
-.demo{margin:0 0 24px;border:2px solid var(--ink);border-radius:10px;overflow:hidden}
-.demo h3{margin:0;padding:8px 14px;background:var(--ink);color:var(--paper);font-size:15px;font-weight:900}
-.demo iframe{display:block;width:100%;height:420px;border:0;background:var(--paper)}
-.how{margin-top:24px;background:color-mix(in srgb,var(--acc) 14%,var(--paper));border-radius:8px;padding:16px 18px}
-.how h3{margin:0 0 8px;font-size:15px;font-weight:900}
-.how ol{margin:0;padding-left:1.4em;display:grid;gap:6px;font-size:15.5px}
-.nav{display:flex;justify-content:space-between;gap:10px;margin-top:28px;max-width:820px;flex-wrap:wrap}
-.nav button{font:inherit;font-weight:700;font-size:15px;min-height:44px;padding:8px 18px;border-radius:99px;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer}
-.nav button:hover:not(:disabled){background:#fff;color:var(--red)}
-.nav button:focus-visible,.card:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.nav button:disabled{opacity:.35;cursor:default}
-.nav .today{border-color:var(--acc)}
-.arch h2{font-size:clamp(22px,2.6vw,28px);margin:0 0 4px;font-weight:900}
-.arch .sub{color:var(--mute);margin:0 0 18px;font-size:15px}
-.search{width:100%;max-width:420px;font:inherit;font-size:16px;padding:10px 14px;border:2px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);margin-bottom:18px}
-.search:focus{outline:none;border-color:var(--red)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
-.card{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;text-align:left;font:inherit;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;min-height:44px}
-.card:hover{border-color:var(--red)}
-.card.on{border-color:var(--red);box-shadow:inset 4px 0 0 var(--red)}
-.card b{font-family:"Archivo Black",Impact,sans-serif;font-size:30px;line-height:1;color:var(--red);font-weight:400}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;min-height:60px;flex-wrap:wrap}
+.brand{font:700 20px/1 "Noto Serif TC",serif;text-decoration:none;letter-spacing:.02em}
+nav{display:flex;gap:4px;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 14px;border-radius:99px;color:var(--mute);min-height:40px;display:inline-flex;align-items:center}
+nav a[aria-current=page]{background:var(--accsoft);color:var(--acc)}
+select{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 10px;min-height:40px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.mast{padding:28px 0 18px;border-bottom:2px solid var(--ink);margin-bottom:24px;display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.mast h1{margin:0;font:700 clamp(28px,4vw,40px)/1.1 "Noto Serif TC",serif;letter-spacing:-.01em}
+.mast p{margin:0;color:var(--mute);font-size:15px}
+.lead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;padding-bottom:28px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.kicker{font-size:13px;font-weight:700;color:var(--acc);margin:0 0 6px}
+.lead h2{margin:0 0 10px;font:700 clamp(24px,3vw,32px)/1.25 "Noto Serif TC",serif;text-wrap:balance}
+.lead p{margin:0 0 16px;max-width:62ch}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:10px 18px;border-radius:99px;background:var(--acc);color:var(--bg);font-weight:700;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:disabled{opacity:.4;cursor:default}
+.quick{background:var(--soft);border-radius:14px;padding:18px 20px;align-self:start}
+.quick h3{margin:0 0 8px;font-size:15px}
+.quick p{margin:0;font-size:15px;color:var(--mute)}
+.news{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 40px}
+.cat{padding:4px 0 20px;border-top:1px solid var(--ink)}
+.cat h2{margin:10px 0 6px;font:700 18px/1.3 "Noto Serif TC",serif;display:flex;justify-content:space-between;align-items:baseline}
+.cat h2 span{font:400 13px "Noto Sans TC",sans-serif;color:var(--mute)}
+.cat ol{list-style:none;margin:0;padding:0}
+.cat li{padding:12px 0;border-bottom:1px solid var(--line)}
+.cat li:last-child{border-bottom:0}
+.cat li a{font-weight:700;font-size:16.5px;line-height:1.45;text-decoration:none}
+.cat li a:hover{color:var(--acc);text-decoration:underline}
+.cat li p{margin:4px 0;font-size:15px;color:color-mix(in srgb,var(--ink) 82%,var(--bg))}
+.meta{font-size:13px;color:var(--mute)}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:14px;color:var(--mute);text-align:center;grid-column:1/-1;margin:0}
+.idea{max-width:820px}
+.idea-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;margin:28px 0 8px}
+.idea-head .kicker{margin:0}
+.idea h1{margin:0 0 10px;font:700 clamp(26px,3.6vw,38px)/1.2 "Noto Serif TC",serif;text-wrap:balance}
+.note{font-size:13.5px;color:var(--mute);margin:0 0 14px}
+.pitch{font-size:17px;max-width:64ch;margin:0 0 22px}
+.demo{border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:0 0 28px;background:var(--card)}
+.demo h3{margin:0;padding:10px 16px;font-size:14px;font-weight:700;color:var(--acc);background:var(--accsoft)}
+.demo iframe{display:block;width:100%;height:420px;border:0;background:var(--card)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-bottom:24px}
+.cols div{border-top:1px solid var(--ink);padding-top:10px}
+.cols h3,.how h3{margin:0 0 4px;font-size:15px}
+.cols p{margin:0;font-size:15.5px}
+.how{background:var(--soft);border-radius:14px;padding:18px 20px}
+.how ol{margin:0;padding-left:1.3em;display:grid;gap:6px;font-size:15.5px}
+.arch{margin-top:40px;padding-top:24px;border-top:2px solid var(--ink)}
+.arch h2{margin:0 0 12px;font:700 20px "Noto Serif TC",serif}
+.search{width:100%;max-width:420px;font:inherit;font-size:16px;padding:9px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px}
+.card{display:block;text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
+.card:hover,.card.on{border-color:var(--acc)}
 .card small{display:block;color:var(--mute);font-size:13px}
-.card span{display:block;font-weight:700;line-height:1.35}
-.empty{color:var(--mute)}
-footer{color:var(--mute);font-size:13px;text-align:center;padding:24px 16px 40px}
-.flip{animation:flip .45s ease-out}
-@keyframes flip{from{transform:translateY(-14px) rotate(-1.2deg);opacity:0}to{transform:none;opacity:1}}
-@media(prefers-reduced-motion:reduce){.flip{animation:none}}
-@media(max-width:600px){.rings{padding-inline:10%}.head{grid-template-columns:1fr;gap:6px}.day{font-size:96px}.nav button{flex:1}}
+.card span{font-weight:700;line-height:1.4}
+footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
+[hidden]{display:none!important}
+@media(max-width:820px){.lead,.news,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.bar{gap:8px;padding-block:8px}.brand{font-size:18px}select{flex:1 1 100%}}
 </style>
 </head>
 <body>
-<header class="top band">
-  <div class="wrap">
-    <div class="brand"><h1>每日一個點子</h1><span id="count"></span></div>
-    <div class="pad"><article class="sheet" id="sheet" aria-live="polite"></article></div>
-    <div class="nav">
-      <button id="prev" type="button">← 前一天</button>
-      <button id="today" class="today" type="button">今天</button>
-      <button id="next" type="button">後一天 →</button>
-    </div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#today">每日簡報</a>
+    <nav><a href="#today" id="navToday">今日</a><a href="#idea" id="navIdea">點子</a></nav>
+    <select id="day" aria-label="選擇日期"></select>
   </div>
 </header>
-<section class="band arch">
-  <div class="wrap">
-    <h2>所有點子</h2>
-    <p class="sub">每天早上自動新增一張，新的在最前面。</p>
-    <input id="q" class="search" type="search" placeholder="搜尋標題、分類或內容" aria-label="搜尋點子">
-    <div class="grid" id="grid"></div>
-  </div>
-</section>
-<footer>每天由 Claude 自動撕下新的一頁</footer>
+<main class="wrap">
+  <section id="vToday">
+    <div class="mast"><h1 id="dTitle">每日簡報</h1><p id="dSub">載入中…</p></div>
+    <div class="lead" id="lead"></div>
+    <div class="news" id="news"></div>
+  </section>
+  <section id="vIdea" hidden>
+    <article class="idea" id="idea"></article>
+    <div class="arch">
+      <h2>所有點子</h2>
+      <input id="q" class="search" type="search" placeholder="搜尋標題、分類或內容" aria-label="搜尋點子">
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+</main>
+<footer>每天早上 7 點自動更新。新聞由雲端整理自各媒體，點標題閱讀原文。</footer>
 <script>
-/*IDEAS-START*/
-const IDEAS = [
-{"date":"2026-12-04","tag":"飲食","title":"剩食擂台：把冰箱食材的保存期限變成一場倒數遊戲","pitch":"每樣食材都有一條血量條，就是它還剩幾天到期。每天你只能勾選兩樣食材煮成一餐，沒被選到的食材血量就少一格，歸零就算「陣亡」被丟掉。App 會用顏色告訴你今天該先救誰，月底結算你拯救了多少食材、省下多少錢。","why":"多數記帳或冰箱 App 只是清單，這個點子把「浪費」變成有輸贏的遊戲，讓人每天都想打贏冰箱，而且能直接算出省下的金額。","try":"今天就能玩：用手機「提醒事項」為每樣食材建一個待辦，截止日填到期日並開啟「旗標」，再用「排序依截止日期」。每天煮飯前只從最上面兩項選食材，煮完就勾掉。","twist":"可以和鄰居組隊，把快到期又煮不完的食材丟進共享擂台，由對方「接手」，雙方一起累積減廢分數。","how":["準備一張紙或試算表，列出食材、到期日、單價三欄。","用 Google 試算表的 TODAY() 函式算出剩餘天數，並用條件式格式設定紅黃綠。","加一欄「今日已煮」，每天勾兩樣，沒勾的自動標記扣一天。","月底用 SUMIF 統計被拯救與被丟棄食材的金額。","用 Glide 或 AppSheet 把試算表做成手機 App，並加入拍照條碼輸入食材。"],"demo":"<style>\n.it{display:flex;align-items:center;gap:8px;margin:6px 0;padding:8px;background:var(--block);border-radius:8px}\n.it label{flex:0 0 5em;font-size:15px}\n.bar{flex:1;height:14px;background:var(--soft);border-radius:7px;overflow:hidden}\n.bar i{display:block;height:100%}\n.it span{flex:0 0 3.4em;font-size:14px;text-align:right}\n.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}\n#out{font-size:15px;min-height:3em}\n<\/style>\n<div id=\"list\"><\/div>\n<div class=\"row\"><button id=\"go\" class=\"pri\">煮這兩樣，過一天<\/button><button id=\"rs\">重新開局<\/button><\/div>\n<p id=\"out\">先勾選 2 樣食材，按「煮這兩樣，過一天」。沒被選到的食材每天少一格，歸零就陣亡。<\/p>\n<script>\n{\nconst N=[['雞胸肉',3,80],['菠菜',2,40],['豆腐',4,30],['番茄',5,35],['牛奶',3,60],['雞蛋',7,45]];\nconst list=document.getElementById('list'),out=document.getElementById('out');\nlet st,day,saved,lost,sel;\nfunction init(){st=N.map(a=>({n:a[0],d:a[1],p:a[2],max:a[1]+2,on:0,gone:0}));day=1;saved=0;lost=0;draw()}\nfunction draw(){list.innerHTML='';st.forEach((s,i)=>{const r=document.createElement('div');r.className='it';\nconst c=s.d<=1?'var(--red)':s.d<=2?'var(--acc)':'var(--ink)';\nr.innerHTML=`<label><input type=\"checkbox\" ${s.on?'checked':''} ${s.gone?'disabled':''}> ${s.n}<\/label><div class=\"bar\"><i style=\"width:${s.gone?0:Math.round(s.d/s.max*100)}%;background:${c}\"><\/i><\/div><span>${s.gone?'已用/丟':'剩'+s.d+'天'}<\/span>`;\nr.querySelector('input').onchange=e=>{s.on=e.target.checked?1:0;const n=st.filter(x=>x.on).length;if(n>2){s.on=0;e.target.checked=false;out.textContent='一天只能煮兩樣，請先取消其他食材。'}};\nlist.appendChild(r)})}\ndocument.getElementById('go').onclick=()=>{const ch=st.filter(x=>x.on&&!x.gone);\nif(ch.length!==2){out.textContent='請剛好勾選 2 樣還沒用掉的食材。';return}\nch.forEach(s=>{s.gone=1;saved+=s.p});let l=[];\nst.forEach(s=>{s.on=0;if(!s.gone){s.d--;if(s.d<=0){s.gone=1;lost+=s.p;l.push(s.n)}}});\nday++;const left=st.filter(x=>!x.gone).length;\nout.textContent=`第 ${day} 天：已救回 ${saved} 元，浪費 ${lost} 元。`+(l.length?`${l.join('、')}過期被丟了。`:'今天沒有食材陣亡。')+(left?'':`全部處理完畢！救回率 ${Math.round(saved/(saved+lost)*100)}%。`);draw()};\ndocument.getElementById('rs').onclick=()=>{init();out.textContent='已重新開局。先救快過期（紅色）的。'};\ninit();\n}\n<\/script>\n"},
-{"date": "2026-12-03", "demo": "<style>\n#m{width:100%;height:auto;display:block;background:var(--soft);border-radius:8px}\n.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}\n#out{font-size:15px;min-height:3em}\n<\/style>\n<svg id=\"m\" viewBox=\"0 0 520 362\" role=\"img\" aria-label=\"迷路模式示意地圖\"><\/svg>\n<div class=\"row\"><button id=\"a\">最短路線<\/button><button id=\"b\" class=\"pri\">迷路一下<\/button><\/div>\n<p id=\"out\">按「迷路一下」，看它怎麼帶你多繞一點、經過沒去過的地方。每按一次路線都不同。<\/p>\n<script>\n{\nconst C=12,R=8,S=40,O=20,m=document.getElementById('m'),out=document.getElementById('out');\nconst P=['老書店','巷口豆花','藍色壁畫','廢棄電話亭','屋頂菜園','二手唱片行','百年榕樹','手工麵包','貓咪公寓','紅磚老宅','小型神社','黑膠咖啡'];\nlet seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;\nconst L=P.map(n=>({n,x:1+Math.floor(rnd()*(C-1)),y:1+Math.floor(rnd()*(R-1))}));\nconst A={x:3,y:6},B={x:9,y:2},k=p=>p.x+','+p.y,d=(p,q)=>Math.abs(p.x-q.x)+Math.abs(p.y-q.y);\nfunction walk(p,q){const r=[{...p}],c={...p};while(c.x!==q.x||c.y!==q.y){const dx=Math.sign(q.x-c.x),dy=Math.sign(q.y-c.y);if(dx&&(!dy||Math.random()<.5))c.x+=dx;else c.y+=dy;r.push({...c})}return r}\nconst X=v=>O+v*S;\nfunction draw(path,col){let s='';for(let y=0;y<R;y++)for(let x=0;x<C;x++)s+=`<rect x=\"${X(x)+5}\" y=\"${X(y)+5}\" width=\"${S-10}\" height=\"${S-10}\" rx=\"4\" fill=\"var(--block)\"/>`;\nL.forEach(l=>{s+=`<circle cx=\"${X(l.x)}\" cy=\"${X(l.y)}\" r=\"6\" fill=\"var(--acc)\" stroke=\"var(--ink)\" stroke-width=\"1.5\"/>`});\nif(path)s+=`<polyline points=\"${path.map(p=>X(p.x)+','+X(p.y)).join(' ')}\" fill=\"none\" stroke=\"${col}\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>`;\ns+=`<circle cx=\"${X(A.x)}\" cy=\"${X(A.y)}\" r=\"10\" fill=\"var(--ink)\"/><text x=\"${X(A.x)+14}\" y=\"${X(A.y)-8}\" font-size=\"22\" font-weight=\"700\" fill=\"var(--ink)\">家<\/text>`;\ns+=`<circle cx=\"${X(B.x)}\" cy=\"${X(B.y)}\" r=\"10\" fill=\"var(--red)\"/><text x=\"${X(B.x)-14}\" y=\"${X(B.y)+28}\" font-size=\"22\" font-weight=\"700\" text-anchor=\"end\" fill=\"var(--ink)\">公司<\/text>`;\nm.innerHTML=s}\nconst base=d(A,B),min=p=>Math.round(p*1.5);\nfunction seen(path){const s=new Set(path.map(k));return L.filter(l=>s.has(k(l))).map(l=>l.n)}\ndocument.getElementById('a').onclick=()=>{const p=walk(A,B);draw(p,'var(--ink)');out.textContent=`最短路線：約 ${min(base)} 分鐘。每天都走這種路，沿途什麼也沒注意到。`};\ndocument.getElementById('b').onclick=()=>{let w,t=0;do{w={x:Math.floor(Math.random()*(C+1)),y:Math.floor(Math.random()*(R+1))};t++}while(t<500&&!(d(A,w)+d(w,B)-base>=6&&d(A,w)+d(w,B)-base<=10));\nconst fav=L.filter(l=>{const e=d(A,l)+d(l,B)-base;return e>=4&&e<=10});const via=fav.length&&Math.random()<.7?fav[Math.floor(Math.random()*fav.length)]:w;\nconst p=walk(A,via).concat(walk(via,B).slice(1)),n=seen(p);draw(p,'var(--red)');\nout.textContent=`迷路路線：約 ${min(p.length-1)} 分鐘，多走 ${min(p.length-1)-min(base)} 分鐘。`+(n.length?`途中會經過：${n.join('、')}。`:'這次沒經過標記的地點，再按一次試試。')};\ndraw();\n}\n<\/script>\n", "tag": "城市生活", "title": "迷路模式：故意帶你繞遠 15 分鐘的地圖", "pitch": "導航 App 加一個「迷路」按鈕：它仍會送你到目的地，但刻意挑一條你從沒走過的路，經過一間老店、一面壁畫或一條小巷，多花 15 分鐘換一次小冒險。", "why": "現代人每天走同一條最短路徑，城市其實有九成你沒看過。把「效率」換成「驚喜」是一個沒人在做的反方向。", "try": "用 Google 地圖規劃步行路線後，按「新增停靠站」，在半路選一間你沒去過的店或公園當中途點，地圖就會帶你繞進陌生街區。走完記下你發現的一件事。", "twist": "讓走過的人在路線上留下一句話或一張照片，下一個迷路的人會在同一個轉角收到它。", "how": ["不寫程式的版本：出門前在目的地附近隨機挑一個沒去過的地點，設成停靠站，就是手動的迷路模式。", "做成網頁：用 OpenStreetMap 地圖加免費的路線服務（例如 OSRM），先算出最短路線，再在路線兩側 300 公尺內隨機選一點當中途點，重新算一次路線。", "加一條規則：新路線只能比原本多 10~15 分鐘，超過就重抽一個中途點。", "做成 App：畫面上放一顆「迷路」按鈕，再加上轉角留言和照片，讓下一個人收到。"]}
-];
-/*IDEAS-END*/
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const WD = ['星期日','星期一','星期二','星期三','星期四','星期五','星期六'];
-const list = IDEAS.slice().sort((a, b) => b.date.localeCompare(a.date));
+const safeUrl = u => /^https:\/\//.test(u) ? u : '#';
+const WD = ['日','一','二','三','四','五','六'];
 const parse = d => { const [y, m, dd] = d.split('-').map(Number); return new Date(y, m - 1, dd); };
-let idx = 0;
+const longDate = d => { const x = parse(d); return `${x.getMonth() + 1} 月 ${x.getDate()} 日　星期${WD[x.getDay()]}`; };
+const getJSON = async p => { try { const r = await fetch(p, {cache: 'no-cache'}); return r.ok ? await r.json() : null; } catch { return null; } };
 
-const fromHash = () => { const h = location.hash.slice(1).replace(/^d-/, ''); const i = list.findIndex(x => x.date === h); return i < 0 ? 0 : i; };
+let ideas = [], newsDates = [], days = [], cur = '', view = 'today';
+const newsCache = {};
 
-function show(i, anim) {
-  idx = Math.max(0, Math.min(list.length - 1, i));
-  const it = list[idx], s = $('sheet');
-  if (!it) { s.innerHTML = '<div class="body"><h2>第一張點子還在路上</h2></div>'; return; }
-  const d = parse(it.date);
-  s.innerHTML = `<div class="rings"><i></i><i></i><i></i><i></i></div>
-  <div class="head"><div class="day">${d.getDate()}</div>
-    <div class="meta"><div class="ym">${d.getFullYear()} 年 ${d.getMonth() + 1} 月</div><div class="wd">${WD[d.getDay()]}・第 ${list.length - idx} 張</div><span class="tag">${esc(it.tag)}</span></div></div>
-  <div class="body"><h2>${esc(it.title)}</h2><p class="note">這是一個點子，市面上還沒有現成的；下面教你先用現有工具玩，以及怎麼把它做出來。</p><p class="pitch">${esc(it.pitch)}</p>
-    ${it.demo ? '<div class="demo"><h3>動手玩簡易版</h3><iframe sandbox="allow-scripts" title="互動示範"></iframe></div>' : ''}
-    <div class="cols"><div><h3>為什麼有趣</h3><p>${esc(it.why)}</p></div>
-    <div><h3>今天就能試（用現有工具）</h3><p>${esc(it.try)}</p></div>
-    <div><h3>再玩大一點</h3><p>${esc(it.twist)}</p></div></div>
-    ${Array.isArray(it.how) && it.how.length ? `<div class="how"><h3>怎麼把它做出來</h3><ol>${it.how.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>` : ''}</div>`;
-  const fr = s.querySelector('iframe');
-  if (fr) fr.srcdoc = frameDoc(it.demo);
-  if (anim) { s.classList.remove('flip'); void s.offsetWidth; s.classList.add('flip'); }
-  $('prev').disabled = idx >= list.length - 1;
-  $('next').disabled = idx <= 0;
-  $('today').disabled = idx === 0;
-  const h = idx === 0 ? '' : '#d-' + it.date;
-  if (location.hash !== h) history.replaceState(null, '', h || location.pathname + location.search);
-  renderGrid();
+// The demo runs in a sandboxed frame: resolve each colour token to plain rgb() so it matches the current theme.
+function tokens() {
+  const p = document.createElement('i'); document.body.appendChild(p);
+  const r = n => { p.style.color = `var(${n})`; return getComputedStyle(p).color; };
+  const t = {ink: r('--ink'), paper: r('--card'), red: r('--acc'), acc: r('--warn'), mute: r('--mute'), soft: r('--soft'), block: r('--line')};
+  p.remove(); return t;
 }
-
-// Demo runs in a sandboxed frame (no access to this page); colours are passed in so it follows the theme.
 function frameDoc(html) {
-  const cs = getComputedStyle(document.body), v = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-  const ink = cs.color, paper = getComputedStyle($('sheet')).backgroundColor;
+  const t = tokens(), dark = matchMedia('(prefers-color-scheme: dark)').matches;
   return `<!DOCTYPE html><meta charset="utf-8"><style>
-:root{--ink:${ink};--paper:${paper};--red:${v('--red')};--acc:#f2b705;--mute:${v('--mute')};--soft:color-mix(in srgb,${ink} 6%,${paper});--block:color-mix(in srgb,${ink} 14%,${paper})}
-*{box-sizing:border-box}body{margin:0;padding:14px;background:var(--paper);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif}
-button,input,select{font:inherit;font-size:16px}button{min-height:44px;padding:8px 16px;border-radius:99px;border:2px solid var(--ink);background:transparent;color:var(--ink);font-weight:700;cursor:pointer}
-button.pri{background:var(--red);border-color:var(--red);color:#fff}button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-input,select{padding:8px 10px;border:2px solid var(--block);border-radius:8px;background:var(--paper);color:var(--ink)}
+:root{color-scheme:${dark ? 'dark' : 'light'};--ink:${t.ink};--paper:${t.paper};--red:${t.red};--acc:${t.acc};--mute:${t.mute};--soft:${t.soft};--block:${t.block}}
+*{box-sizing:border-box}body{margin:0;padding:16px;background:var(--paper);color:var(--ink);font:16px/1.6 "Noto Sans TC",system-ui,sans-serif}
+button,input,select{font:inherit;font-size:16px}button{min-height:44px;padding:8px 16px;border-radius:99px;border:1px solid var(--block);background:transparent;color:var(--ink);font-weight:700;cursor:pointer}
+button.pri{background:var(--red);border-color:var(--red);color:var(--paper)}button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+input,select{padding:8px 10px;border:1px solid var(--block);border-radius:8px;background:var(--paper);color:var(--ink)}
 </style>${html}<script>{const f=()=>parent.postMessage({demoH:document.body.scrollHeight},'*');new ResizeObserver(f).observe(document.body);f()}<\/script>`;
 }
-addEventListener('message', e => { const fr = $('sheet').querySelector('iframe'); if (fr && e.source === fr.contentWindow && typeof e.data?.demoH === 'number') fr.style.height = Math.min(Math.max(e.data.demoH, 120), 1400) + 'px'; });
+addEventListener('message', e => { const fr = document.querySelector('.demo iframe'); if (fr && e.source === fr.contentWindow && typeof e.data?.demoH === 'number') fr.style.height = Math.min(Math.max(e.data.demoH, 120), 1400) + 'px'; });
 
-function renderGrid() {
-  const q = $('q').value.trim().toLowerCase();
-  const rows = list.map((it, i) => ({it, i})).filter(({it}) => !q || [it.title, it.tag, it.pitch, it.why, it.try, it.twist].join(' ').toLowerCase().includes(q));
-  $('grid').innerHTML = rows.length ? rows.map(({it, i}) => { const d = parse(it.date);
-    return `<button type="button" class="card${i === idx ? ' on' : ''}" data-i="${i}"><b>${d.getDate()}</b><div><small>${d.getMonth() + 1} 月・${esc(it.tag)}</small><span>${esc(it.title)}</span></div></button>`; }).join('')
-    : '<p class="empty">找不到符合的點子。</p>';
+async function renderToday() {
+  $('dTitle').textContent = longDate(cur);
+  if (!(cur in newsCache)) newsCache[cur] = newsDates.includes(cur) ? await getJSON(`data/news/${cur}.json`) : null;
+  const n = newsCache[cur], it = ideas.find(x => x.date === cur);
+  const count = n ? n.categories.reduce((s, c) => s + c.items.length, 0) : 0;
+  $('dSub').textContent = [n ? `${n.categories.length} 類、${count} 則重點新聞` : '', it ? '1 個點子' : ''].filter(Boolean).join('・') || '這天沒有內容';
+  $('lead').innerHTML = it ? `<div><p class="kicker">今日點子・${esc(it.tag)}</p><h2>${esc(it.title)}</h2><p>${esc(it.pitch)}</p>
+    <a class="btn" href="#idea-${esc(it.date)}">打開動手玩簡易版 →</a></div>
+    <aside class="quick"><h3>今天就能試</h3><p>${esc(it.try)}</p></aside>`
+    : '<p class="empty">這天沒有點子。</p>';
+  $('news').innerHTML = n ? n.categories.map(c => `<section class="cat"><h2>${esc(c.name)}<span>${c.items.length} 則</span></h2><ol>${
+    c.items.map(x => `<li><a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a><p>${esc(x.summary)}</p><div class="meta">${esc(x.source)}・${esc(x.published)}</div></li>`).join('')
+  }</ol></section>`).join('') : '<p class="empty">這天的新聞還沒整理好，每天早上 7 點更新。</p>';
 }
 
-$('count').textContent = `已累積 ${list.length} 個點子`;
-$('prev').addEventListener('click', () => show(idx + 1, true));
-$('next').addEventListener('click', () => show(idx - 1, true));
-$('today').addEventListener('click', () => show(0, true));
-$('q').addEventListener('input', renderGrid);
-$('grid').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) { show(+c.dataset.i, true); window.scrollTo({top: 0, behavior: 'smooth'}); } });
-addEventListener('keydown', e => { if (e.target.matches('input')) return; if (e.key === 'ArrowLeft') show(idx + 1, true); if (e.key === 'ArrowRight') show(idx - 1, true); });
-addEventListener('hashchange', () => show(fromHash(), true));
-show(fromHash(), false);
+function renderIdea() {
+  const i = Math.max(0, ideas.findIndex(x => x.date <= cur));
+  const it = ideas[i];
+  if (!it) { $('idea').innerHTML = '<p class="empty">還沒有點子。</p>'; return; }
+  $('idea').innerHTML = `<div class="idea-head"><p class="kicker">${esc(longDate(it.date))}・${esc(it.tag)}</p>
+    <div><button class="btn ghost" id="older" type="button" ${i >= ideas.length - 1 ? 'disabled' : ''}>← 前一個</button> <button class="btn ghost" id="newer" type="button" ${i <= 0 ? 'disabled' : ''}>後一個 →</button></div></div>
+    <h1>${esc(it.title)}</h1><p class="note">這是一個點子，市面上還沒有現成的；先動手玩簡易版，再看怎麼用現有工具做出來。</p>
+    <p class="pitch">${esc(it.pitch)}</p>
+    ${it.demo ? '<div class="demo"><h3>動手玩簡易版</h3><iframe sandbox="allow-scripts" title="互動簡易版"></iframe></div>' : ''}
+    <div class="cols"><div><h3>為什麼有趣</h3><p>${esc(it.why)}</p></div><div><h3>今天就能試（用現有工具）</h3><p>${esc(it.try)}</p></div><div><h3>再玩大一點</h3><p>${esc(it.twist)}</p></div></div>
+    ${Array.isArray(it.how) ? `<div class="how"><h3>怎麼把它做出來</h3><ol>${it.how.map(s => `<li>${esc(s)}</li>`).join('')}</ol></div>` : ''}`;
+  const fr = $('idea').querySelector('iframe'); if (fr) fr.srcdoc = frameDoc(it.demo);
+  $('older').onclick = () => go('idea', ideas[i + 1].date);
+  $('newer').onclick = () => go('idea', ideas[i - 1].date);
+  renderGrid(it.date);
+}
+
+function renderGrid(on) {
+  const q = $('q').value.trim().toLowerCase();
+  const rows = ideas.filter(it => !q || [it.title, it.tag, it.pitch, it.why, it.try, it.twist].join(' ').toLowerCase().includes(q));
+  $('grid').innerHTML = rows.length ? rows.map(it => `<a class="card${it.date === on ? ' on' : ''}" href="#idea-${esc(it.date)}"><small>${esc(longDate(it.date))}・${esc(it.tag)}</small><span>${esc(it.title)}</span></a>`).join('') : '<p class="empty">找不到符合的點子。</p>';
+}
+
+function go(v, d) { location.hash = v === 'idea' ? `idea-${d}` : (d === days[0] ? 'today' : `today-${d}`); }
+
+async function route() {
+  const m = location.hash.match(/^#(today|idea)(?:-(\d{4}-\d{2}-\d{2}))?$/);
+  view = m ? m[1] : 'today';
+  cur = m && m[2] && days.includes(m[2]) ? m[2] : days[0];
+  $('day').value = cur;
+  $('vToday').hidden = view !== 'today';
+  $('vIdea').hidden = view !== 'idea';
+  $('navToday').setAttribute('aria-current', view === 'today' ? 'page' : 'false');
+  $('navIdea').setAttribute('aria-current', view === 'idea' ? 'page' : 'false');
+  if (view === 'today') await renderToday(); else renderIdea();
+  scrollTo({top: 0});
+}
+
+async function start() {
+  const [i, n] = await Promise.all([getJSON('data/ideas.json'), getJSON('data/news/index.json')]);
+  ideas = (i || []).sort((a, b) => b.date.localeCompare(a.date));
+  newsDates = n || [];
+  days = [...new Set([...newsDates, ...ideas.map(x => x.date)])].sort((a, b) => b.localeCompare(a));
+  if (!days.length) { $('dSub').textContent = '還沒有內容。'; return; }
+  $('day').innerHTML = days.map((d, k) => `<option value="${esc(d)}">${k === 0 ? '最新・' : ''}${esc(longDate(d))}</option>`).join('');
+  $('day').addEventListener('change', e => go(view, e.target.value));
+  $('q').addEventListener('input', () => renderGrid(cur));
+  addEventListener('hashchange', route);
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (view === 'idea') renderIdea(); });
+  route();
+}
+start();
 }
 </script>
 </body>
