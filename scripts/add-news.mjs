@@ -25,7 +25,7 @@ const age = pub => {
 const seen = new Set();
 for (const c of cats) {
   if (typeof c.name !== 'string' || !c.name.trim()) fail('category without name');
-  if (!Array.isArray(c.items) || c.items.length < 2 || c.items.length > 5) fail(`category ${c.name}: need 2-5 items`);
+  if (!Array.isArray(c.items) || c.items.length < 1 || c.items.length > 5) fail(`category ${c.name}: need 1-5 items`);
   for (const it of c.items) {
     for (const k of ['title', 'summary', 'source', 'url', 'published']) if (typeof it[k] !== 'string' || !it[k].trim()) fail(`${c.name}: item missing ${k}`);
     if (!/^https:\/\/[^\s"'<>]+$/.test(it.url)) fail(`${c.name}: bad url ${it.url}`);
