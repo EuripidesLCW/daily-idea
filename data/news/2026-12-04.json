@@ -1,0 +1,134 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-03T16:48:13.850Z",
+ "categories": [
+  {
+   "name": "台灣",
+   "items": [
+    {
+     "title": "卓榮泰要求中選會查明九合一選票錯置、名冊遺失是否為行政疏失",
+     "summary": "行政院長卓榮泰表示選舉整體順利，但花蓮、雲林等地仍有司法程序待處理，要求中選會督促地方選委會釐清選票錯置與名冊遺失的原因。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202612030110.aspx",
+     "published": "12/3"
+    },
+    {
+     "title": "民進黨批藍營選後急向北京示好，呼籲勿忽視國安",
+     "summary": "九合一選舉落幕後，金門縣長當選人陳玉珍赴北京會見國台辦主任宋濤。民進黨中國部認為，兩岸交流必須建立在對等與尊嚴之上。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202612030048.aspx",
+     "published": "12/3"
+    },
+    {
+     "title": "陽明山磁山協會疑詐財、涉凌虐信徒致死，北市警逮主嫌送辦",
+     "summary": "台北市警方偵辦陽明山磁山協會案，逮捕包括周姓主嫌在內共19名被告及關係人到案，案情涉及疑似詐財與信徒遭凌虐致死。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/asoc/202612030057.aspx",
+     "published": "12/3"
+    }
+   ]
+  },
+  {
+   "name": "國際",
+   "items": [
+    {
+     "title": "俄軍無人機與飛彈大規模空襲烏克蘭，全境至少24死，德國駐基輔使館受波及",
+     "summary": "烏克蘭內政部統計各地至少24人死亡，德國外長證實駐基輔大使館受損。這是近期規模較大的一波空襲，凸顯戰事持續升溫。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/aopl/202612030029.aspx",
+     "published": "12/3"
+    },
+    {
+     "title": "俄羅斯襲擊基輔購物中心，造成4人喪命",
+     "summary": "基輔市長克里契科表示，奧伯隆區一間購物中心遭襲，4人遇害、另有民眾受傷，平民設施再度成為攻擊目標。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/aopl/202612030247.aspx",
+     "published": "12/3"
+    }
+   ]
+  },
+  {
+   "name": "財經",
+   "items": [
+    {
+     "title": "台股大漲791點收42043點，AI概念股與LEO族群帶動站上4萬2",
+     "summary": "加權指數3日終場上漲791.08點，收在42043.09點，櫃買指數也大漲，電子與AI相關個股領漲，推升市場買氣。",
+     "source": "鉅亨網",
+     "url": "https://news.cnyes.com/news/id/6679219",
+     "published": "12/3"
+    },
+    {
+     "title": "93名經濟學家全押Fed下週升息，明年恐再升",
+     "summary": "路透調查顯示受訪經濟學家全數預期聯準會12月升息1碼，超過半數認為之後還會再升，這將牽動全球資金與台股走勢。",
+     "source": "鉅亨網",
+     "url": "https://news.cnyes.com/news/id/6678517",
+     "published": "12/3"
+    }
+   ]
+  },
+  {
+   "name": "科技",
+   "items": [
+    {
+     "title": "黃仁勳首赴參院公開聽證會，國安與私人關係料成焦點",
+     "summary": "輝達執行長黃仁勳將首度出席美國參議院公開聽證會，外界關注晶片流向、對中出口管制與國安議題。",
+     "source": "中央社",
+     "url": "https://cna.com.tw/news/aopl/202612030334.aspx",
+     "published": "12/3"
+    },
+    {
+     "title": "CNBC：輝達晶片助訓練中國衛星AI，遭伊朗用於鎖定美軍目標",
+     "summary": "中央社引述CNBC報導，輝達晶片被用來協助訓練中國的衛星AI，並傳出遭伊朗用於鎖定美軍目標，使晶片管制議題再受關注。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/aopl/202612030327.aspx",
+     "published": "12/3"
+    }
+   ]
+  },
+  {
+   "name": "AI",
+   "items": [
+    {
+     "title": "科技巨頭聯名疾呼升級加密技術，美國安局示警AI新發現構成威脅",
+     "summary": "多家科技業者聯名呼應美國政府升級加密技術的呼籲，起因是美國安局示警AI的新研究發現可能威脅現行加密安全。",
+     "source": "中央社",
+     "url": "https://cna.com.tw/news/ait/202612030260.aspx",
+     "published": "12/3"
+    },
+    {
+     "title": "頂尖AI開發者公開表示，不信任自己能控制所開發的技術",
+     "summary": "Axios報導Anthropic、OpenAI與Google的主事者近日公開呼籲加強管制，反映業界對先進AI風險的擔憂升高。",
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+     "published": "12/2"
+    }
+   ]
+  },
+  {
+   "name": "科學與健康",
+   "items": [
+    {
+     "title": "肝基會攜7-11腹超篩檢逾26萬人次，116年起增肝纖維化檢查",
+     "summary": "肝病防治學術基金會與超商合作的篩檢累計服務逾26萬人次，2027年起部分場次將加入FIB-4指標，及早評估風險並轉介。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/ahel/202612030120.aspx",
+     "published": "12/3"
+    },
+    {
+     "title": "AI創新獎聚焦智慧醫療，胰臟癌影像輔助判讀獲肯定",
+     "summary": "國科會在台灣醫療科技展頒發AI創新獎，共收435件提案，其中胰臟癌影像輔助判讀工具協助醫師辨識疑似病灶。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612030245.aspx",
+     "published": "12/3"
+    },
+    {
+     "title": "屏基研發擬真瘻管模組與珍奶不翻杯，醫療創新獲發明展金牌",
+     "summary": "屏東基督教醫院的擬真瘻管模組可用於洗腎護理人員訓練，珍奶不翻杯則降低兒童服藥時藥液傾倒與污染的風險。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202612030266.aspx",
+     "published": "12/3"
+    }
+   ]
+  }
+ ]
+}
