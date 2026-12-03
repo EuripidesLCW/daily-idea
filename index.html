@@ -227,6 +227,32 @@ const pushRatings = () => {
 };
 const queueSync = () => { if (!token()) return; clearTimeout(syncTimer); syncTimer = setTimeout(pushRatings, 1500); };
 let repaint = () => {};
+// Pull: the newest feedback file in the repo is the shared state. If it is newer than this device's
+// last rating change ('marksAt'), it replaces local ratings, so phone and computer converge.
+// ponytail: last-writer-wins per whole snapshot, no per-idea merge; fine for one reader.
+let pulling = false;
+const pullRatings = () => {
+  if (pulling) return Promise.resolve();
+  pulling = true;
+  const get = path => fetch(API + path, { cache: 'no-store', headers: token() ? { Authorization: 'Bearer ' + token(), Accept: 'application/vnd.github+json' } : { Accept: 'application/vnd.github+json' } })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); });
+  return get('/contents/data/feedback')
+    .then(list => {
+      const names = list.map(f => f.name).filter(n => /\.json$/.test(n)).sort();
+      if (!names.length) return;
+      return get('/contents/data/feedback/' + names[names.length - 1]).then(f => {
+        const j = JSON.parse(decodeURIComponent(escape(atob(f.content.replace(/\s/g, '')))));
+        if (!j.generated || !Array.isArray(j.ratings) || j.generated <= load('marksAt', '')) return;
+        Object.keys(marks).forEach(d => { delete marks[d].rate; delete marks[d].fav; });
+        j.ratings.forEach(x => { const m = mark(x.date); if (x.rate) m.rate = x.rate; if (x.fav) m.fav = true; });
+        save('marks', marks); save('marksAt', j.generated); save('synced', JSON.stringify(snapshot()));
+        syncNote = '<span class="ok">已載入雲端最新評分</span>';
+        route();
+      });
+    })
+    .catch(() => {})
+    .then(() => { pulling = false; });
+};
 const hasSteps = it => Array.isArray(it.steps) && it.steps.length > 0;
 const PAGE = 12;
 // lists are newest first: the date itself if present, else the closest earlier one, else the oldest
@@ -352,7 +378,7 @@ function renderIdea() {
     const b = e.target.closest ? e.target.closest('button') : e.target; if (!b) return;
     const m = mark(it.date), r = Number(b.getAttribute('data-r'));
     if (r) m.rate = m.rate === r ? 0 : r; else if (b.getAttribute('data-fav')) m.fav = !m.fav;
-    save('marks', marks); syncNote = ''; paintRate(); renderGrid(it.date); queueSync();
+    save('marks', marks); save('marksAt', new Date().toISOString()); syncNote = ''; paintRate(); renderGrid(it.date); queueSync();
   };
   renderGrid(it.date);
 }
@@ -407,6 +433,8 @@ async function start() {
   $('filters').addEventListener('click', e => { const f = e.target.getAttribute('data-f'); if (f) { filter = f; shown = PAGE; renderGrid(cur); } });
   addEventListener('hashchange', route);
   route();
+  pullRatings();
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) pullRatings(); });
 }
 start().catch(e => { $('dSub').textContent = '載入失敗：' + e.message; });
 })();
