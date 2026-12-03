@@ -43,6 +43,17 @@ const tops = cats.flatMap(c => c.items.filter(it => it.top));
 if (tops.length !== 3) fail(`mark exactly 3 items "top": true (today's three most important), got ${tops.length}`);
 if (cats.some(c => c.name.trim() === '八卦' && c.items.some(it => it.top))) fail('八卦 items cannot be top stories');
 
+// Optional "videos": 0-5 YouTube clips for the 今日影片 strip, each { title, source (channel), url } — url verbatim from search.
+const YT = /^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|live\/)|youtu\.be\/)([\w-]{11})(?![\w-])/;
+const vlist = news.videos == null ? [] : news.videos;
+if (!Array.isArray(vlist) || vlist.length > 5) fail('videos must be an array of at most 5');
+const videos = vlist.map(v => {
+  if (!v || [v.title, v.source].some(t => typeof t !== 'string' || !t.trim() || /[<>\n]/.test(t))) fail('video needs title and source (one line, no HTML)');
+  const m = YT.exec(v.url || ''); if (!m) fail(`video 「${v.title}」: url must be a YouTube video link from the search result, got ${v.url}`);
+  return { title: v.title.trim(), source: v.source.trim(), yt: m[1] };
+});
+if (new Set(videos.map(v => v.yt)).size !== videos.length) fail('duplicate video');
+
 // Source diversity: many outlets, none dominating.
 const all = cats.flatMap(c => c.items.map(it => it.source.trim()));
 const tally = {};
@@ -57,6 +68,7 @@ for (const c of cats) {
 }
 
 const out = { date, generated: new Date().toISOString(), categories: cats.map(c => ({ name: c.name.trim(), items: c.items.map(({ title, summary, source, url, published, top, why }) => Object.assign({ title, summary, source, url, published }, top ? { top: true, why } : {})) })) };
+if (videos.length) out.videos = videos;
 writeFileSync(`data/news/${date}.json`, JSON.stringify(out, null, 1) + '\n');
 
 const idxFile = 'data/news/index.json';
@@ -64,4 +76,4 @@ const idx = JSON.parse(readFileSync(idxFile, 'utf8')).filter(d => d !== date);
 idx.unshift(date);
 idx.sort((a, b) => b.localeCompare(a));
 writeFileSync(idxFile, JSON.stringify(idx) + '\n');
-console.log(`OK: news for ${date}: ${out.categories.map(c => c.name + ' ' + c.items.length).join('、')}`);
+console.log(`OK: news for ${date}: ${out.categories.map(c => c.name + ' ' + c.items.length).join('、')}${videos.length ? `、影片 ${videos.length}` : ''}`);

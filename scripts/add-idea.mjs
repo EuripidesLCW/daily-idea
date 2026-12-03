@@ -31,6 +31,15 @@ for (const x of idea.similar) {
   if (!x || !str(x.name) || !str(x.what)) fail('similar item needs name and what');
   if (!/^https:\/\/[^\s"'<>]+$/.test(x.url || '')) fail(`similar ${x.name}: url must be the https address from the search result`);
 }
+// Optional "video": { title, source (channel), url } — one YouTube clip that shows the idea or a similar product in action.
+const YT = /^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|live\/)|youtu\.be\/)([\w-]{11})(?![\w-])/;
+let video = null;
+if (idea.video != null) {
+  const v = idea.video, m = YT.exec((v && v.url) || '');
+  if (!v || !str(v.title) || !str(v.source)) fail('video needs title and source (one line, no HTML)');
+  if (!m) fail(`video url must be a YouTube video link from the search result, got ${v.url}`);
+  video = { title: v.title.trim(), source: v.source.trim(), yt: m[1] };
+}
 if (demo.length > 6000) fail(`demo too long (${demo.length} chars)`);
 if (demo.length < 1200) fail(`demo too thin (${demo.length} chars): give it a scenario, at least two steps of interaction and an explained result`);
 if ((demo.match(/addEventListener\(|\.on(click|input|change)\s*=|\son(click|input|change)=/g) || []).length < 2) fail('demo needs at least two interactions (event handlers)');
@@ -49,8 +58,8 @@ const ideas = JSON.parse(readFileSync(file, 'utf8'));
 if (ideas.some(x => x.date === date)) { console.log(`SKIP: idea for ${date} already exists`); process.exit(0); }
 if (ideas.some(x => x.title === idea.title)) fail('duplicate title');
 
-ideas.unshift({ date, tag: idea.tag, title: idea.title, pitch: idea.pitch, why: idea.why, try: idea.steps.join('；'), twist: idea.twist, how: idea.how,
-  difficulty: idea.difficulty, cost: idea.cost, time: idea.time, steps: idea.steps, similar: idea.similar.map(x => ({ name: x.name, what: x.what, url: x.url })), diff: idea.diff, demo });
+ideas.unshift(Object.assign({ date, tag: idea.tag, title: idea.title, pitch: idea.pitch, why: idea.why, try: idea.steps.join('；'), twist: idea.twist, how: idea.how,
+  difficulty: idea.difficulty, cost: idea.cost, time: idea.time, steps: idea.steps, similar: idea.similar.map(x => ({ name: x.name, what: x.what, url: x.url })), diff: idea.diff, demo }, video ? { video } : {}));
 ideas.sort((a, b) => b.date.localeCompare(a.date));
 writeFileSync(file, '[\n' + ideas.map(x => JSON.stringify(x)).join(',\n') + '\n]\n');
 JSON.parse(readFileSync(file, 'utf8'));
