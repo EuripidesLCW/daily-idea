@@ -105,6 +105,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,.pick:focus-within{outl
 .star{width:36px;height:44px;padding:0;border:0;background:transparent;font-size:26px;line-height:1;color:var(--mute);cursor:pointer}
 .star.on{color:var(--warn)}
 .fav{margin-left:auto}
+.sync{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:10px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2)}
+.sync .btn{min-height:40px;padding:8px 16px;font-size:14px}
+.sync small{flex-basis:100%;color:var(--mute);font-size:13px}
 .fav[aria-pressed=true]{color:var(--warn);border-color:var(--warn)}
 .filters{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;margin:0 0 12px}
 .fbtn{flex:none;min-height:38px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
@@ -176,6 +179,16 @@ const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } cat
 const marks = load('marks', {});
 const mark = d => marks[d] || (marks[d] = {});
 const peek = d => marks[d] || {};
+// Ratings live on this phone. "同步給雲端" opens GitHub's new-file page pre-filled with a snapshot;
+// one tap on Commit stores it in the repo, where the daily cloud run reads the newest file. No token in the page.
+const NEW_FILE = 'https://github.com/EuripidesLCW/daily-idea/new/main';
+const snapshot = () => ideas.filter(it => peek(it.date).rate || peek(it.date).fav)
+  .map(it => ({ date: it.date, title: it.title, tag: it.tag, rate: peek(it.date).rate || 0, fav: !!peek(it.date).fav }));
+const syncUrl = list => {
+  const n = new Date(), p = v => (v < 10 ? '0' : '') + v;
+  const stamp = `${n.getFullYear()}-${p(n.getMonth() + 1)}-${p(n.getDate())}-${p(n.getHours())}${p(n.getMinutes())}${p(n.getSeconds())}`;
+  return `${NEW_FILE}?filename=${encodeURIComponent(`data/feedback/${stamp}.json`)}&value=${encodeURIComponent(JSON.stringify({ generated: n.toISOString(), ratings: list }, null, 1))}`;
+};
 const hasSteps = it => Array.isArray(it.steps) && it.steps.length > 0;
 const PAGE = 12;
 // lists are newest first: the date itself if present, else the closest earlier one, else the oldest
@@ -234,6 +247,15 @@ async function renderToday() {
   }</ol></section>`).join('') : '<p class="empty">這天的新聞還沒整理好，每天早上 7 點更新。</p>';
 }
 
+function syncBox() {
+  const list = snapshot();
+  if (!list.length) return '';
+  const fresh = JSON.stringify(list) === load('synced', '');
+  return `<div class="sync"><span>${fresh ? '雲端已收到你目前的評分' : `你評過 ${list.length} 個點子，還有變更沒給雲端`}</span>
+    <a class="btn ghost" id="syncBtn" href="${esc(syncUrl(list))}" target="_blank" rel="noopener">同步給雲端</a>
+    <small>會打開 GitHub 並自動填好內容，按綠色「Commit changes」就完成。之後的點子會多往你喜歡的方向走。</small></div>`;
+}
+
 function renderIdea() {
   const i = Math.max(0, ideas.findIndex(x => x.date <= cur));
   const it = ideas[i];
@@ -258,11 +280,12 @@ function renderIdea() {
   const paintRate = () => {
     const m = mark(it.date), r = m.rate || 0;
     $('rate').innerHTML = `<span class="lbl">你覺得這個點子</span>${[1, 2, 3, 4, 5].map(n => `<button class="star${n <= r ? ' on' : ''}" type="button" data-r="${n}" aria-label="${n} 顆星" aria-pressed="${n === r}">${n <= r ? '★' : '☆'}</button>`).join('')}
-      <button class="btn ghost fav" type="button" data-fav="1" aria-pressed="${!!m.fav}">${m.fav ? '★ 已收藏' : '☆ 收藏'}</button>`;
+      <button class="btn ghost fav" type="button" data-fav="1" aria-pressed="${!!m.fav}">${m.fav ? '★ 已收藏' : '☆ 收藏'}</button>${syncBox()}`;
   };
   paintRate();
   $('idea').onchange = e => { const k = e.target.getAttribute('data-k'); if (k == null) return; done[k] = e.target.checked; save('steps-' + it.date, done); };
   $('rate').onclick = e => {
+    if (e.target.id === 'syncBtn') { save('synced', JSON.stringify(snapshot())); setTimeout(paintRate, 300); return; }
     const b = e.target.closest ? e.target.closest('button') : e.target; if (!b) return;
     const m = mark(it.date), r = Number(b.getAttribute('data-r'));
     if (r) m.rate = m.rate === r ? 0 : r; else if (b.getAttribute('data-fav')) m.fav = !m.fav;
