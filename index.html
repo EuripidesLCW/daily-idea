@@ -328,7 +328,9 @@ const vcard = v => `<div class="vid">${vbox(v.yt, v.title)}
 // News card media: the story's own TV clip if there is one, else the outlet's photo; neither = text only.
 // Always renders the same 16:9 slot; the category cover sits underneath and shows while loading or if the media fails.
 const nmedia = (x, cat) => {
-  const cover = `<span class="ncover"><i>${esc(cat)}</i><b>${esc(x.title)}</b><small>${esc(x.source)}</small></span>`;
+  // Big text = the summary's first sentence (the headline is already printed below the card).
+  const lead = (/^[^。！？!?]+[。！？!?]?/.exec(x.summary || '') || [x.title])[0];
+  const cover = `<span class="ncover"><i>${esc(cat)}</i><b>${esc(lead.length >= 8 ? lead : x.summary || x.title)}</b><small>${esc(x.source)}</small></span>`;
   if (okVid(x)) return vbox(x.yt, x.title, ' nmedia').replace('<button', cover + '<button');
   return `<a class="nimg nmedia" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${cover}${
     /^https:\/\//.test(x.image || '') ? `<img src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}</a>`;
