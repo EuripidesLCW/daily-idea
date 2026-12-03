@@ -174,7 +174,11 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
 .ncover i{font-style:normal;font-size:13px;font-weight:700;color:var(--acc);letter-spacing:.1em}
 .ncover b{font:700 clamp(18px,2.2vw,24px)/1.4 "Noto Serif TC",serif;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .ncover small{font-size:13px;color:var(--mute)}
-.tops .ncover{gap:5px}.tops .ncover b{font-size:16px;-webkit-line-clamp:2}
+.tops .ncover{gap:4px;padding:5% 7%}.tops .ncover b{font-size:16px;-webkit-line-clamp:3}
+/* Headline is inside the card: hide the text headline and let the summary take its two lines, so rows stay aligned. */
+.cat li.noimg>a:not(.nmedia),.tops li.noimg>div>a{display:none}
+.cat li.noimg p.sum{-webkit-line-clamp:4}
+@media(min-width:821px){.cat li.noimg p.sum{min-height:6.4em}}
 /* Fixed text rhythm: 2-line titles and summaries, 1-line meta, so neighbouring cards line up. */
 .cat li a,.tops a{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}
 .cat li p.sum{line-height:1.6;min-height:3.2em}
@@ -328,13 +332,14 @@ const vcard = v => `<div class="vid">${vbox(v.yt, v.title)}
 // News card media: the story's own TV clip if there is one, else the outlet's photo; neither = text only.
 // Always renders the same 16:9 slot; the category cover sits underneath and shows while loading or if the media fails.
 const nmedia = (x, cat) => {
-  // Big text = the summary's first sentence (the headline is already printed below the card).
-  const lead = (/^[^。！？!?]+[。！？!?]?/.exec(x.summary || '') || [x.title])[0];
-  const cover = `<span class="ncover"><i>${esc(cat)}</i><b>${esc(lead.length >= 8 ? lead : x.summary || x.title)}</b><small>${esc(x.source)}</small></span>`;
+  // No photo: the headline moves into the card (and the text headline below is hidden via li.noimg).
+  const cover = `<span class="ncover"><i>${esc(cat)}</i><b>${esc(x.title)}</b><small>${esc(x.source)}</small></span>`;
   if (okVid(x)) return vbox(x.yt, x.title, ' nmedia').replace('<button', cover + '<button');
-  return `<a class="nimg nmedia" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${cover}${
-    /^https:\/\//.test(x.image || '') ? `<img src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}</a>`;
+  return hasPic(x) ? `<a class="nimg nmedia" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${cover}<img src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>`
+    : `<a class="nimg nmedia" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${cover}</a>`;
 };
+const hasPic = x => /^https:\/\//.test(x.image || '');
+const liOpen = x => okVid(x) || hasPic(x) ? '<li>' : '<li class="noimg">';
 document.addEventListener('click', e => {
   const b = e.target.closest && e.target.closest('.vthumb'); if (!b) return;
   const f = document.createElement('iframe');
@@ -349,7 +354,8 @@ document.addEventListener('click', e => {
 const vidCheck = e => {
   const t = e.target; if (!t || t.tagName !== 'IMG' || !t.closest) return;
   const m = t.closest('.nmedia');
-  if (m) { if (e.type === 'error' || t.naturalWidth <= (m.className.indexOf('nimg') >= 0 ? 100 : 200)) { const g = t.closest('.vthumb') || t; g.parentNode.removeChild(g); } return; }
+  if (m) { if (e.type === 'error' || t.naturalWidth <= (m.className.indexOf('nimg') >= 0 ? 100 : 200)) { const g = t.closest('.vthumb') || t; g.parentNode.removeChild(g);
+    if (m.tagName === 'A') { m.removeAttribute('tabindex'); m.removeAttribute('aria-hidden'); const li = m.closest('li'); if (li) li.className += ' noimg'; } } return; }
   if (!t.closest('.vthumb') || (e.type === 'load' && t.naturalWidth > 200)) return;
   const c = t.closest('.vid'), box = c.closest('.vids, .sec'); c.parentNode.removeChild(c);
   if (box && !box.querySelector('.vid')) box.hidden = true;
@@ -408,13 +414,13 @@ async function renderToday() {
   const link = x => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>`;
   const tops = n ? n.categories.reduce((acc, c) => acc.concat(c.items.filter(x => x.top).map(x => ({ x: x, c: c.name }))), []) : [];
   $('tops').innerHTML = tops.length ? `<p class="kicker">今天三件事</p><ol>${tops.map((t, i) =>
-    `<li>${nmedia(t.x, t.c)}<b>${i + 1}</b><div>${link(t.x)}<p>${esc(t.x.why)}</p><div class="meta">${esc(t.c)}・${esc(t.x.source)}</div></div></li>`).join('')}</ol>` : '';
+    `${liOpen(t.x)}${nmedia(t.x, t.c)}<b>${i + 1}</b><div>${link(t.x)}<p>${esc(t.x.why)}</p><div class="meta">${esc(t.c)}・${esc(t.x.source)}</div></div></li>`).join('')}</ol>` : '';
   $('tops').hidden = !tops.length;
   $('cats').innerHTML = n ? n.categories.map((c, i) => `<button class="fbtn" type="button" data-c="${i}" aria-pressed="false">${esc(c.name)}</button>`).join('') : '';
   $('cats').hidden = !n;
   $('news').innerHTML = n ? n.categories.map((c, i) => `<section class="cat" id="cat${i}"><h2>${esc(c.name)}<span>${c.items.length} 則</span></h2>${
     c.name === '八卦' ? '<p class="rumor">網友爆料・未經證實，看看就好</p>' : ''}<ol>${
-    c.items.map(x => `<li>${nmedia(x, c.name)}${link(x)}<p class="sum">${esc(x.summary)}</p><div class="meta">${esc(x.source)}・${esc(x.published)}</div></li>`).join('')
+    c.items.map(x => `${liOpen(x)}${nmedia(x, c.name)}${link(x)}<p class="sum">${esc(x.summary)}</p><div class="meta">${esc(x.source)}・${esc(x.published)}</div></li>`).join('')
   }</ol></section>`).join('') : '<p class="empty">這天的新聞還沒整理好，每天早上 7 點更新。</p>';
   const vs = n && Array.isArray(n.videos) ? n.videos.filter(okVid) : [];
   $('vids').innerHTML = vs.length ? `<p class="kicker">今日影片</p><div class="vrow">${vs.map(vcard).join('')}</div>` : '';
