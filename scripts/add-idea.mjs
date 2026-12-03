@@ -17,7 +17,10 @@ if (demo.length > 6000) fail(`demo too long (${demo.length} chars)`);
 if (/<(html|head|body|!doctype)/i.test(demo)) fail('demo must be a fragment (no html/head/body/doctype)');
 if (/\b(src|href)\s*=\s*["']?https?:/i.test(demo) || /fetch\(|localStorage|alert\(|prompt\(|confirm\(/.test(demo)) fail('demo must be self-contained (no remote resources, fetch, storage or dialogs)');
 
-const scripts = [...demo.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
+// The reader's phone runs an older iOS WebKit: these break the whole demo there.
+if (/\?\.(?!\d)|\?\?|catch\s*\{|\.replaceAll\(|\.at\(|structuredClone|light-dark\(|color-mix\(/.test(demo)) fail('demo uses syntax older iPhones cannot run (?. ?? catch{} replaceAll at() structuredClone light-dark() color-mix()) — rewrite in ES2017');
+
+const scripts =[...demo.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
 if (!scripts.length) fail('demo needs a <script> so it is interactive');
 for (const s of scripts) { try { new vm.Script(s); } catch (e) { fail('demo script syntax: ' + e.message); } }
 
