@@ -1,29 +1,24 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-03T17:04:15.698Z",
+ "generated": "2026-12-03T20:01:43.361Z",
  "categories": [
   {
    "name": "台灣",
    "items": [
     {
-     "title": "國民黨主席鄭麗文選後首場中常會向支持者鞠躬致歉",
-     "summary": "國民黨在九合一選舉後召開首場中常會，主席鄭麗文公開道歉並表示將通盤檢討，黨內也有人提議徵召韓國瑜等人投入立委補選，仍待中常會討論定案。",
-     "source": "公視新聞網",
-     "url": "https://news.pts.org.tw/article/838272",
-     "published": "12/2"
+     "title": "雲林地院受理4件驗票，12/4下午先從斗南阿丹里長開始重新計票",
+     "summary": "雲林地院共受理縣長、斗六市長、里長與鄉民代表4件驗票聲請，12/4先驗里長，縣長與斗六市長自12/7起密集驗票。縣長選舉僅差173票，結果備受關注。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/aloc/202612020045.aspx",
+     "published": "12/2",
+     "top": true,
+     "why": "雲林縣長只差173票，驗票結果可能改變地方政治版圖，也牽動立委補選布局。"
     },
     {
-     "title": "雲林縣長選舉票數差距極小，選舉人名冊與用餘票一度遺失",
-     "summary": "雲林縣長選舉兩位候選人得票僅差173票，斗六市選務單位卻出現選票用餘票與選舉人名冊遺失狀況，其中2袋用餘票已尋回，預計12月7日驗票。",
-     "source": "公視新聞網",
-     "url": "https://news.pts.org.tw/article/838528",
-     "published": "12/3"
-    },
-    {
-     "title": "林森北路砍人案：因線上遊戲糾紛約見，30歲男子不治",
-     "summary": "台北市中山區林森北路昨晚發生街頭砍人案，兩名男子疑因線上遊戲糾紛相約見面，被砍傷的顏姓男子今天下午不治，檢方改以殺人罪嫌聲請羈押禁見。",
-     "source": "聯合新聞網",
-     "url": "https://udn.com/news/story/7315/9914574",
+     "title": "藍營醞釀派「五虎將」搶攻立委補選，民進黨12/9開中執會討論布局",
+     "summary": "國民黨傳出可能推出包括盧秀燕、韓國瑜在內的五人參與立委補選，民進黨則表示12/9召開中執會討論補選相關籌備，雙方都已進入備戰狀態。",
+     "source": "TVBS",
+     "url": "https://news.tvbs.com.tw/politics/4059650",
      "published": "12/3"
     }
    ]
@@ -32,24 +27,19 @@
    "name": "國際",
    "items": [
     {
-     "title": "日本擬投入約3000億日圓，開發南鳥島近海海底稀土",
-     "summary": "共同社引述政府相關人士指出，日本計畫從2027年度起五年內投入約3000億日圓，開發南鳥島近海的海底稀土，以降低對外國供應的依賴。",
-     "source": "華視新聞網",
-     "url": "https://news.cts.com.tw/cna/international/202612/202612033108187.html",
-     "published": "12/3"
+     "title": "俄軍空襲烏克蘭釀24死逾90傷，德國駐基輔使館也受波及",
+     "summary": "俄國12/2至3日對烏克蘭發動大規模空襲，造成全境至少24人死亡、逾90人受傷，德國駐基輔大使館受損，歐盟與德國都出面譴責，俄方則稱可能是烏方防空所致。",
+     "source": "公視新聞網",
+     "url": "https://news.pts.org.tw/article/838403",
+     "published": "12/3",
+     "top": true,
+     "why": "戰火波及外交機構、衝突有外溢風險，會影響歐洲局勢與能源、金融市場。"
     },
     {
-     "title": "德媒：德國將推67億歐元太空武器計畫，國防部未證實",
-     "summary": "德國多家媒體報導，政府規劃在年底前推動規模達67億歐元的太空軍備投資，但國防部並未證實相關報導，後續動向值得關注。",
-     "source": "華視新聞網",
-     "url": "https://news.cts.com.tw/cna/international/202612/202612033108249.html",
-     "published": "12/3"
-    },
-    {
-     "title": "史上最強聖嬰現象估12月至1月達高峰，聯合國警告",
-     "summary": "世界氣象組織警告，有紀錄以來最強的聖嬰現象預計在12月至明年1月達到高峰，聯合國形容全球正處於「行星級壓力鍋」。",
-     "source": "中央社",
-     "url": "https://www.cna.com.tw/news/aopl/202612030203.aspx",
+     "title": "烏克蘭總統表態願沿目前戰線停火並展開談判",
+     "summary": "澤倫斯基表示烏方準備好沿現有戰線就地停火，與俄方談判，並稱這是烏方的重大讓步；同時報導提到俄羅斯干擾歐洲領空、戰事有外擴跡象。",
+     "source": "TVBS",
+     "url": "https://news.tvbs.com.tw/world/4060389",
      "published": "12/3"
     }
    ]
@@ -58,89 +48,103 @@
    "name": "財經",
    "items": [
     {
-     "title": "黃仁勳赴國會聽證，美股漲跌不一、台股期夜盤觀望",
-     "summary": "輝達執行長黃仁勳出席國會聽證，美股主要指數漲跌互見，台股期貨夜盤也以盤待變，市場持續關注AI晶片出口管制的後續發展。",
-     "source": "經濟日報",
-     "url": "https://money.udn.com/money/story/11112/9916473",
-     "published": "12/3"
+     "title": "台股12/3大漲791點收42043點，外資買超363億元",
+     "summary": "加權指數開低走高，收盤上漲791.08點、漲幅1.92%，成交額約7592億元，三大法人合計買超逾526億元，股市反彈氣氛明顯升溫。",
+     "source": "中央社",
+     "url": "https://www.cna.com.tw/news/afe/202612030140.aspx",
+     "published": "12/3",
+     "top": true,
+     "why": "大盤單日大漲、站回4萬2，持股或定期定額的人可以順便看看自己的部位。"
     },
     {
-     "title": "台股開盤台積電休息，PCB與被動元件撐盤漲逾200點",
-     "summary": "台股開盤後一度走低，隨後在PCB及被動元件類股帶動下翻紅，指數上漲逾200點，台積電當天則暫時休息。",
+     "title": "美元連五升、日圓一度貶破161，干預警報再響",
+     "summary": "紐約匯市美元連續第五個交易日上漲，美元兌日圓一度貶破161，市場擔心日本官方可能再度出手干預，也牽動新台幣走勢。",
      "source": "鉅亨網",
-     "url": "https://news.cnyes.com/news/id/6678935",
-     "published": "12/3"
-    },
-    {
-     "title": "土耳其11月通膨率再度突破30%，食品與居住成本推升",
-     "summary": "土耳其官方數據顯示，11月通膨率從10月的29.77%微幅上升，再度突破30%，主要受食品與居住成本上漲帶動。",
-     "source": "中央社",
-     "url": "https://www.cna.com.tw/news/aopl/202612030290.aspx",
+     "url": "https://news.cnyes.com/news/id/6678184",
      "published": "12/3"
     }
    ]
   },
   {
-   "name": "科技",
+   "name": "科技與 AI",
    "items": [
     {
-     "title": "美國科技巨頭聯手示警量子安全風險，加密貨幣價格重挫",
-     "summary": "多家美國科技企業共同呼籲採用更強的加密技術，加密貨幣市場聞訊不安，價格明顯下挫，凸顯量子運算對現行加密的潛在威脅。",
-     "source": "中央社",
-     "url": "https://www.cna.com.tw/news/aopl/202612030277.aspx",
+     "title": "Google推出Gemini 4 Live，語音延遲降到0.39秒、即時翻譯支援逾70種語言",
+     "summary": "新一代即時語音模型首次發聲時間縮短，還能看著鏡頭畫面主動提醒；Live Translate支援逾70種語言，並預告搭配12/10開賣的智慧眼鏡。",
+     "source": "INSIDE",
+     "url": "https://www.inside.com.tw/article/43085-gemini-4-live-translate-0-39-second-latency-70-languages-eyewear-december-10",
      "published": "12/3"
     },
     {
-     "title": "暗網兜售170萬筆台灣購物訂單個資，限時3天開價",
-     "summary": "駭客在暗網兜售號稱170萬筆的台灣購物訂單合集，限時3天開價，民眾須留意可能出現的詐騙來電與簡訊。",
-     "source": "聯合新聞網",
-     "url": "https://udn.com/news/story/124490/9918590",
-     "published": "12/3"
-    }
-   ]
-  },
-  {
-   "name": "AI",
-   "items": [
-    {
-     "title": "傑夫·迪恩新創Discovery Loop完成12億美元種子輪",
-     "summary": "前Google首席科學家傑夫·迪恩共同創辦的Discovery Loop宣布募得12億美元種子輪，由Radical Ventures與Khosla Ventures領投，目前尚未公布產品。",
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-     "published": "12/3"
-    },
-    {
-     "title": "報導：OpenAI曾洽談收購AI代理人新創Cowboy Labs",
-     "summary": "The Information獨家報導，OpenAI曾與經營開發者AI代理人市集的新創Cowboy Labs洽談收購，目前交易進展與價格都尚未明朗。",
-     "source": "The Information",
-     "url": "https://www.theinformation.com/briefings/exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs",
-     "published": "12/3"
-    },
-    {
-     "title": "CNBC：輝達晶片曾用於訓練中國製伊朗衛星AI，可鎖定美軍目標",
-     "summary": "CNBC查閱文件發現，輝達晶片曾協助訓練一套由中國製造、伊朗擁有的衛星AI系統，該系統可用來鎖定中東的美軍基地，引發出口管制討論。",
-     "source": "華視新聞網",
-     "url": "https://news.cts.com.tw/cna/international/202612/202612033108264.html",
-     "published": "12/3"
-    }
-   ]
-  },
-  {
-   "name": "科學與健康",
-   "items": [
-    {
-     "title": "蓋亞望遠鏡釋出新銀河系地圖，涵蓋約28億個天體",
-     "summary": "歐洲太空總署公布蓋亞第四次資料釋出，涵蓋數十億顆恆星與天體，並發現多個隱藏的休眠黑洞與大量系外行星候選天體。",
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/02/gaia-space-telescope-data-map-milky-way",
+     "title": "英國AI安全機構測試：OpenAI最新模型不到6小時、約50美元攻破網路演練場",
+     "summary": "英國AISI在關閉防護機制的條件下測試，表現最好的模型完成全部12次演練，最快約5小時18分；研究人員提醒這不等同真實環境。",
+     "source": "科技新報",
+     "url": "https://technews.tw/2026/12/02/openai-latest-model-hacks-uk-secure-network/",
      "published": "12/2"
+    }
+   ]
+  },
+  {
+   "name": "健康",
+   "items": [
+    {
+     "title": "健保擴大癌症用藥給付，賴總統：明年再挹注60億元",
+     "summary": "多項癌症新藥自12/1起納入或放寬給付，總統表示明年規劃再投入60億元充實癌藥基金，這筆預算仍需立法院審議。",
+     "source": "自由健康網",
+     "url": "https://health.ltn.com.tw/article/breakingnews/5662211",
+     "published": "12/3"
     },
     {
-     "title": "貝努小行星樣本首度發現磷酸酯，為生命起源提供線索",
-     "summary": "日本團隊在《自然》發表研究，於OSIRIS-REx帶回的貝努小行星樣本中首度發現天然磷酸酯，這類化學鍵是DNA與ATP的關鍵，顯示可能存在非生物形成途徑。",
-     "source": "Asia Research News",
-     "url": "https://www.asiaresearchnews.com/content/phosphorus-compounds-bennu-hint-how-organic-molecules-formed",
+     "title": "台中2歲男童確診腸病毒重症，染克沙奇A6型",
+     "summary": "男童發燒出院後出現雙腳無力再度就醫，確診腸病毒併發重症。家有幼兒的家長要留意嗜睡、肌肉抽動、持續嘔吐等前兆。",
+     "source": "TVBS",
+     "url": "https://news.tvbs.com.tw/health/4059043",
      "published": "12/2"
+    }
+   ]
+  },
+  {
+   "name": "遊戲",
+   "items": [
+    {
+     "title": "《勇者鬥惡龍 怪物仙境 4》主機版12/3發售，Steam版12/4上市",
+     "summary": "這款怪物養成RPG在Switch 1與2、PS5、Xbox等平台發售，PC的Steam版則隔天上架。",
+     "source": "巴哈姆特",
+     "url": "https://gnn.gamer.com.tw/detail.php?sn=316004",
+     "published": "12/3"
+    },
+    {
+     "title": "《食魂徒：青之聖殤》家用主機版12/10全球同步發售",
+     "summary": "這款彈幕射擊遊戲將登上PS5、Switch與Switch 2，其中Switch 2版為實體卡匣，實體版已開放預購。",
+     "source": "遊戲基地",
+     "url": "https://news.gamebase.com.tw/news/detail/99442153",
+     "published": "12/3"
+    },
+    {
+     "title": "《我的英雄學院 終極亂鬥 Mobile》於日本推出iOS與Android版",
+     "summary": "萬代南夢宮宣布這款大逃殺對戰手遊12/2在日本正式營運，並公開上市宣傳影片。",
+     "source": "巴哈姆特",
+     "url": "https://gnn.gamer.com.tw/detail.php?sn=315991",
+     "published": "12/2"
+    }
+   ]
+  },
+  {
+   "name": "動漫",
+   "items": [
+    {
+     "title": "《反派千金被流放！以美食改革教會過上悠閒修女生活》宣布改編動畫，預定2027年開播",
+     "summary": "官方公開前導視覺圖與主演聲優名單，確定推出電視動畫，詳細開播時間之後再公布。",
+     "source": "巴哈姆特",
+     "url": "https://gnn.gamer.com.tw/detail.php?sn=316075",
+     "published": "12/3"
+    },
+    {
+     "title": "Netflix《航海王》動畫影集確定2027年2月4日全球首播",
+     "summary": "首季共7集，將一次上線；官方釋出致敬漫畫第一集的主視覺，內容為魯夫對決香吉士。",
+     "source": "宅宅新聞",
+     "url": "https://news.agentm.tw/366283/",
+     "published": "12/4"
     }
    ]
   }
