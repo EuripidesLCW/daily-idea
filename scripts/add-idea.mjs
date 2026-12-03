@@ -9,7 +9,14 @@ const fail = m => { console.error('FAIL: ' + m); process.exit(1); };
 
 const date = dateArg || new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Taipei' }).format(new Date());
 const idea = JSON.parse(readFileSync(ideaPath, 'utf8'));
-const demo = readFileSync(demoPath, 'utf8');
+// Older iOS Safari: a function declared inside a bare { } block cannot see that block's const/let
+// ("Can't find variable"). Run every demo script inside an IIFE instead of a block.
+const demo = readFileSync(demoPath, 'utf8').replace(/<script>([\s\S]*?)<\/script>/g, (m, s) => {
+  s = s.trim();
+  if (/^\(function\s*\(\)\s*\{[\s\S]*\}\)\(\);?$/.test(s)) return `<script>${s}</script>`;
+  if (s.startsWith('{') && s.endsWith('}')) s = s.slice(1, -1).trim();
+  return `<script>(function(){\n${s}\n})();</script>`;
+});
 
 for (const k of ['tag', 'title', 'pitch', 'why', 'try', 'twist']) if (typeof idea[k] !== 'string' || !idea[k].trim()) fail(`missing text field ${k}`);
 if (!Array.isArray(idea.how) || idea.how.length < 3 || idea.how.some(s => typeof s !== 'string')) fail('how must be an array of 3+ strings');

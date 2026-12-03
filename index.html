@@ -115,7 +115,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
 <footer>每天早上 7 點自動更新。新聞由雲端整理自各媒體，點標題閱讀原文。</footer>
 <script>
 window.onerror = function (m) { var d = document.getElementById('dSub'); if (d) d.textContent = '頁面載入出錯：' + m + '（請重新整理，或換用 Safari 開啟）'; };
-{
+(function () {
 const $ = id => document.getElementById(id);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => /^https:\/\//.test(u) ? u : '#';
@@ -230,7 +230,7 @@ async function start() {
   route();
 }
 start().catch(e => { $('dSub').textContent = '載入失敗：' + e.message; });
-}
+})();
 </script>
 </body>
 </html>
