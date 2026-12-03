@@ -13,14 +13,16 @@
      "published": "12/2",
      "top": true,
      "why": "雲林縣長只差173票，驗票結果可能改變地方政治版圖，也牽動立委補選布局。",
-     "yt": "d0eB6SooGes"
+     "yt": "d0eB6SooGes",
+     "image": "https://imgcdn.cna.com.tw/www/webphotos/WebOg/600/20261202/1024x537_577356124374.jpg"
     },
     {
      "title": "藍營醞釀派「五虎將」搶攻立委補選，民進黨12/9開中執會討論布局",
      "summary": "國民黨傳出可能推出包括盧秀燕、韓國瑜在內的五人參與立委補選，民進黨則表示12/9召開中執會討論補選相關籌備，雙方都已進入備戰狀態。",
      "source": "TVBS",
      "url": "https://news.tvbs.com.tw/politics/4059650",
-     "published": "12/3"
+     "published": "12/3",
+     "image": "https://news-images.tvbs.com.tw/api/v1/image/01a23594-2371-7368-a3cd-0841227987ac.jpg?t=16x9&wp=r,t&c=0,535,4032,2803&w=1200&h=675"
     }
    ]
   },
@@ -34,14 +36,16 @@
      "url": "https://news.pts.org.tw/article/838403",
      "published": "12/3",
      "top": true,
-     "why": "戰火波及外交機構、衝突有外溢風險，會影響歐洲局勢與能源、金融市場。"
+     "why": "戰火波及外交機構、衝突有外溢風險，會影響歐洲局勢與能源、金融市場。",
+     "image": "https://news-data.pts.org.tw/media/303683/conversions/UyaOvuWRG1pP12f7VvcmCygHznTax8ESLtxe7DVR-og_jpg.jpg"
     },
     {
      "title": "烏克蘭總統表態願沿目前戰線停火並展開談判",
      "summary": "澤倫斯基表示烏方準備好沿現有戰線就地停火，與俄方談判，並稱這是烏方的重大讓步；同時報導提到俄羅斯干擾歐洲領空、戰事有外擴跡象。",
      "source": "TVBS",
      "url": "https://news.tvbs.com.tw/world/4060389",
-     "published": "12/3"
+     "published": "12/3",
+     "image": "https://news-images.tvbs.com.tw/api/v1/image/01a23b81-99e9-71ac-974f-e76dca952a19.jpg?t=16x9&wp=r,t&c=0,0,8000,4500&w=1200&h=675"
     }
    ]
   },
@@ -62,7 +66,8 @@
      "summary": "紐約匯市美元連續第五個交易日上漲，美元兌日圓一度貶破161，市場擔心日本官方可能再度出手干預，也牽動新台幣走勢。",
      "source": "鉅亨網",
      "url": "https://news.cnyes.com/news/id/6678184",
-     "published": "12/3"
+     "published": "12/3",
+     "image": "https://cimg.cnyes.cool/prod/news/6678184/o/d56c5147f87a2510b1552c75a44fef9d.jpg"
     }
    ]
   },
@@ -81,7 +86,8 @@
      "summary": "英國AISI在關閉防護機制的條件下測試，表現最好的模型完成全部12次演練，最快約5小時18分；研究人員提醒這不等同真實環境。",
      "source": "科技新報",
      "url": "https://technews.tw/2026/12/02/openai-latest-model-hacks-uk-secure-network/",
-     "published": "12/2"
+     "published": "12/2",
+     "image": "https://img.technews.tw/wp-content/uploads/2026/01/06153454/shutterstock_2662676261.jpg"
     }
    ]
   },
@@ -93,14 +99,16 @@
      "summary": "報導指出週五東北季風減弱，只剩迎風面零星降雨，週六起連續三天各地氣溫偏高。出門可備輕薄衣物，早晚溫差仍要留意。",
      "source": "自由時報",
      "url": "https://news.ltn.com.tw/news/life/breakingnews/5662119",
-     "published": "12/3"
+     "published": "12/3",
+     "image": "https://img.ltn.com.tw/Upload/news/600/2026/12/03/5662119_3_1.jpg"
     },
     {
      "title": "12月新制：健康幣開放兌換，12/7起盤中零股上午8點半就能下單",
      "summary": "健康幣自12/1起可兌換商品，另一項新制是12/7起盤中零股提早到8:30開放下單，一次整理本月與荷包有關的變動。",
      "source": "聯合新聞網",
      "url": "https://udn.com/news/story/7266/9915111",
-     "published": "12/2"
+     "published": "12/2",
+     "image": "https://pgw.udn.com.tw/gw/photo.php?u=https://uc.udn.com.tw/photo/t3/2026/12/02/35574455.jpg&M=1&s=Y&x=0&y=0&sw=1280&sh=853&exp=3600"
     }
    ]
   },
@@ -112,14 +120,16 @@
      "summary": "多項癌症新藥自12/1起納入或放寬給付，總統表示明年規劃再投入60億元充實癌藥基金，這筆預算仍需立法院審議。",
      "source": "自由健康網",
      "url": "https://health.ltn.com.tw/article/breakingnews/5662211",
-     "published": "12/3"
+     "published": "12/3",
+     "image": "https://img.ltn.com.tw/Upload/health/page/800/2026/12/03/5662211_1.jpg"
     },
     {
      "title": "台中2歲男童確診腸病毒重症，染克沙奇A6型",
      "summary": "男童發燒出院後出現雙腳無力再度就醫，確診腸病毒併發重症。家有幼兒的家長要留意嗜睡、肌肉抽動、持續嘔吐等前兆。",
      "source": "TVBS",
      "url": "https://news.tvbs.com.tw/health/4059043",
-     "published": "12/2"
+     "published": "12/2",
+     "image": "https://news-images.tvbs.com.tw/api/v1/image/01a23040-3fca-71f4-afef-f66b3df63625.jpg?t=16x9&wp=r,t&c=0,0,3672,2066&w=1200&h=675"
     }
    ]
   },
@@ -131,21 +141,24 @@
      "summary": "這款怪物養成RPG在Switch 1與2、PS5、Xbox等平台發售，PC的Steam版則隔天上架。",
      "source": "巴哈姆特",
      "url": "https://gnn.gamer.com.tw/detail.php?sn=316004",
-     "published": "12/3"
+     "published": "12/3",
+     "image": "https://p2.bahamut.com.tw/B/2KU/37/4143ab0d31da5f2d86401f1a8521bx55.WEBP"
     },
     {
      "title": "《食魂徒：青之聖殤》家用主機版12/10全球同步發售",
      "summary": "這款彈幕射擊遊戲將登上PS5、Switch與Switch 2，其中Switch 2版為實體卡匣，實體版已開放預購。",
      "source": "遊戲基地",
      "url": "https://news.gamebase.com.tw/news/detail/99442153",
-     "published": "12/3"
+     "published": "12/3",
+     "image": "https://image.gamebase.com.tw/gb_img/1/004/523/4523511.jpg?og=y"
     },
     {
      "title": "《我的英雄學院 終極亂鬥 Mobile》於日本推出iOS與Android版",
      "summary": "萬代南夢宮宣布這款大逃殺對戰手遊12/2在日本正式營運，並公開上市宣傳影片。",
      "source": "巴哈姆特",
      "url": "https://gnn.gamer.com.tw/detail.php?sn=315991",
-     "published": "12/2"
+     "published": "12/2",
+     "image": "https://p2.bahamut.com.tw/B/2KU/65/a62e2082413755a0c5680f812021bsd5.JPG"
     }
    ]
   },
@@ -157,7 +170,8 @@
      "summary": "官方公開前導視覺圖與主演聲優名單，確定推出電視動畫，詳細開播時間之後再公布。",
      "source": "巴哈姆特",
      "url": "https://gnn.gamer.com.tw/detail.php?sn=316075",
-     "published": "12/3"
+     "published": "12/3",
+     "image": "https://p2.bahamut.com.tw/B/2KU/43/ff734a5c4244f31c2e85754c3b21cgr5.JPG"
     },
     {
      "title": "Netflix《航海王》動畫影集確定2027年2月4日全球首播",
