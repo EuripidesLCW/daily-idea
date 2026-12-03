@@ -108,6 +108,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,.pick:focus-within{outl
 .sync{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:10px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2)}
 .sync .btn{min-height:40px;padding:8px 16px;font-size:14px}
 .sync small{flex-basis:100%;color:var(--mute);font-size:13px}
+.sync .ok{color:var(--acc);font-weight:700}
+.sync .bad{color:var(--warn);font-weight:700}
+.auto{flex-basis:100%}
+.auto summary{cursor:pointer;color:var(--acc);font-weight:700;min-height:40px;display:flex;align-items:center}
+.auto ol{margin:4px 0 10px;padding-left:1.3em;display:grid;gap:4px;font-size:14px}
+.auto a{color:var(--acc);font-weight:700}
+.tok{display:flex;flex-wrap:wrap;gap:8px}
+.tok input{flex:1 1 200px;min-height:40px;font:inherit;font-size:16px;padding:6px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.auto p{margin:8px 0 0;font-size:14px}
 .fav[aria-pressed=true]{color:var(--warn);border-color:var(--warn)}
 .filters{display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:4px;margin:0 0 12px}
 .fbtn{flex:none;min-height:38px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
@@ -189,6 +198,28 @@ const syncUrl = list => {
   const stamp = `${n.getFullYear()}-${p(n.getMonth() + 1)}-${p(n.getDate())}-${p(n.getHours())}${p(n.getMinutes())}${p(n.getSeconds())}`;
   return `${NEW_FILE}?filename=${encodeURIComponent(`data/feedback/${stamp}.json`)}&value=${encodeURIComponent(JSON.stringify({ generated: n.toISOString(), ratings: list }, null, 1))}`;
 };
+// Auto sync: a fine-grained token (this repo, Contents read/write) that the reader pastes once.
+// It is kept only in this browser's storage, never in the page source. Demos run in a sandboxed frame
+// without same-origin access, so they cannot read it.
+const API = 'https://api.github.com/repos/EuripidesLCW/daily-idea';
+const token = () => load('ghToken', '');
+const gh = (path, opt) => fetch(API + path, Object.assign({ cache: 'no-store' }, opt, { headers: { Authorization: 'Bearer ' + token(), Accept: 'application/vnd.github+json' } }));
+let syncNote = '', syncTimer = 0;
+const pushRatings = () => {
+  const list = snapshot(), url = new URL(syncUrl(list));
+  const path = url.searchParams.get('filename'), body = url.searchParams.get('value');
+  syncNote = '<span>同步中…</span>'; repaint();
+  return gh('/contents/' + path, { method: 'PUT', body: JSON.stringify({ message: '評分自動同步', content: btoa(unescape(encodeURIComponent(body))) }) })
+    .then(r => {
+      if (!r.ok) throw new Error(r.status === 401 ? '權杖無效或已過期' : r.status === 403 || r.status === 404 ? '權杖沒有這個 repo 的寫入權限' : 'GitHub 回應 ' + r.status);
+      save('synced', JSON.stringify(list));
+      const t = new Date(); syncNote = `<span class="ok">已自動同步（${t.getHours()}:${(t.getMinutes() < 10 ? '0' : '') + t.getMinutes()}）</span>`;
+    })
+    .catch(e => { syncNote = `<span class="bad">自動同步失敗：${esc(e.message)}</span>`; })
+    .then(repaint);
+};
+const queueSync = () => { if (!token()) return; clearTimeout(syncTimer); syncTimer = setTimeout(pushRatings, 1500); };
+let repaint = () => {};
 const hasSteps = it => Array.isArray(it.steps) && it.steps.length > 0;
 const PAGE = 12;
 // lists are newest first: the date itself if present, else the closest earlier one, else the oldest
@@ -251,9 +282,23 @@ function syncBox() {
   const list = snapshot();
   if (!list.length) return '';
   const fresh = JSON.stringify(list) === load('synced', '');
-  return `<div class="sync"><span>${fresh ? '雲端已收到你目前的評分' : `你評過 ${list.length} 個點子，還有變更沒給雲端`}</span>
-    <a class="btn ghost" id="syncBtn" href="${esc(syncUrl(list))}" target="_blank" rel="noopener">同步給雲端</a>
-    <small>會打開 GitHub 並自動填好內容，按綠色「Commit changes」就完成。之後的點子會多往你喜歡的方向走。</small></div>`;
+  const on = !!token();
+  const status = syncNote || `<span>${fresh ? '雲端已收到你目前的評分' : `你評過 ${list.length} 個點子，還有變更沒給雲端`}</span>`;
+  const manual = on ? (fresh ? '' : '<button class="btn ghost" id="syncNow" type="button">立即同步</button>')
+    : `<a class="btn ghost" id="syncBtn" href="${esc(syncUrl(list))}" target="_blank" rel="noopener">同步給雲端</a>
+      <small>會打開 GitHub 並自動填好內容，按綠色「Commit changes」就完成。設定下方的自動同步之後，就不用再按。</small>`;
+  return `<div class="sync">${status}${manual}
+    <details class="auto"><summary>${on ? '自動同步已開啟・管理' : '設定自動同步（只需一次）'}</summary>
+      ${on ? '' : `<ol>
+        <li>點 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">這裡</a> 打開 GitHub 的新增權杖頁（要先登入 GitHub）</li>
+        <li>Token name 隨意填（例如 daily-idea）；Expiration 選 1 年</li>
+        <li>Repository access 選「Only select repositories」，只勾 daily-idea</li>
+        <li>Permissions 加入「Contents」，權限選「Read and write」</li>
+        <li>按最下方 Generate token，複製 github_pat_ 開頭的那串，貼到下面</li></ol>`}
+      <div class="tok">${on ? '<button class="btn ghost" id="tokClear" type="button">移除權杖（改回手動）</button>'
+        : '<input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub 權杖"><button class="btn ghost" id="tokSave" type="button">儲存並測試</button>'}</div>
+      <p>權杖只存在這支手機的瀏覽器裡，只能改 daily-idea 這個 repo；隨時可以到 GitHub 的 Settings → Developer settings 把它作廢。</p>
+    </details></div>`;
 }
 
 function renderIdea() {
@@ -283,13 +328,25 @@ function renderIdea() {
       <button class="btn ghost fav" type="button" data-fav="1" aria-pressed="${!!m.fav}">${m.fav ? '★ 已收藏' : '☆ 收藏'}</button>${syncBox()}`;
   };
   paintRate();
+  repaint = paintRate;
   $('idea').onchange = e => { const k = e.target.getAttribute('data-k'); if (k == null) return; done[k] = e.target.checked; save('steps-' + it.date, done); };
   $('rate').onclick = e => {
     if (e.target.id === 'syncBtn') { save('synced', JSON.stringify(snapshot())); setTimeout(paintRate, 300); return; }
+    if (e.target.id === 'syncNow') { pushRatings(); return; }
+    if (e.target.id === 'tokClear') { save('ghToken', ''); syncNote = ''; paintRate(); return; }
+    if (e.target.id === 'tokSave') {
+      const v = $('tok').value.trim();
+      if (!/^(github_pat_|ghp_)\w+$/.test(v)) { syncNote = '<span class="bad">這看起來不是 GitHub 權杖（應該是 github_pat_ 開頭）</span>'; paintRate(); return; }
+      save('ghToken', v); syncNote = '<span>測試權杖中…</span>'; paintRate();
+      gh('').then(r => r.ok ? r.json() : Promise.reject(new Error(r.status === 401 ? '權杖無效' : '找不到 repo 或沒有權限（' + r.status + '）')))
+        .then(j => { if (!j.permissions || !j.permissions.push) throw new Error('權杖沒有寫入權限，請把 Contents 設成 Read and write'); return pushRatings(); })
+        .catch(err => { save('ghToken', ''); syncNote = `<span class="bad">設定失敗：${esc(err.message)}</span>`; paintRate(); });
+      return;
+    }
     const b = e.target.closest ? e.target.closest('button') : e.target; if (!b) return;
     const m = mark(it.date), r = Number(b.getAttribute('data-r'));
     if (r) m.rate = m.rate === r ? 0 : r; else if (b.getAttribute('data-fav')) m.fav = !m.fav;
-    save('marks', marks); paintRate(); renderGrid(it.date);
+    save('marks', marks); syncNote = ''; paintRate(); renderGrid(it.date); queueSync();
   };
   renderGrid(it.date);
 }
