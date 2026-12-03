@@ -1,4 +1,6 @@
 // Usage: node scripts/add-idea.mjs <idea.json> <demo.html> [YYYY-MM-DD]
+// idea.json: tag, title, pitch, why, twist, difficulty (簡單|中等|困難), cost, time,
+//   steps [3-5 short strings], how [3+ strings], similar [0-3 {name, what, url}], diff
 // Validates a new idea + interactive demo and prepends it to data/ideas.json.
 import { readFileSync, writeFileSync } from 'node:fs';
 import vm from 'node:vm';
@@ -18,9 +20,20 @@ const demo = readFileSync(demoPath, 'utf8').replace(/<script>([\s\S]*?)<\/script
   return `<script>(function(){\n${s}\n})();</script>`;
 });
 
-for (const k of ['tag', 'title', 'pitch', 'why', 'try', 'twist']) if (typeof idea[k] !== 'string' || !idea[k].trim()) fail(`missing text field ${k}`);
-if (!Array.isArray(idea.how) || idea.how.length < 3 || idea.how.some(s => typeof s !== 'string')) fail('how must be an array of 3+ strings');
+const str = v => typeof v === 'string' && v.trim() !== '' && !/[<>\n]/.test(v);
+for (const k of ['tag', 'title', 'pitch', 'why', 'twist', 'diff', 'cost', 'time']) if (!str(idea[k])) fail(`missing or bad text field ${k} (no newlines or HTML)`);
+if (!['簡單', '中等', '困難'].includes(idea.difficulty)) fail('difficulty must be 簡單, 中等 or 困難');
+if (!Array.isArray(idea.steps) || idea.steps.length < 3 || idea.steps.length > 5 || !idea.steps.every(str)) fail('steps must be 3-5 strings (today-doable actions with real tools)');
+if (idea.steps.some(s => s.length > 60)) fail('each step must be at most 60 characters');
+if (!Array.isArray(idea.how) || idea.how.length < 3 || !idea.how.every(str)) fail('how must be an array of 3+ strings');
+if (!Array.isArray(idea.similar) || idea.similar.length > 3) fail('similar must be an array of 0-3 existing products found by WebSearch');
+for (const x of idea.similar) {
+  if (!x || !str(x.name) || !str(x.what)) fail('similar item needs name and what');
+  if (!/^https:\/\/[^\s"'<>]+$/.test(x.url || '')) fail(`similar ${x.name}: url must be the https address from the search result`);
+}
 if (demo.length > 6000) fail(`demo too long (${demo.length} chars)`);
+if (demo.length < 1200) fail(`demo too thin (${demo.length} chars): give it a scenario, at least two steps of interaction and an explained result`);
+if ((demo.match(/addEventListener\(|\.on(click|input|change)\s*=|\son(click|input|change)=/g) || []).length < 2) fail('demo needs at least two interactions (event handlers)');
 if (/<(html|head|body|!doctype)/i.test(demo)) fail('demo must be a fragment (no html/head/body/doctype)');
 if (/\b(src|href)\s*=\s*["']?https?:/i.test(demo) || /fetch\(|localStorage|alert\(|prompt\(|confirm\(/.test(demo)) fail('demo must be self-contained (no remote resources, fetch, storage or dialogs)');
 
@@ -36,7 +49,8 @@ const ideas = JSON.parse(readFileSync(file, 'utf8'));
 if (ideas.some(x => x.date === date)) { console.log(`SKIP: idea for ${date} already exists`); process.exit(0); }
 if (ideas.some(x => x.title === idea.title)) fail('duplicate title');
 
-ideas.unshift({ date, tag: idea.tag, title: idea.title, pitch: idea.pitch, why: idea.why, try: idea.try, twist: idea.twist, how: idea.how, demo });
+ideas.unshift({ date, tag: idea.tag, title: idea.title, pitch: idea.pitch, why: idea.why, try: idea.steps.join('；'), twist: idea.twist, how: idea.how,
+  difficulty: idea.difficulty, cost: idea.cost, time: idea.time, steps: idea.steps, similar: idea.similar.map(x => ({ name: x.name, what: x.what, url: x.url })), diff: idea.diff, demo });
 ideas.sort((a, b) => b.date.localeCompare(a.date));
 writeFileSync(file, '[\n' + ideas.map(x => JSON.stringify(x)).join(',\n') + '\n]\n');
 JSON.parse(readFileSync(file, 'utf8'));
