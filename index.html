@@ -108,6 +108,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,.pick:focus-within{outl
 .sync{flex-basis:100%;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:10px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--ink2)}
 .sync .btn{min-height:40px;padding:8px 16px;font-size:14px}
 .sync small{flex-basis:100%;color:var(--mute);font-size:13px}
+.sync small a{color:var(--acc);font-weight:700}
 .sync .ok{color:var(--acc);font-weight:700}
 .sync .bad{color:var(--warn);font-weight:700}
 .auto{flex-basis:100%}
@@ -284,11 +285,10 @@ function syncBox() {
   const fresh = JSON.stringify(list) === load('synced', '');
   const on = !!token();
   const status = syncNote || `<span>${fresh ? '雲端已收到你目前的評分' : `你評過 ${list.length} 個點子，還有變更沒給雲端`}</span>`;
-  const manual = on ? (fresh ? '' : '<button class="btn ghost" id="syncNow" type="button">立即同步</button>')
-    : `<a class="btn ghost" id="syncBtn" href="${esc(syncUrl(list))}" target="_blank" rel="noopener">同步給雲端</a>
-      <small>會打開 GitHub 並自動填好內容，按綠色「Commit changes」就完成。設定下方的自動同步之後，就不用再按。</small>`;
+  const manual = on ? (fresh ? '' : '<button class="btn ghost" id="syncNow" type="button">立即同步</button>') : '';
+  const once = on || fresh ? '' : `<small>還不想設定？也可以 <a id="syncBtn" href="${esc(syncUrl(list))}" target="_blank" rel="noopener">手動同步這一次</a>：會跳到 GitHub，要再按一次綠色「Commit changes」，每次都要。</small>`;
   return `<div class="sync">${status}${manual}
-    <details class="auto"><summary>${on ? '自動同步已開啟・管理' : '設定自動同步（只需一次）'}</summary>
+    <details class="auto"${on ? '' : ' open'}><summary>${on ? '自動同步已開啟・管理' : '開啟自動同步：設定一次，之後評分自動上傳、不用再跳 GitHub'}</summary>
       ${on ? '' : `<ol>
         <li>點 <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">這裡</a> 打開 GitHub 的新增權杖頁（要先登入 GitHub）</li>
         <li>Token name 隨意填（例如 daily-idea）；Expiration 選 1 年</li>
@@ -297,8 +297,8 @@ function syncBox() {
         <li>按最下方 Generate token，複製 github_pat_ 開頭的那串，貼到下面</li></ol>`}
       <div class="tok">${on ? '<button class="btn ghost" id="tokClear" type="button">移除權杖（改回手動）</button>'
         : '<input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="GitHub 權杖"><button class="btn ghost" id="tokSave" type="button">儲存並測試</button>'}</div>
-      <p>權杖只存在這支手機的瀏覽器裡，只能改 daily-idea 這個 repo；隨時可以到 GitHub 的 Settings → Developer settings 把它作廢。</p>
-    </details></div>`;
+      <p>權杖只存在這台裝置的瀏覽器裡（手機、電腦要各設一次），只能改 daily-idea 這個 repo；隨時可以到 GitHub 的 Settings → Developer settings 把它作廢。</p>
+    </details>${once}</div>`;
 }
 
 function renderIdea() {
