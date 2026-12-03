@@ -166,9 +166,22 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
 .vthumb .play{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;color:#fff}
 .nmedia{display:block;margin:0 0 10px}
 .nimg{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:var(--soft)}
-.nimg img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.nimg>*{position:absolute;top:0;left:0;width:100%;height:100%}
+.nimg img{object-fit:cover;display:block;transition:transform .3s}
 .nimg:hover img{transform:scale(1.03)}
-.tops li{flex-wrap:wrap}.tops li .nmedia{flex:0 0 100%;margin:0}.tops li>div:not(.nmedia){flex:1;min-width:0}
+/* Every card has the same 16:9 slot: no photo (or a failed one) shows this cover instead, so rows stay aligned. */
+.ncover{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:var(--soft);color:var(--acc);text-decoration:none}
+.ncover b{font:700 clamp(20px,2.4vw,26px)/1.2 "Noto Serif TC",serif;letter-spacing:.08em}
+.ncover small{font-size:13px;color:var(--mute)}
+/* Fixed text rhythm: 2-line titles and summaries, 1-line meta, so neighbouring cards line up. */
+.cat li a,.tops a{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}
+.cat li p.sum{line-height:1.6;min-height:3.2em}
+.cat li .meta,.tops .meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tops li{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto 1fr;gap:12px}
+.tops li .nmedia{grid-column:1/3;margin:0}
+.tops li>div:not(.nmedia){display:flex;flex-direction:column}
+.tops li .meta{margin-top:auto}
+@media(min-width:821px){.tops a{-webkit-line-clamp:3;min-height:4.35em}}
 .vthumb:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
 .vid b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:8px 0 2px;font-size:15px;line-height:1.45}
 .vid .meta a{color:var(--acc);text-decoration:none;white-space:nowrap}
@@ -311,8 +324,13 @@ const vbox = (yt, title, cls) => `<div class="vbox${cls || ''}"><button class="v
 const vcard = v => `<div class="vid">${vbox(v.yt, v.title)}
   <b>${esc(v.title)}</b><div class="meta">${esc(v.source)}・<a href="https://www.youtube.com/watch?v=${v.yt}" target="_blank" rel="noopener">到 YouTube 看 ↗</a></div></div>`;
 // News card media: the story's own TV clip if there is one, else the outlet's photo; neither = text only.
-const nmedia = x => okVid(x) ? vbox(x.yt, x.title, ' nmedia') : /^https:\/\//.test(x.image || '') ?
-  `<a class="nimg nmedia" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer"></a>` : '';
+// Always renders the same 16:9 slot; the category cover sits underneath and shows while loading or if the media fails.
+const nmedia = (x, cat) => {
+  const cover = `<span class="ncover"><b>${esc(cat)}</b><small>${esc(x.source)}</small></span>`;
+  if (okVid(x)) return vbox(x.yt, x.title, ' nmedia').replace('<button', cover + '<button');
+  return `<a class="nimg nmedia" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${cover}${
+    /^https:\/\//.test(x.image || '') ? `<img src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}</a>`;
+};
 document.addEventListener('click', e => {
   const b = e.target.closest && e.target.closest('.vthumb'); if (!b) return;
   const f = document.createElement('iframe');
@@ -327,7 +345,7 @@ document.addEventListener('click', e => {
 const vidCheck = e => {
   const t = e.target; if (!t || t.tagName !== 'IMG' || !t.closest) return;
   const m = t.closest('.nmedia');
-  if (m) { if (e.type === 'error' || t.naturalWidth <= (m.className.indexOf('nimg') >= 0 ? 100 : 200)) m.parentNode.removeChild(m); return; }
+  if (m) { if (e.type === 'error' || t.naturalWidth <= (m.className.indexOf('nimg') >= 0 ? 100 : 200)) { const g = t.closest('.vthumb') || t; g.parentNode.removeChild(g); } return; }
   if (!t.closest('.vthumb') || (e.type === 'load' && t.naturalWidth > 200)) return;
   const c = t.closest('.vid'), box = c.closest('.vids, .sec'); c.parentNode.removeChild(c);
   if (box && !box.querySelector('.vid')) box.hidden = true;
@@ -386,13 +404,13 @@ async function renderToday() {
   const link = x => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>`;
   const tops = n ? n.categories.reduce((acc, c) => acc.concat(c.items.filter(x => x.top).map(x => ({ x: x, c: c.name }))), []) : [];
   $('tops').innerHTML = tops.length ? `<p class="kicker">今天三件事</p><ol>${tops.map((t, i) =>
-    `<li>${nmedia(t.x)}<b>${i + 1}</b><div>${link(t.x)}<p>${esc(t.x.why)}</p><div class="meta">${esc(t.c)}・${esc(t.x.source)}</div></div></li>`).join('')}</ol>` : '';
+    `<li>${nmedia(t.x, t.c)}<b>${i + 1}</b><div>${link(t.x)}<p>${esc(t.x.why)}</p><div class="meta">${esc(t.c)}・${esc(t.x.source)}</div></div></li>`).join('')}</ol>` : '';
   $('tops').hidden = !tops.length;
   $('cats').innerHTML = n ? n.categories.map((c, i) => `<button class="fbtn" type="button" data-c="${i}" aria-pressed="false">${esc(c.name)}</button>`).join('') : '';
   $('cats').hidden = !n;
   $('news').innerHTML = n ? n.categories.map((c, i) => `<section class="cat" id="cat${i}"><h2>${esc(c.name)}<span>${c.items.length} 則</span></h2>${
     c.name === '八卦' ? '<p class="rumor">網友爆料・未經證實，看看就好</p>' : ''}<ol>${
-    c.items.map(x => `<li>${nmedia(x)}${link(x)}<p class="sum">${esc(x.summary)}</p><div class="meta">${esc(x.source)}・${esc(x.published)}</div></li>`).join('')
+    c.items.map(x => `<li>${nmedia(x, c.name)}${link(x)}<p class="sum">${esc(x.summary)}</p><div class="meta">${esc(x.source)}・${esc(x.published)}</div></li>`).join('')
   }</ol></section>`).join('') : '<p class="empty">這天的新聞還沒整理好，每天早上 7 點更新。</p>';
   const vs = n && Array.isArray(n.videos) ? n.videos.filter(okVid) : [];
   $('vids').innerHTML = vs.length ? `<p class="kicker">今日影片</p><div class="vrow">${vs.map(vcard).join('')}</div>` : '';
