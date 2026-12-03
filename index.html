@@ -8,6 +8,8 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="每日簡報">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="manifest" href="manifest.json">
 <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
@@ -150,6 +152,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,.pick:focus-within{outl
 .card span{font-weight:700;line-height:1.4}
 .more{grid-column:1/-1;justify-self:center;margin-top:6px}
 footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
+.totop{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:6;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--acc);box-shadow:0 4px 14px rgba(0,0,0,.14);display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .2s,transform .2s}
+.totop.on{opacity:1;transform:none;pointer-events:auto}
 [hidden]{display:none!important}
 @media(max-width:820px){.news,.tops ol{grid-template-columns:minmax(0,1fr)}.tops ol{gap:8px}}
 @media(max-width:600px){.bar{gap:8px;padding-top:8px;padding-bottom:8px}.brand{font-size:18px}}
@@ -188,6 +192,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
     </div>
   </section>
 </main>
+<button class="totop" id="totop" type="button" aria-label="回到頂端"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <footer>每天早上 7 點自動更新。新聞由雲端整理自各媒體，點標題閱讀原文。</footer>
 <script>
 window.onerror = function (m) { var d = document.getElementById('dSub'); if (d) d.textContent = '頁面載入出錯：' + m + '（請重新整理，或換用 Safari 開啟）'; };
@@ -474,6 +479,9 @@ async function start() {
   });
   $('news').addEventListener('click', e => { if (e.target.classList.contains('sum')) e.target.classList.toggle('open'); });
   addEventListener('scroll', spy, { passive: true });
+  const top = $('totop');
+  addEventListener('scroll', () => top.classList.toggle('on', pageYOffset > 600), { passive: true });
+  top.addEventListener('click', () => { try { scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { scrollTo(0, 0); } });
   addEventListener('resize', spy);
   addEventListener('hashchange', route);
   route();
