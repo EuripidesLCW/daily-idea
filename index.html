@@ -169,10 +169,12 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
 .nimg>*{position:absolute;top:0;left:0;width:100%;height:100%}
 .nimg img{object-fit:cover;display:block;transition:transform .3s}
 .nimg:hover img{transform:scale(1.03)}
-/* Every card has the same 16:9 slot: no photo (or a failed one) shows this cover instead, so rows stay aligned. */
-.ncover{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;background:var(--soft);color:var(--acc);text-decoration:none}
-.ncover b{font:700 clamp(20px,2.4vw,26px)/1.2 "Noto Serif TC",serif;letter-spacing:.08em}
+/* Every card has the same 16:9 slot: no photo (or a failed one) shows a headline card instead, so rows stay aligned. */
+.ncover{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:6% 8%;background:var(--soft);border-left:5px solid var(--acc);text-decoration:none;box-sizing:border-box;overflow:hidden}
+.ncover i{font-style:normal;font-size:13px;font-weight:700;color:var(--acc);letter-spacing:.1em}
+.ncover b{font:700 clamp(18px,2.2vw,24px)/1.4 "Noto Serif TC",serif;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .ncover small{font-size:13px;color:var(--mute)}
+.tops .ncover{gap:5px}.tops .ncover b{font-size:16px;-webkit-line-clamp:2}
 /* Fixed text rhythm: 2-line titles and summaries, 1-line meta, so neighbouring cards line up. */
 .cat li a,.tops a{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}
 .cat li p.sum{line-height:1.6;min-height:3.2em}
@@ -326,7 +328,7 @@ const vcard = v => `<div class="vid">${vbox(v.yt, v.title)}
 // News card media: the story's own TV clip if there is one, else the outlet's photo; neither = text only.
 // Always renders the same 16:9 slot; the category cover sits underneath and shows while loading or if the media fails.
 const nmedia = (x, cat) => {
-  const cover = `<span class="ncover"><b>${esc(cat)}</b><small>${esc(x.source)}</small></span>`;
+  const cover = `<span class="ncover"><i>${esc(cat)}</i><b>${esc(x.title)}</b><small>${esc(x.source)}</small></span>`;
   if (okVid(x)) return vbox(x.yt, x.title, ' nmedia').replace('<button', cover + '<button');
   return `<a class="nimg nmedia" href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${cover}${
     /^https:\/\//.test(x.image || '') ? `<img src="${esc(x.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}</a>`;
