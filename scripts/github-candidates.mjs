@@ -24,6 +24,16 @@ const trending = async since => {
 const all = [...await trending('daily'), ...await trending('weekly')];
 const seen = new Set(), list = all.filter(x => !seen.has(x.repo) && seen.add(x.repo));
 if (list.length < 10) { console.error(`FAIL: only ${list.length} repos parsed — GitHub Trending markup changed?`); process.exit(1); }
+// Official demo: the first YouTube video linked in the repo's own README (shown as a "示範影片" button on the card).
+// ponytail: first link wins, could be a talk rather than a demo; good enough until a wrong one shows up.
+const YTID = /(?:youtube\.com\/(?:watch\?(?:[^"'\s)]*&)?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})(?![\w-])/;
+await Promise.all(list.map(async x => {
+  try {
+    const r = await fetch(`https://raw.githubusercontent.com/${x.repo}/HEAD/README.md`, { signal: AbortSignal.timeout(15000) });
+    const m = r.ok && YTID.exec(await r.text());
+    if (m) x.demo = m[1];
+  } catch (e) {}
+}));
 mkdirSync('data/github', { recursive: true });
 writeFileSync('data/github/candidates.json', JSON.stringify({ fetched: new Date().toISOString(), repos: list }, null, 1) + '\n');
 console.log(`candidates: ${list.length} repos`);

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-04T08:52:01.685Z",
+ "generated": "2026-12-04T09:20:19.793Z",
  "groups": [
   {
    "name": "Claude Code 外掛與技能",
@@ -79,7 +79,8 @@
      "language": "TypeScript",
      "stars": 16421,
      "gained": 1153,
-     "since": "weekly"
+     "since": "weekly",
+     "demo": "a_AT7cEN_9I"
     }
    ]
   },
@@ -122,24 +123,34 @@
  ],
  "videos": [
   {
-   "title": "《無職轉生》第 3 季後半 PV：2027 年播出",
-   "source": "Muse木棉花-TW",
-   "yt": "s4druXG2y-w"
+   "repo": "obra/superpowers",
+   "title": "Claude Code＋免費外掛 Superpowers：效能直接提升 10 倍",
+   "source": "JayLuxAI",
+   "yt": "zUnWZMiOVBs"
   },
   {
-   "title": "《香格里拉・開拓異境》第三季 PV1：2027 年 1 月開播",
-   "source": "Muse木棉花-TW",
-   "yt": "so4JgHcM7OY"
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "title": "Chrome DevTools MCP：讓 AI 自動測試網頁、產生 SOP 文件",
+   "source": "凱文大叔AI程式設計教室",
+   "yt": "4FaZOn9XW6k"
   },
   {
-   "title": "好市多新品掃貨開箱：蟹黃拌麵、杜拜巧克力麻糬",
-   "source": "進藤喜彥 Yoziness",
-   "yt": "JxssIMDv--0"
+   "repo": "toeverything/AFFiNE",
+   "title": "AFFiNE：開源的 Notion、Miro、Airtable 替代品（英文）",
+   "source": "Better Stack",
+   "yt": "PK5B_xapfxg"
   },
   {
-   "title": "最「台」的聖誕交換禮物：把公車投幣箱搬回家",
-   "source": "Sam | 山姆 居家好物開箱",
-   "yt": "RoUwsauX0nY"
+   "repo": "jingyaogong/minimind",
+   "title": "minimind：成本不到 15 元，2 小時訓練自己的 GPT",
+   "source": "GitCovery",
+   "yt": "ewycarYziTE"
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "title": "AutoClip：從找精華到輸出短片全自動",
+   "source": "GitCovery",
+   "yt": "fkpUANf_wj4"
   }
  ]
 }

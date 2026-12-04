@@ -1,8 +1,8 @@
 // Usage: node scripts/add-github.mjs <picks.json> [YYYY-MM-DD]
 // picks.json: { "groups": [ { "name": "AI 與 Claude 工具", "items": [ { "repo": "owner/name", "does", "forWho", "tryIt", "warn"? } ] } ],
-//               "videos"?: [ { "title", "source", "url" } ] }
+//               "videos"?: [ { "repo", "title", "source", "url" } ] }   (videos introduce one of today's picked repos)
 // Every repo must be in data/github/candidates.json (from scripts/github-candidates.mjs): language and star counts
-// are copied from there, so the write-up can't invent a repo or its numbers.
+// (and the README demo video, if any) are copied from there, so the write-up can't invent a repo or its numbers.
 // Writes data/github/<date>.json and adds the date to data/github/index.json.
 import { readFileSync, writeFileSync } from 'node:fs';
 
@@ -29,7 +29,7 @@ const out = groups.map(g => {
     if (!line(it.tryIt, 90)) fail(`${it.repo}: tryIt (one line, max 90) missing`);
     if (it.warn != null && !line(it.warn, 60)) fail(`${it.repo}: warn must be one line, max 60`);
     return Object.assign({ repo: c.repo, does: it.does.trim(), forWho: it.forWho.trim(), tryIt: it.tryIt.trim() }, it.warn ? { warn: it.warn.trim() } : {},
-      { language: c.language, stars: c.stars, gained: c.gained, since: c.since });
+      { language: c.language, stars: c.stars, gained: c.gained, since: c.since }, c.demo ? { demo: c.demo } : {});
   }) };
 });
 const n = out.reduce((s, g) => s + g.items.length, 0);
@@ -40,8 +40,9 @@ const vlist = picks.videos == null ? [] : picks.videos;
 if (!Array.isArray(vlist) || vlist.length > 5) fail('videos must be an array of at most 5');
 const videos = vlist.map(v => {
   if (!v || !line(v.title, 80) || !line(v.source, 40)) fail('video needs title and source (one line)');
+  if (!seen.has(v.repo)) fail(`video 「${v.title}」: repo must be one of today's picks`);
   const m = YT.exec(v.url || ''); if (!m) fail(`video 「${v.title}」: url must be a YouTube video link`);
-  return { title: v.title.trim(), source: v.source.trim(), yt: m[1] };
+  return { repo: v.repo, title: v.title.trim(), source: v.source.trim(), yt: m[1] };
 });
 
 const doc = Object.assign({ date, generated: new Date().toISOString(), groups: out }, videos.length ? { videos } : {});

@@ -164,6 +164,13 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
 .vthumb:hover img{transform:scale(1.03)}
 .vthumb .play{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;color:#fff}
 .nmedia{display:block;margin:0 0 10px}
+.dwrap{position:relative}
+.vdemo{position:absolute;right:10px;bottom:20px;display:flex;align-items:center;gap:4px;min-height:34px;padding:0 14px 0 10px;border:0;border-radius:99px;background:rgba(0,0,0,.72);color:#fff;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.vdemo:hover{background:rgba(0,0,0,.85)}
+.vdemo:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.vids p.note{margin:-2px 0 10px;font-size:13px;color:var(--mute)}
+.vid .about{display:block;font-size:12px;font-weight:700;color:var(--acc);margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vid .about+b{margin-top:2px}
 .nimg{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:var(--soft)}
 .nimg>*{position:absolute;top:0;left:0;width:100%;height:100%}
 .nimg img{object-fit:cover;display:block;transition:transform .3s}
@@ -329,7 +336,7 @@ const pullRatings = () => {
 // Videos: a thumbnail until tapped (keeps old phones fast), then the YouTube player in place.
 const okVid = v => !!v && /^[\w-]{11}$/.test(v.yt);
 const vbox = (yt, title, cls) => `<div class="vbox${cls || ''}"><button class="vthumb" type="button" data-yt="${yt}" aria-label="播放：${esc(title)}"><img src="https://i.ytimg.com/vi/${yt}/mqdefault.jpg" alt="" loading="lazy"><span class="play"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span></button></div>`;
-const vcard = v => `<div class="vid">${vbox(v.yt, v.title)}
+const vcard = v => `<div class="vid">${vbox(v.yt, v.title)}${v.repo ? `<span class="about">介紹 ${esc(v.repo)}</span>` : ''}
   <b>${esc(v.title)}</b><div class="meta">${esc(v.source)}・<a href="https://www.youtube.com/watch?v=${v.yt}" target="_blank" rel="noopener">到 YouTube 看 ↗</a></div></div>`;
 // News card media: the story's own TV clip if there is one, else the outlet's photo; neither = text only.
 // Always renders the same 16:9 slot; the category cover sits underneath and shows while loading or if the media fails.
@@ -342,14 +349,18 @@ const nmedia = (x, cat) => {
 };
 const hasPic = x => /^https:\/\//.test(x.image || '');
 const liOpen = x => okVid(x) || hasPic(x) ? '<li>' : '<li class="noimg">';
+// A repo card's "示範影片" button swaps the preview image for the player.
 document.addEventListener('click', e => {
-  const b = e.target.closest && e.target.closest('.vthumb'); if (!b) return;
+  const b = e.target.closest && e.target.closest('.vthumb, .vdemo'); if (!b) return;
   const f = document.createElement('iframe');
   f.src = `https://www.youtube.com/embed/${b.getAttribute('data-yt')}?autoplay=1&playsinline=1&rel=0`;
   f.title = b.getAttribute('aria-label');
   f.referrerPolicy = 'strict-origin-when-cross-origin'; // YouTube refuses embeds without a referrer (error 153)
   f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
-  b.parentNode.replaceChild(f, b);
+  if (b.className.indexOf('vdemo') < 0) { b.parentNode.replaceChild(f, b); return; }
+  const w = b.parentNode, box = document.createElement('div'), li = w.closest('li');
+  box.className = 'vbox nmedia'; box.appendChild(f); w.innerHTML = ''; w.appendChild(box);
+  if (li) li.className = ''; // a failed preview hid the title link under the cover; the cover is gone now
 });
 // A dead video id gets YouTube's 120x90 grey placeholder (or an error): drop that card (and an emptied strip).
 // A news photo that fails (hotlink block, expired link, old iOS without WebP) or is a tiny tracker is dropped too.
@@ -421,14 +432,15 @@ async function renderToday() {
   const card = (r, g) => {
     const x = { title: r.repo.split('/')[1], source: r.repo.split('/')[0], url: 'https://github.com/' + r.repo, image: 'https://opengraph.githubassets.com/1/' + r.repo };
     const k = v => v >= 1000 ? (v / 1000).toFixed(v >= 10000 ? 0 : 1) + 'k' : String(v);
-    return `${liOpen(x)}${nmedia(x, g)}<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(r.repo)}</a><p class="sum">${esc(r.does)}</p>
+    const demo = okVid({ yt: r.demo }) ? `<button class="vdemo" type="button" data-yt="${r.demo}" aria-label="播放示範影片：${esc(r.repo)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>示範影片</button>` : '';
+    return `${liOpen(x)}${demo ? `<div class="dwrap">${nmedia(x, g)}${demo}</div>` : nmedia(x, g)}<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(r.repo)}</a><p class="sum">${esc(r.does)}</p>
       <div class="how"><div class="fit"><b>適合</b>${esc(r.forWho)}</div><div class="try"><b>怎麼試</b>${esc(r.tryIt)}</div><div class="warn">${r.warn ? '⚠ ' + esc(r.warn) : ''}</div></div>
       <div class="meta">${[r.language, '★ ' + k(r.stars), `${r.since === 'weekly' ? '本週' : '今天'} +${k(r.gained)}`].filter(Boolean).map(esc).join('・')}</div></li>`;
   };
   $('news').innerHTML = n ? n.groups.map((g, i) => `<section class="cat" id="cat${i}"><h2>${esc(g.name)}<span>${g.items.length} 個</span></h2><ol>${
     g.items.map(r => card(r, g.name)).join('')}</ol></section>`).join('') : '<p class="empty">這天沒有 GitHub 熱門專案。</p>';
   const vs = n && Array.isArray(n.videos) ? n.videos.filter(okVid) : [];
-  $('vids').innerHTML = vs.length ? `<p class="kicker">今日影片</p><div class="vrow">${vs.map(vcard).join('')}</div>` : '';
+  $('vids').innerHTML = vs.length ? `<p class="kicker">介紹影片</p><p class="note">YouTube 上介紹今天這些專案的影片</p><div class="vrow">${vs.map(vcard).join('')}</div>` : '';
   $('vids').hidden = !vs.length;
   $('lead').innerHTML = it ? `<p class="kicker">今日點子・${esc(it.tag)}</p><h2>${esc(it.title)}</h2><p>${esc(it.pitch)}</p>
     <a class="btn" href="#idea-${esc(it.date)}">打開動手玩 →</a>` : '';
