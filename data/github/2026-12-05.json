@@ -1,0 +1,570 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-04T23:15:56.841Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "obra/superpowers",
+     "does": "替 AI 寫程式工具加上一整套開發流程：先釐清需求、擬計畫、用測試驅動寫程式，再讓子代理做程式碼審查。",
+     "forWho": "想讓 Claude Code 寫出更穩定程式的人",
+     "tryIt": "在 Claude Code 輸入 /plugin install superpowers@claude-plugins-official 安裝。",
+     "warn": "需要 Claude Code 等 AI 寫程式工具",
+     "language": "Shell",
+     "stars": 332527,
+     "gained": 904,
+     "since": "daily"
+    },
+    {
+     "repo": "HKUDS/CLI-Anything",
+     "does": "把各種軟體包成命令列介面，讓 AI 代理也能直接操作原本只能靠滑鼠點的程式。",
+     "forWho": "想讓 AI 代理操控各種軟體的人",
+     "tryIt": "終端機輸入 pip install cli-anything-hub，再用 cli-hub install 安裝想要的軟體。",
+     "language": "Python",
+     "stars": 70778,
+     "gained": 585,
+     "since": "daily"
+    },
+    {
+     "repo": "cursor/plugins",
+     "does": "Cursor 官方的外掛規格與外掛集合，把常見開發工具與服務接進 Cursor 編輯器。",
+     "forWho": "使用 Cursor 寫程式的人",
+     "tryIt": "照 GitHub 頁面 README 的說明，挑想要的外掛資料夾安裝。",
+     "warn": "需要 Cursor 編輯器",
+     "language": "TypeScript",
+     "stars": 21494,
+     "gained": 290,
+     "since": "daily"
+    },
+    {
+     "repo": "cathrynlavery/diagram-design",
+     "does": "讓 AI 寫程式工具畫出 54 種風格一致的圖表，輸出成單一 HTML 加 SVG 檔，不用另外裝繪圖軟體。",
+     "forWho": "需要把想法畫成流程圖或架構圖的人",
+     "tryIt": "終端機輸入 npx skills add cathrynlavery/diagram-design。",
+     "language": "HTML",
+     "stars": 78895,
+     "gained": 759,
+     "since": "daily"
+    },
+    {
+     "repo": "mvanhorn/last30days-skill",
+     "does": "讓 AI 助理替你查任何主題最近 30 天在 Reddit、YouTube、Hacker News 等多個平台上的討論並整理成報告。",
+     "forWho": "想快速掌握某個話題最新風向的人",
+     "tryIt": "終端機輸入 npx skills add mvanhorn/last30days-skill -g。",
+     "warn": "部分資料來源可能需要另外設定金鑰",
+     "language": "Python",
+     "stars": 80460,
+     "gained": 689,
+     "since": "daily"
+    },
+    {
+     "repo": "anthropics/skills",
+     "does": "Anthropic 官方的技能範例集合，教 Claude 用固定流程處理文件、簡報、試算表等工作，也能照樣子自己寫技能。",
+     "forWho": "想了解或自訂 Claude 技能的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add anthropics/skills，再安裝 document-skills。",
+     "language": "Python",
+     "stars": 204200,
+     "gained": 17590,
+     "since": "monthly"
+    },
+    {
+     "repo": "vercel-labs/agent-browser",
+     "does": "給 AI 代理用的瀏覽器自動化指令列工具，AI 可以開網頁、讀頁面內容、點按鈕和填表單。",
+     "forWho": "想讓 AI 代替自己操作網頁的人",
+     "tryIt": "終端機輸入 npm install -g agent-browser，再執行 agent-browser install 下載瀏覽器。",
+     "warn": "會操作瀏覽器，登入帳號的頁面要小心權限",
+     "language": "Rust",
+     "stars": 55423,
+     "gained": 10103,
+     "since": "monthly"
+    },
+    {
+     "repo": "openai/codex-plugin-cc",
+     "does": "讓你在 Claude Code 裡直接呼叫 Codex 來審查程式碼，或把任務交給 Codex 去做。",
+     "forWho": "兩套 AI 寫程式工具都在用的人",
+     "tryIt": "在 Claude Code 輸入 /plugin install codex@openai-codex，再執行 /codex:setup。",
+     "warn": "需要 Claude Code 與 Codex 帳號",
+     "language": "JavaScript",
+     "stars": 35683,
+     "gained": 46,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "jingyaogong/minimind",
+     "does": "用一張消費級顯示卡、約兩小時就從零訓練出 64M 參數的小型語言模型，附完整訓練流程教學。",
+     "forWho": "想親手了解大型語言模型怎麼訓練的人",
+     "tryIt": "照 GitHub 頁面 README：安裝 requirements.txt 後依步驟下載資料並訓練，也能先下載已訓練好的模型。",
+     "warn": "需要 Python 3.10 以上與 NVIDIA 顯示卡",
+     "language": "Python",
+     "stars": 75489,
+     "gained": 513,
+     "since": "daily"
+    },
+    {
+     "repo": "incoai/splash",
+     "does": "專為 Apple 晶片 Mac 打造的本機 AI 推論引擎，在自己的電腦上跑模型並提供本機服務。",
+     "forWho": "想在 Mac 上離線跑 AI 模型的人",
+     "tryIt": "到 GitHub Releases 下載 Splash.dmg，或終端機輸入 brew install incoai/tap/splash。",
+     "warn": "只支援 Apple 晶片的 Mac，首次啟動會下載模型",
+     "language": "C++",
+     "stars": 3189,
+     "gained": 22,
+     "since": "daily"
+    },
+    {
+     "repo": "alibaba/MNN",
+     "does": "阿里巴巴開發的輕量推論引擎，可在手機等裝置上直接跑大型語言模型和各種 AI，並附 Android 的 MNN Chat App。",
+     "forWho": "想在手機或小裝置上跑 AI 的開發者",
+     "tryIt": "照 GitHub 頁面 README；想直接體驗可到 MNN Chat App 的 Releases 下載 Android 版。",
+     "language": "C++",
+     "stars": 16708,
+     "gained": 79,
+     "since": "weekly"
+    },
+    {
+     "repo": "google-research/paper-orchestra",
+     "does": "Google Research 的多代理框架，把研究素材交給多個 AI 代理分工，自動寫出研究論文草稿。",
+     "forWho": "想了解 AI 輔助論文寫作的研究者",
+     "tryIt": "終端機輸入 pip install -r requirements.txt，並依 README 準備資料集。",
+     "warn": "需要 LLM 的 API 金鑰，資料集需另外準備",
+     "language": "Python",
+     "stars": 7247,
+     "gained": 62,
+     "since": "daily"
+    },
+    {
+     "repo": "apple/coreai-models",
+     "does": "Apple 提供的模型匯出範例與 Swift 工具，協助把 AI 模型轉成能在 iPhone、Mac 上執行的格式。",
+     "forWho": "想把 AI 模型放進 Apple 裝置 App 的開發者",
+     "tryIt": "先裝 uv，再執行 uv run coreai.model.registry --list-models 看有哪些模型。",
+     "warn": "需要 Apple 開發環境與寫程式基礎",
+     "language": "Swift",
+     "stars": 2408,
+     "gained": 25,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "tobi/qmd",
+     "does": "在終端機用的小型本機搜尋引擎，能搜尋你的筆記、文件和會議紀錄，所有資料都留在自己電腦上。",
+     "forWho": "筆記和文件很多、想快速找內容的人",
+     "tryIt": "終端機輸入 npm install -g @tobilu/qmd，或不安裝直接用 npx @tobilu/qmd。",
+     "language": "TypeScript",
+     "stars": 31835,
+     "gained": 213,
+     "since": "weekly"
+    },
+    {
+     "repo": "pola-rs/polars",
+     "does": "用 Rust 寫成的高速資料表處理工具，在 Python 裡用法類似 pandas，但大型資料處理更快。",
+     "forWho": "常用 Python 處理資料、嫌 pandas 太慢的人",
+     "tryIt": "終端機輸入 pip install polars，然後在 Python 裡 import polars。",
+     "language": "Rust",
+     "stars": 40706,
+     "gained": 37,
+     "since": "daily"
+    },
+    {
+     "repo": "docker/compose",
+     "does": "Docker 官方的多容器工具，寫一個 YAML 檔就能一次啟動網站、資料庫等整組服務。",
+     "forWho": "想用 Docker 一次管理多個服務的人",
+     "tryIt": "安裝 Docker 後用 docker compose up 啟動；取得方式見 README 的 Where to get Docker Compose。",
+     "warn": "需要先安裝 Docker",
+     "language": "Go",
+     "stars": 39241,
+     "gained": 430,
+     "since": "weekly"
+    },
+    {
+     "repo": "saadeghi/daisyui",
+     "does": "Tailwind CSS 的免費元件庫，用 btn、card 這類簡單的類別名稱就能做出好看的按鈕與卡片。",
+     "forWho": "想快速做出漂亮網頁的前端開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，需要先有 Tailwind CSS 專案。",
+     "language": "JavaScript",
+     "stars": 43108,
+     "gained": 109,
+     "since": "weekly"
+    },
+    {
+     "repo": "sveltejs/svelte",
+     "does": "網頁前端框架，把介面寫成元件，編譯後程式更小、跑得更快，語法比一般框架簡潔。",
+     "forWho": "想學新前端框架的網頁開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，官方網站有互動式教學。",
+     "language": "JavaScript",
+     "stars": 90223,
+     "gained": 55,
+     "since": "daily"
+    },
+    {
+     "repo": "nginx/nginx",
+     "does": "全球最常用的網頁伺服器之一，也能當反向代理與負載平衡器。",
+     "forWho": "要自己架網站或管理伺服器的人",
+     "tryIt": "照 README 的 Downloading and installing 下載預先編譯的版本安裝。",
+     "warn": "設定檔需要一些伺服器知識",
+     "language": "C",
+     "stars": 34404,
+     "gained": 119,
+     "since": "daily"
+    },
+    {
+     "repo": "getarcaneapp/arcane",
+     "does": "有網頁介面的 Docker 管理工具，不用背指令就能查看、啟動、停止容器與映像檔。",
+     "forWho": "想用圖形介面管理 Docker 的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需要先安裝 Docker",
+     "language": "Go",
+     "stars": 10823,
+     "gained": 27,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "toeverything/AFFiNE",
+     "does": "結合文件、白板與資料庫的知識管理工具，常被拿來當 Notion 和 Miro 的開源替代品。",
+     "forWho": "想要免費開源筆記與白板工具的人",
+     "tryIt": "照 GitHub 頁面 README 的說明，到官網下載應用程式或自行架設。",
+     "language": "TypeScript",
+     "stars": 82300,
+     "gained": 446,
+     "since": "daily"
+    },
+    {
+     "repo": "we-promise/sure",
+     "does": "可自架的個人理財應用程式，記錄帳戶與支出並追蹤資產變化，延續自 Maybe 專案。",
+     "forWho": "想自己掌握記帳資料的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需自行架設，要懂一點 Docker",
+     "language": "Ruby",
+     "stars": 19068,
+     "gained": 929,
+     "since": "weekly"
+    },
+    {
+     "repo": "ardia-browser/ardia",
+     "does": "免費開源的 Chromium 瀏覽器，有 Arc 風格的側邊欄、內建 uBlock Origin，支援電腦與手機。",
+     "forWho": "想換瀏覽器、喜歡側邊欄分頁的人",
+     "tryIt": "到 GitHub 頁面下載，或在 Mac 用 brew install ardia-browser/tap/ardia。",
+     "warn": "還在早期版本，功能可能變動",
+     "language": "Rust",
+     "stars": 3638,
+     "gained": 536,
+     "since": "weekly"
+    },
+    {
+     "repo": "qbittorrent/qBittorrent",
+     "does": "免費開源的 BitTorrent 下載軟體，沒有廣告，可在 Windows、Mac、Linux 使用。",
+     "forWho": "需要下載大型開源檔案或 Linux 映像檔的人",
+     "tryIt": "到 GitHub 頁面說明的官方網站下載安裝程式。",
+     "warn": "請只下載合法授權的內容",
+     "language": "C++",
+     "stars": 42208,
+     "gained": 250,
+     "since": "weekly"
+    },
+    {
+     "repo": "consolelabs/hidden",
+     "does": "Mac 選單列整理工具，把用不到的圖示收進一條可展開的隱藏區。",
+     "forWho": "選單列圖示太多的 Mac 使用者",
+     "tryIt": "到 GitHub Releases 下載，或用 Homebrew cask 安裝，也有 App Store 版。",
+     "warn": "只支援 Mac",
+     "language": "Swift",
+     "stars": 15726,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "jithin-sabu/purge-app",
+     "does": "免費開源的 Mac 清理工具，清掉快取、記錄檔、舊安裝檔，預設把檔案移到垃圾桶。",
+     "forWho": "Mac 硬碟快滿的人",
+     "tryIt": "終端機輸入 brew install --cask purge，或到 GitHub 頁面下載。",
+     "warn": "只支援 Mac，刪除前請確認項目",
+     "language": "Swift",
+     "stars": 2083,
+     "gained": 6,
+     "since": "daily"
+    },
+    {
+     "repo": "microsoft/Procexp-Mac",
+     "does": "微軟推出的 Mac 版 Process Explorer，可檢視執行中的程序與資源使用狀況。",
+     "forWho": "想查哪個程式吃資源的 Mac 使用者",
+     "tryIt": "照 GitHub 頁面 README 的說明，用 xcodegen 自行建置。",
+     "warn": "需要自行建置，只支援 Mac",
+     "language": "Swift",
+     "stars": 1088,
+     "gained": 20,
+     "since": "weekly"
+    },
+    {
+     "repo": "linearmouse/linearmouse",
+     "does": "Mac 滑鼠與觸控板的調整工具，可以分別設定捲動方向、加速度和按鍵。",
+     "forWho": "在 Mac 上接外接滑鼠的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "只支援 Mac",
+     "language": "Swift",
+     "stars": 7289,
+     "gained": 40,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "zhouxiaoka/autoclip",
+     "does": "開源的本機 AI 剪片桌面工具，貼上連結就能把播客、訪談等長影片自動剪成帶字幕的直式短片。",
+     "forWho": "想把長影片剪成短影音的創作者",
+     "tryIt": "到 GitHub Releases 下載 .dmg 或 -setup.exe 安裝檔。",
+     "warn": "AI 功能可能需要自備模型或 API 金鑰",
+     "language": "Python",
+     "stars": 21888,
+     "gained": 694,
+     "since": "daily"
+    },
+    {
+     "repo": "FujiwaraChoki/supoclip",
+     "does": "開源的 OpusClip 替代品，自動把長影片切成適合社群發布的短片段。",
+     "forWho": "經營社群短影音的創作者",
+     "tryIt": "iPhone 可到 App Store 搜尋 SupoClip，或用 Docker Compose 自架。",
+     "warn": "自架需要 Docker 與相關 API 金鑰",
+     "language": "Python",
+     "stars": 4381,
+     "gained": 138,
+     "since": "weekly"
+    },
+    {
+     "repo": "lewislulu/html-ppt-skill",
+     "does": "給 AI 助理用的簡報技能，內建 24 種主題、31 種版型與動畫，產出 HTML 簡報。",
+     "forWho": "想用 AI 快速做漂亮簡報的人",
+     "tryIt": "終端機輸入 npx skills add https://github.com/lewislulu/html-ppt-skill。",
+     "warn": "需要支援技能的 AI 工具",
+     "language": "HTML",
+     "stars": 9327,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "MengTo/Skills",
+     "does": "給設計師與開發者的 AI 技能集，讓 Claude、Codex、Cursor 等工具更會做介面與視覺設計。",
+     "forWho": "想用 AI 做設計稿的設計師與開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需要支援技能的 AI 工具",
+     "language": "HTML",
+     "stars": 9083,
+     "gained": 664,
+     "since": "weekly"
+    },
+    {
+     "repo": "f3d-app/f3d",
+     "does": "輕巧快速的 3D 檔案檢視器，拖進模型檔就能旋轉查看，支援多種常見 3D 格式。",
+     "forWho": "需要快速看 3D 模型的設計或列印愛好者",
+     "tryIt": "到 f3d 官方下載頁安裝。",
+     "language": "C++",
+     "stars": 5131,
+     "gained": 30,
+     "since": "weekly"
+    },
+    {
+     "repo": "louis-e/arnis",
+     "does": "輸入真實世界的地點，就能在 Minecraft 裡生成高細節的地形與建築。",
+     "forWho": "想把自己家鄉蓋進 Minecraft 的玩家",
+     "tryIt": "到 GitHub 的最新 Release 下載，請只從官方網站下載。",
+     "warn": "需要 Minecraft Java 版",
+     "language": "Rust",
+     "stars": 18998,
+     "gained": 16,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "pass-with-high-score/blockads-android",
+     "does": "用本機 VPN 做 DNS 過濾，在 Android 手機上全系統擋廣告，不用 Root，也不蒐集資料。",
+     "forWho": "想在手機上擋廣告的 Android 使用者",
+     "tryIt": "到 GitHub Releases 下載 APK 安裝。",
+     "warn": "只支援 Android，會佔用手機的 VPN 功能",
+     "language": "Kotlin",
+     "stars": 2928,
+     "gained": 15,
+     "since": "daily"
+    },
+    {
+     "repo": "samolego/Canta",
+     "does": "不用 Root 就能移除 Android 內建預裝 App，借助 Shizuku 清掉用不到的程式。",
+     "forWho": "想清理手機預裝軟體的 Android 使用者",
+     "tryIt": "到 GitHub 頁面下載，或用 Chromium 系瀏覽器直接開網頁版。",
+     "warn": "需要 Shizuku，移除系統 App 前要確認",
+     "language": "Kotlin",
+     "stars": 8072,
+     "gained": 248,
+     "since": "weekly"
+    },
+    {
+     "repo": "aistra0528/Hail",
+     "does": "不用 Root 就能凍結、隱藏或停用 Android App，需要時再解凍。",
+     "forWho": "想讓背景程式少耗電的 Android 使用者",
+     "tryIt": "到 GitHub Releases 下載，或在 F-Droid 搜尋 Hail。",
+     "warn": "凍結系統 App 可能影響手機功能",
+     "language": "Kotlin",
+     "stars": 7612,
+     "gained": 117,
+     "since": "weekly"
+    },
+    {
+     "repo": "pppscn/SmsForwarder",
+     "does": "Android 簡訊轉發器，依規則把簡訊、來電與通知轉傳到 Telegram、Email、釘釘等管道。",
+     "forWho": "雙卡或備用機收簡訊不方便的人",
+     "tryIt": "到 GitHub Releases 下載 APK 安裝。",
+     "warn": "需要簡訊與通知權限，只支援 Android",
+     "language": "Kotlin",
+     "stars": 29241,
+     "gained": 22,
+     "since": "daily"
+    },
+    {
+     "repo": "realidkroo/Mochy-Music",
+     "does": "外觀現代的 Android 音樂播放器，播放手機裡的音樂檔。",
+     "forWho": "想換個漂亮音樂播放器的 Android 使用者",
+     "tryIt": "在手機打開最新 Release 頁面，下載對應的 .apk，不確定就選 arm64。",
+     "warn": "只支援 Android",
+     "language": "Kotlin",
+     "stars": 3741,
+     "gained": 1101,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "kubescape/kubescape",
+     "does": "Kubernetes 安全檢查工具，掃描叢集與設定檔找風險，並檢查是否符合合規標準。",
+     "forWho": "維運 Kubernetes 叢集的人",
+     "tryIt": "照 README 的 install.sh 一行指令安裝，或用 Homebrew 安裝。",
+     "warn": "需要 Kubernetes 環境",
+     "language": "Go",
+     "stars": 12036,
+     "gained": 44,
+     "since": "weekly"
+    },
+    {
+     "repo": "rustfs/rustfs",
+     "does": "相容 S3 的高效能物件儲存系統，可自己架在主機上取代雲端儲存。",
+     "forWho": "想自架檔案儲存服務的人",
+     "tryIt": "終端機輸入 curl -O https://rustfs.com/install_rustfs.sh && bash install_rustfs.sh。",
+     "warn": "需要自己的主機與維運知識",
+     "language": "Rust",
+     "stars": 36906,
+     "gained": 356,
+     "since": "weekly"
+    },
+    {
+     "repo": "hieunc229/mailflare",
+     "does": "開源的電子郵件與團隊工作空間，可自己架設收發信服務。",
+     "forWho": "想自架郵件、不依賴大廠的人",
+     "tryIt": "複製專案後編輯 .env.docker，再執行 docker compose up -d --build。",
+     "warn": "需要網域與 Docker，郵件投遞設定較複雜",
+     "language": "TypeScript",
+     "stars": 8640,
+     "gained": 176,
+     "since": "daily"
+    },
+    {
+     "repo": "Billionmail/BillionMail",
+     "does": "自架的郵件伺服器加電子報與郵件行銷工具，不必付月費。",
+     "forWho": "想自己寄電子報的小型團隊",
+     "tryIt": "照 README：用 aaPanel 一鍵安裝，或複製專案後依步驟用 Docker 部署。",
+     "warn": "需要主機與網域",
+     "language": "Go",
+     "stars": 16522,
+     "gained": 47,
+     "since": "weekly"
+    },
+    {
+     "repo": "DependencyTrack/dependency-track",
+     "does": "分析軟體用到的第三方元件，找出已知漏洞與授權風險的平台。",
+     "forWho": "要管理軟體供應鏈風險的團隊",
+     "tryIt": "照 README 用 Docker Compose 在本機幾分鐘就能跑起來。",
+     "warn": "需要 Docker",
+     "language": "Java",
+     "stars": 4577,
+     "gained": 5,
+     "since": "daily"
+    },
+    {
+     "repo": "microsoft/PyRIT",
+     "does": "微軟的 AI 紅隊測試工具包，自動測試你自己的生成式 AI 系統有沒有被誘導出問題。",
+     "forWho": "開發 AI 產品、要做安全檢查的團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "只用於測試自己擁有或授權的 AI 系統",
+     "language": "Python",
+     "stars": 5267,
+     "gained": 152,
+     "since": "weekly"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "obra/superpowers",
+   "title": "Superpowers 如何把 AI 變成有流程的工程師，從需求到審查一次看",
+   "source": "思思主播",
+   "yt": "WqZkpl4Oefk"
+  },
+  {
+   "repo": "docker/compose",
+   "title": "Docker Compose 入門：一個 YAML 檔管好多容器、網路與 Volume",
+   "source": "非本科系學程式找工作",
+   "yt": "JcNfYHfLhuM"
+  },
+  {
+   "repo": "jingyaogong/minimind",
+   "title": "不到 15 元、2 小時就訓練出自己的小型 GPT，minimind 實作示範",
+   "source": "GitCovery",
+   "yt": "ewycarYziTE"
+  },
+  {
+   "repo": "tobi/qmd",
+   "title": "用 QMD 架一個本機 AI 搜尋引擎，搜自己的文件（英文）",
+   "source": "Eddy Says Hi #EddySaysHi",
+   "yt": "tuVCG6CGrWM"
+  },
+  {
+   "repo": "vercel-labs/agent-browser",
+   "title": "手把手教你用 Vercel 的 agent-browser 讓 AI 操作瀏覽器（英文）",
+   "source": "HyScaler",
+   "yt": "i2dH_QlA8S4"
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "title": "AFFiNE 從頭到尾完整教學，整理工作與生活（英文）",
+   "source": "AnkitLab",
+   "yt": "pkUO4jecKOc"
+  },
+  {
+   "repo": "pola-rs/polars",
+   "title": "Polars 入門：新一代 pandas 替代工具怎麼用（英文）",
+   "source": "The Data and AI Guy",
+   "yt": "gL_mGbwgSkE"
+  }
+ ]
+}
