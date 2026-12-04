@@ -165,6 +165,9 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
 .vthumb .play{position:absolute;left:50%;top:50%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;color:#fff}
 .nmedia{display:block;margin:0 0 10px}
 .dwrap{position:relative}
+.more{display:block;margin:6px auto 0;min-height:44px;padding:0 24px;border:1px solid var(--line);border-radius:99px;background:transparent;color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.more:hover{border-color:var(--acc);color:var(--acc)}
+.more:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .vdemo{position:absolute;right:10px;bottom:20px;display:flex;align-items:center;gap:4px;min-height:34px;padding:0 14px 0 10px;border:0;border-radius:99px;background:rgba(0,0,0,.72);color:#fff;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer}
 .vdemo:hover{background:rgba(0,0,0,.85)}
 .vdemo:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
@@ -435,10 +438,19 @@ async function renderToday() {
     const demo = okVid({ yt: r.demo }) ? `<button class="vdemo" type="button" data-yt="${r.demo}" aria-label="播放示範影片：${esc(r.repo)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>示範影片</button>` : '';
     return `${liOpen(x)}${demo ? `<div class="dwrap">${nmedia(x, g)}${demo}</div>` : nmedia(x, g)}<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(r.repo)}</a><p class="sum">${esc(r.does)}</p>
       <div class="how"><div class="fit"><b>適合</b>${esc(r.forWho)}</div><div class="try"><b>怎麼試</b>${esc(r.tryIt)}</div><div class="warn">${r.warn ? '⚠ ' + esc(r.warn) : ''}</div></div>
-      <div class="meta">${[r.language, '★ ' + k(r.stars), `${r.since === 'weekly' ? '本週' : '今天'} +${k(r.gained)}`].filter(Boolean).map(esc).join('・')}</div></li>`;
+      <div class="meta">${[r.language, '★ ' + k(r.stars), `${r.since === 'weekly' ? '本週' : r.since === 'monthly' ? '本月' : '今天'} +${k(r.gained)}`].filter(Boolean).map(esc).join('・')}</div></li>`;
   };
+  // Each category shows FOLD cards; the rest are only built on tap, so old Safari (no lazy images) loads fewer previews.
+  const FOLD = 5;
   $('news').innerHTML = n ? n.groups.map((g, i) => `<section class="cat" id="cat${i}"><h2>${esc(g.name)}<span>${g.items.length} 個</span></h2><ol>${
-    g.items.map(r => card(r, g.name)).join('')}</ol></section>`).join('') : '<p class="empty">這天沒有 GitHub 熱門專案。</p>';
+    g.items.slice(0, FOLD).map(r => card(r, g.name)).join('')}</ol>${g.items.length > FOLD ? `<button class="more" type="button" data-c="${i}">再看 ${g.items.length - FOLD} 個</button>` : ''}</section>`).join('') : '<p class="empty">這天沒有 GitHub 熱門專案。</p>';
+  $('news').onclick = e => {
+    const b = e.target.closest && e.target.closest('.more'); if (!b) return;
+    const g = n.groups[+b.getAttribute('data-c')], ol = b.previousElementSibling;
+    ol.insertAdjacentHTML('beforeend', g.items.slice(FOLD).map(r => card(r, g.name)).join(''));
+    b.parentNode.removeChild(b);
+    const f = ol.children[FOLD] && ol.children[FOLD].querySelector('a[href]:not([tabindex])'); if (f) f.focus(); // keep keyboard focus in place
+  };
   const vs = n && Array.isArray(n.videos) ? n.videos.filter(okVid) : [];
   $('vids').innerHTML = vs.length ? `<p class="kicker">介紹影片</p><p class="note">YouTube 上介紹今天這些專案的影片</p><div class="vrow">${vs.map(vcard).join('')}</div>` : '';
   $('vids').hidden = !vs.length;

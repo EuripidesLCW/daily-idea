@@ -1,9 +1,9 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-04T09:20:19.793Z",
+ "generated": "2026-12-04T09:34:22.640Z",
  "groups": [
   {
-   "name": "Claude Code 外掛與技能",
+   "name": "AI 助理與 Claude 工具",
    "items": [
     {
      "repo": "obra/superpowers",
@@ -11,9 +11,20 @@
      "forWho": "用 Claude Code 做專案的人",
      "tryIt": "在 Claude Code 輸入 /plugin install superpowers@claude-plugins-official",
      "language": "Shell",
-     "stars": 332499,
+     "stars": 332520,
      "gained": 904,
      "since": "daily"
+    },
+    {
+     "repo": "thedotmack/claude-mem",
+     "does": "幫 Claude Code 加上長期記憶：自動記下每次做了什麼，下次開新對話會接著上次的進度。",
+     "forWho": "專案做很多天、不想每次重講的人",
+     "tryIt": "終端機輸入 npx claude-mem install，照提示設定",
+     "warn": "預設會送匿名使用統計，可用 npx claude-mem telemetry disable 關掉",
+     "language": "TypeScript",
+     "stars": 121680,
+     "gained": 10766,
+     "since": "monthly"
     },
     {
      "repo": "cathrynlavery/diagram-design",
@@ -21,19 +32,19 @@
      "forWho": "常要畫圖解釋東西的人",
      "tryIt": "終端機輸入 npx skills add cathrynlavery/diagram-design，再叫 AI 畫圖",
      "language": "HTML",
-     "stars": 78866,
+     "stars": 78888,
      "gained": 759,
      "since": "daily"
     },
     {
-     "repo": "kajisho5/ffmpeg-skill",
-     "does": "讓 AI 幫你剪影片：裁直式短片、上字幕、調色、慢動作，全在自己電腦上跑，不用雲端。",
-     "forWho": "想用說的就剪片的人",
-     "tryIt": "電腦要先有 FFmpeg，再輸入 npx ffmpeg-skill 照著設定",
-     "language": "Python",
-     "stars": 14121,
-     "gained": 2577,
-     "since": "weekly"
+     "repo": "Nutlope/hallmark",
+     "does": "讓 AI 做出來的網頁不再一看就像 AI 做的：排版、配色、字體都照設計規則檢查和修正。",
+     "forWho": "用 AI 做網頁、嫌畫面很制式的人",
+     "tryIt": "終端機輸入 npx skills add nutlope/hallmark -g（需要 Node 18 以上）",
+     "language": "CSS",
+     "stars": 66533,
+     "gained": 19701,
+     "since": "monthly"
     },
     {
      "repo": "ChromeDevTools/chrome-devtools-mcp",
@@ -42,34 +53,9 @@
      "tryIt": "Claude Code 輸入 /plugin marketplace add ChromeDevTools/chrome-devtools-mcp 後安裝",
      "warn": "AI 看得到瀏覽器裡的所有內容，別在那個瀏覽器登入重要帳號",
      "language": "TypeScript",
-     "stars": 60425,
+     "stars": 60431,
      "gained": 933,
      "since": "weekly"
-    }
-   ]
-  },
-  {
-   "name": "開發與學習",
-   "items": [
-    {
-     "repo": "alibaba/open-code-review",
-     "does": "阿里巴巴內部用了兩年的 AI 程式碼審查工具，讀你的修改、逐行標出問題。",
-     "forWho": "想在送出前多一道檢查的人",
-     "tryIt": "npm install -g @alibaba-group/open-code-review，再設定一個 AI 模型的金鑰",
-     "language": "Go",
-     "stars": 58140,
-     "gained": 1511,
-     "since": "weekly"
-    },
-    {
-     "repo": "jingyaogong/minimind",
-     "does": "從零訓練一個迷你 AI 語言模型，單張顯示卡約 2 小時，附完整中文教學。",
-     "forWho": "想真正搞懂 AI 怎麼運作的人",
-     "tryIt": "先讀 README 的中文說明；實際訓練需要 NVIDIA 顯示卡或租雲端 GPU",
-     "language": "Python",
-     "stars": 75474,
-     "gained": 513,
-     "since": "daily"
     },
     {
      "repo": "backnotprop/plannotator",
@@ -77,10 +63,202 @@
      "forWho": "常要盯 AI 做事的人",
      "tryIt": "到 plannotator.ai 看示範，再照 README 裝進 Claude Code",
      "language": "TypeScript",
-     "stars": 16421,
+     "stars": 16435,
      "gained": 1153,
      "since": "weekly",
      "demo": "a_AT7cEN_9I"
+    },
+    {
+     "repo": "pingdotgg/t3code",
+     "does": "一個 App 同時管 Claude Code、Codex 等 AI 寫程式工具，用手機也能遠端看進度、下指令。",
+     "forWho": "同時開好幾個 AI 在做事的人",
+     "tryIt": "到 t3.codes/download 下載電腦版；手機版在 App Store 和 Google Play",
+     "language": "TypeScript",
+     "stars": 88925,
+     "gained": 45414,
+     "since": "monthly"
+    },
+    {
+     "repo": "mvanhorn/last30days-skill",
+     "does": "叫 AI 研究一個主題時，自動翻 Reddit、X、YouTube 等網站最近 30 天的討論，整理成摘要。",
+     "forWho": "想快速知道大家最近在聊什麼的人",
+     "tryIt": "Claude Code 輸入 /plugin marketplace add mvanhorn/last30days-skill 再安裝",
+     "language": "Python",
+     "stars": 80456,
+     "gained": 689,
+     "since": "daily"
+    },
+    {
+     "repo": "obsidianmd/obsidian-skills",
+     "does": "Obsidian 官方出的技能包，讓 AI 會正確讀寫你的 Obsidian 筆記、表格和白板檔。",
+     "forWho": "用 Obsidian 記筆記的人",
+     "tryIt": "Claude Code 輸入 /plugin marketplace add obsidianmd/obsidian-skills 再安裝",
+     "language": "Shell",
+     "stars": 56188,
+     "gained": 2175,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "jingyaogong/minimind",
+     "does": "從零訓練一個迷你 AI 語言模型，單張顯示卡約 2 小時，附完整中文教學。",
+     "forWho": "想真正搞懂 AI 怎麼運作的人",
+     "tryIt": "先讀 README 的中文說明；實際訓練需要 NVIDIA 顯示卡或租雲端 GPU",
+     "language": "Python",
+     "stars": 75485,
+     "gained": 513,
+     "since": "daily"
+    },
+    {
+     "repo": "janhq/jan",
+     "does": "像 ChatGPT 的聊天程式，但 AI 模型下載到自己電腦離線跑，對話不會上傳。",
+     "forWho": "在意隱私、想免費用 AI 的人",
+     "tryIt": "到 GitHub 的 Releases 或官網下載 Windows、Mac、Linux 版",
+     "warn": "大模型吃記憶體，建議 16GB 以上；小電腦請選小模型",
+     "language": "Rust",
+     "stars": 46398,
+     "gained": 25,
+     "since": "daily"
+    },
+    {
+     "repo": "ggml-org/llama.cpp",
+     "does": "在一般電腦上跑大型語言模型的核心引擎，很多本地 AI 程式底層都是它。",
+     "forWho": "想自己跑開源模型、愛折騰的人",
+     "tryIt": "到 Releases 下載編譯好的版本，再從 Hugging Face 下載模型來跑",
+     "language": "C++",
+     "stars": 137224,
+     "gained": 1041,
+     "since": "weekly"
+    },
+    {
+     "repo": "google-ai-edge/gallery",
+     "does": "Google 出的 App，把小型 AI 模型裝進手機離線執行：聊天、看圖回答、語音轉文字。",
+     "forWho": "想看看手機能跑多強的 AI 的人",
+     "tryIt": "App Store、Google Play 搜尋 Google AI Edge Gallery；也有 Mac 版",
+     "language": "Kotlin",
+     "stars": 25578,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "ggml-org/whisper.cpp",
+     "does": "把 OpenAI 的 Whisper 語音辨識搬到一般電腦上離線跑，影片、錄音轉逐字稿。",
+     "forWho": "常要做逐字稿、上字幕的人",
+     "tryIt": "需要自己編譯，照 README 下載 ggml 模型後執行；不熟指令可先用包好的 App",
+     "language": "C++",
+     "stars": 55869,
+     "gained": 329,
+     "since": "weekly",
+     "demo": "uj7hVta4blM"
+    },
+    {
+     "repo": "k2-fsa/sherpa-onnx",
+     "does": "離線語音工具箱：語音轉文字、文字轉語音、分辨誰在說話，手機和電腦都能跑。",
+     "forWho": "想做語音功能的開發者",
+     "tryIt": "到 Releases 下載 Flutter 或 Tauri 示範 App 直接試",
+     "language": "C++",
+     "stars": 16428,
+     "gained": 22,
+     "since": "daily"
+    },
+    {
+     "repo": "microsoft/BitNet",
+     "does": "微軟出的 1-bit 模型執行框架，讓大模型用很少的記憶體和電，在一般 CPU 上也跑得動。",
+     "forWho": "關心 AI 能不能在小設備跑的人",
+     "tryIt": "照 README 裝好 Python 和編譯工具後執行；Windows 需要 Visual Studio 2022",
+     "language": "C++",
+     "stars": 42654,
+     "gained": 12,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "alibaba/open-code-review",
+     "does": "阿里巴巴內部用了兩年的 AI 程式碼審查工具，讀你的修改、逐行標出問題。",
+     "forWho": "想在送出前多一道檢查的人",
+     "tryIt": "npm install -g @alibaba-group/open-code-review，再設定一個 AI 模型的金鑰",
+     "language": "Go",
+     "stars": 58150,
+     "gained": 1511,
+     "since": "weekly"
+    },
+    {
+     "repo": "microsoft/markitdown",
+     "does": "微軟出品，把 Word、Excel、PPT、PDF、網頁轉成乾淨的 Markdown，方便丟給 AI 讀。",
+     "forWho": "常要把文件餵給 AI 的人",
+     "tryIt": "終端機輸入 pip install 'markitdown[all]'，再輸入 markitdown 檔名.pdf",
+     "language": "Python",
+     "stars": 199729,
+     "gained": 221,
+     "since": "daily"
+    },
+    {
+     "repo": "rtk-ai/rtk",
+     "does": "夾在 AI 和終端機之間，把指令輸出精簡掉 60～90%，AI 寫程式更省 token、更快。",
+     "forWho": "AI 工具用量常爆的人",
+     "tryIt": "Mac 用 brew install rtk；Windows 用 winget install rtk-ai.rtk",
+     "language": "Rust",
+     "stars": 88748,
+     "gained": 140,
+     "since": "daily"
+    },
+    {
+     "repo": "cli/cli",
+     "does": "GitHub 官方指令工具，在終端機就能開 PR、看 issue、管 Actions，不用切到網頁。",
+     "forWho": "每天都在用 GitHub 的人",
+     "tryIt": "Windows 輸入 winget install GitHub.cli；Mac 用 brew install gh",
+     "language": "Go",
+     "stars": 47485,
+     "gained": 280,
+     "since": "weekly"
+    },
+    {
+     "repo": "t8y2/dbx",
+     "does": "輕量的資料庫管理程式，一個小程式就能連 MySQL、PostgreSQL、SQLite、Redis 等 100 多種。",
+     "forWho": "要看資料庫、嫌 DBeaver 太重的人",
+     "tryIt": "到 GitHub 的 Releases 下載對應系統的安裝檔",
+     "language": "Rust",
+     "stars": 32412,
+     "gained": 130,
+     "since": "daily"
+    },
+    {
+     "repo": "dbeaver/dbeaver",
+     "does": "老牌免費資料庫工具，幾乎什麼資料庫都能連，寫 SQL、看表格、匯出資料都行。",
+     "forWho": "需要完整資料庫工具的人",
+     "tryIt": "到官網 dbeaver.io 或 GitHub Releases 下載，已內建 Java",
+     "language": "Java",
+     "stars": 52620,
+     "gained": 15,
+     "since": "daily"
+    },
+    {
+     "repo": "GoogleChrome/lighthouse",
+     "does": "Google 的網頁健檢工具，幫網頁的速度、無障礙、SEO 打分數，並列出要怎麼改。",
+     "forWho": "做網站、想知道哪裡慢的人",
+     "tryIt": "Chrome 按 F12，切到 Lighthouse 分頁按「分析網頁載入」就能用",
+     "language": "JavaScript",
+     "stars": 31299,
+     "gained": 86,
+     "since": "weekly"
+    },
+    {
+     "repo": "github/spec-kit",
+     "does": "GitHub 官方的「先寫規格再寫程式」工具包，讓 AI 照清楚的規格做事，少走冤枉路。",
+     "forWho": "用 AI 做中大型功能的人",
+     "tryIt": "先裝 uv，再輸入 uv tool install specify-cli，照官方文件開始",
+     "language": "Python",
+     "stars": 153738,
+     "gained": 198,
+     "since": "daily"
     }
    ]
   },
@@ -93,30 +271,364 @@
      "forWho": "想換掉 Notion 的人",
      "tryIt": "到 app.affine.pro 直接在瀏覽器試用，或到官網下載桌面版",
      "language": "TypeScript",
-     "stars": 82282,
+     "stars": 82293,
      "gained": 446,
      "since": "daily"
     },
+    {
+     "repo": "rustdesk/rustdesk",
+     "does": "開源的遠端桌面，可以取代 TeamViewer，幫家人修電腦、在外面連回家用。",
+     "forWho": "常要遠端幫人看電腦的人",
+     "tryIt": "到 GitHub Releases 下載；兩台都裝好後輸入對方的 ID 和密碼連線",
+     "warn": "ID 和密碼等於電腦鑰匙，只給你信任的人",
+     "language": "Rust",
+     "stars": 133135,
+     "gained": 263,
+     "since": "daily"
+    },
+    {
+     "repo": "deskflow/deskflow",
+     "does": "一組鍵盤滑鼠控制好幾台電腦，游標移到螢幕邊就跳到另一台，還能共用剪貼簿。",
+     "forWho": "桌上同時有兩三台電腦的人",
+     "tryIt": "到 GitHub Releases 下載，每台電腦都要裝，同一個網路下設定",
+     "language": "C++",
+     "stars": 32141,
+     "gained": 369,
+     "since": "weekly"
+    },
+    {
+     "repo": "wealthfolio/wealthfolio",
+     "does": "漂亮的個人記帳和投資追蹤程式，資料只存在自己電腦，不用註冊帳號。",
+     "forWho": "想記帳又不想把資料交出去的人",
+     "tryIt": "到 GitHub Releases 下載 Windows、Mac、Linux 版",
+     "language": "Rust",
+     "stars": 9885,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "tianma-if/edgeever",
+     "does": "像 Evernote 的筆記 App，支援表格、心智圖、網頁剪藏，所有裝置自動同步。",
+     "forWho": "想找 Evernote 替代品的人",
+     "tryIt": "到 demo.edgeever.org 線上試用；iPhone 在 App Store 搜尋 EdgeEver",
+     "language": "TypeScript",
+     "stars": 3958,
+     "gained": 27,
+     "since": "daily"
+    },
+    {
+     "repo": "exelban/stats",
+     "does": "在 Mac 選單列顯示 CPU、記憶體、網速、電池、溫度，一眼看出電腦在忙什麼。",
+     "forWho": "想隨時看 Mac 狀態的人",
+     "tryIt": "到 GitHub Releases 下載 Stats.dmg，拖進「應用程式」",
+     "language": "Swift",
+     "stars": 43829,
+     "gained": 168,
+     "since": "weekly"
+    },
+    {
+     "repo": "MonitorControl/MonitorControl",
+     "does": "用 Mac 鍵盤的亮度、音量鍵直接調外接螢幕，像蘋果原廠螢幕一樣方便。",
+     "forWho": "Mac 接外接螢幕的人",
+     "tryIt": "到 GitHub Releases 下載 .dmg，或用 brew install --cask monitorcontrol",
+     "language": "Swift",
+     "stars": 34928,
+     "gained": 88,
+     "since": "weekly"
+    },
+    {
+     "repo": "sw33tLie/macshot",
+     "does": "功能完整的 Mac 截圖和錄影工具：標註、自動遮個資、錄 GIF、辨識文字再翻譯。",
+     "forWho": "常截圖做教學或回報問題的人",
+     "tryIt": "到 GitHub Releases 下載 .dmg，或用 brew install --cask macshot",
+     "language": "Swift",
+     "stars": 4456,
+     "gained": 17,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
     {
      "repo": "zhouxiaoka/autoclip",
      "does": "丟一支長影片或直播連結，自動剪成可上傳的短片，含字幕、封面和標題，開源免訂閱。",
      "forWho": "做 Podcast、直播、想剪精華的人",
      "tryIt": "從 GitHub 的 Releases 下載桌面版，有繁體中文說明",
      "language": "Python",
-     "stars": 21852,
+     "stars": 21878,
      "gained": 694,
      "since": "daily"
     },
     {
-     "repo": "n8n-io/nod",
-     "does": "在自己電腦上跑的 AI 助理，會幫你追帳款、準備會議資料、取消試用，動手前先問你。",
-     "forWho": "雜事多、想交給 AI 的人",
-     "tryIt": "Windows 11 版還是預覽版；需要 ChatGPT Plus 或 AI 金鑰",
-     "warn": "會用你的帳號操作真的網站，權限給多少要想清楚",
+     "repo": "heygen-com/hyperframes",
+     "does": "HeyGen 開源的 AI 剪片工具：用打字描述就能剪自己的影片，或從零生成一支影片。",
+     "forWho": "想用說的就做影片的人",
+     "tryIt": "到官網下載 HyperFrames Studio；或在 AI 工具裡 npx skills add heygen-com/hyperframes",
      "language": "TypeScript",
-     "stars": 6646,
-     "gained": 2652,
+     "stars": 95598,
+     "gained": 17495,
+     "since": "monthly"
+    },
+    {
+     "repo": "kajisho5/ffmpeg-skill",
+     "does": "讓 AI 幫你剪影片：裁直式短片、上字幕、調色、慢動作，全在自己電腦上跑，不用雲端。",
+     "forWho": "想用說的就剪片的人",
+     "tryIt": "電腦要先有 FFmpeg，再輸入 npx ffmpeg-skill 照著設定",
+     "language": "Python",
+     "stars": 14129,
+     "gained": 2577,
      "since": "weekly"
+    },
+    {
+     "repo": "FlashML-org/FreeVideo",
+     "does": "在自己的電腦用 AI 生成影片和圖片，最低 8GB 顯示卡記憶體就能跑，不用付雲端費用。",
+     "forWho": "有遊戲顯卡、想玩 AI 影片的人",
+     "tryIt": "到 GitHub Releases 下載 Windows、Mac 或 Linux 版",
+     "warn": "需要獨立顯示卡（至少 8GB VRAM）和 16GB 以上記憶體",
+     "language": "Python",
+     "stars": 5810,
+     "gained": 80,
+     "since": "daily"
+    },
+    {
+     "repo": "op7418/guizang-ppt-skill",
+     "does": "叫 AI 做簡報時，輸出雜誌風、瑞士風版面的精美網頁簡報，還會附上配圖提示。",
+     "forWho": "常做簡報、嫌 AI 簡報太醜的人",
+     "tryIt": "終端機輸入 npx skills add https://github.com/op7418/guizang-ppt-skill",
+     "language": "HTML",
+     "stars": 30867,
+     "gained": 381,
+     "since": "weekly"
+    },
+    {
+     "repo": "samuelgursky/davinci-resolve-mcp",
+     "does": "讓 AI 直接操作 DaVinci Resolve：建時間軸、套效果、批次匯出，用說的指揮剪輯軟體。",
+     "forWho": "用 DaVinci Resolve 剪片的人",
+     "tryIt": "終端機輸入 npx davinci-resolve-mcp setup",
+     "warn": "需要付費的 DaVinci Resolve Studio，免費版不支援",
+     "language": "Python",
+     "stars": 4590,
+     "gained": 26,
+     "since": "daily"
+    },
+    {
+     "repo": "louis-e/arnis",
+     "does": "選一塊真實世界的地圖範圍，自動在 Minecraft 裡蓋出那裡的街道、建築和地形。",
+     "forWho": "愛玩 Minecraft 的人",
+     "tryIt": "只從 GitHub Releases 或 arnismc.com 下載，選好地點就會產生世界",
+     "language": "Rust",
+     "stars": 18998,
+     "gained": 16,
+     "since": "daily"
+    },
+    {
+     "repo": "f3d-app/f3d",
+     "does": "又快又簡單的 3D 檔案檢視器，3D 列印、建模用的各種格式拖進去就能看。",
+     "forWho": "玩 3D 列印或 3D 建模的人",
+     "tryIt": "到 f3d.app/download 下載對應系統的版本",
+     "language": "C++",
+     "stars": 5131,
+     "gained": 30,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "organicmaps/organicmaps",
+     "does": "免費、無廣告的離線地圖，先下載地區地圖，沒網路也能導航，登山健行很實用。",
+     "forWho": "出國、爬山常沒訊號的人",
+     "tryIt": "App Store 或 Google Play 搜尋 Organic Maps",
+     "language": "C++",
+     "stars": 16245,
+     "gained": 113,
+     "since": "weekly"
+    },
+    {
+     "repo": "bitwarden/android",
+     "does": "開源密碼管理器 Bitwarden 的手機版，幫你產生和記住每個網站不同的強密碼。",
+     "forWho": "所有密碼都用同一組的人",
+     "tryIt": "App Store 或 Google Play 搜尋 Bitwarden，免費版就夠用",
+     "language": "Kotlin",
+     "stars": 9742,
+     "gained": 50,
+     "since": "weekly"
+    },
+    {
+     "repo": "Saffsanity/sill",
+     "does": "把 Mac 上任何一個視窗即時投到 iPhone 或 iPad，還能用觸控和 Apple Pencil 操作。",
+     "forWho": "想把 iPad 當 Mac 副螢幕的人",
+     "tryIt": "到 getsill.app/download 下載 Mac 版，再照說明連手機",
+     "language": "Swift",
+     "stars": 5296,
+     "gained": 26,
+     "since": "daily"
+    },
+    {
+     "repo": "tasks/tasks",
+     "does": "開源的待辦清單 App，支援重複提醒、子任務、位置提醒，可以和 Google 工作同步。",
+     "forWho": "想找乾淨待辦 App 的 Android 用戶",
+     "tryIt": "Google Play 或 F-Droid 搜尋 Tasks.org",
+     "language": "Kotlin",
+     "stars": 5838,
+     "gained": 33,
+     "since": "weekly"
+    },
+    {
+     "repo": "rikkahub/rikkahub",
+     "does": "Android 上的 AI 聊天 App，可以同時接很多家 AI 模型，自己填金鑰使用。",
+     "forWho": "想在手機切換不同 AI 的人",
+     "tryIt": "到 rikka-ai.com/download 或 Google Play 下載",
+     "warn": "要自己填 AI 服務的金鑰，用量會照該服務收費",
+     "language": "Kotlin",
+     "stars": 9383,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "termux/termux-app",
+     "does": "在 Android 手機上跑一個完整的 Linux 終端機，可以裝 Python、git，寫程式跑腳本。",
+     "forWho": "想在手機上寫程式的人",
+     "tryIt": "從 F-Droid 或 GitHub Releases 安裝（Play 商店版太舊）",
+     "language": "Java",
+     "stars": 66283,
+     "gained": 550,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "louislam/uptime-kuma",
+     "does": "自己架的網站監控面板，網站或服務掛掉時馬上通知你，介面漂亮又好設定。",
+     "forWho": "有網站或家用伺服器的人",
+     "tryIt": "裝好 Docker 後，照 README 用 docker compose up -d 一行啟動",
+     "language": "JavaScript",
+     "stars": 95191,
+     "gained": 292,
+     "since": "weekly"
+    },
+    {
+     "repo": "aquasecurity/trivy",
+     "does": "掃描 Docker 映像檔、程式碼、雲端設定，找出已知漏洞、外洩的密碼和錯誤設定。",
+     "forWho": "要上線服務、怕有漏洞的人",
+     "tryIt": "Mac 用 brew install trivy，再輸入 trivy image 映像檔名稱",
+     "language": "Go",
+     "stars": 40021,
+     "gained": 236,
+     "since": "weekly"
+    },
+    {
+     "repo": "maxgoedjen/secretive",
+     "does": "把 SSH 金鑰鎖在 Mac 的安全晶片裡，用 Touch ID 才能用，金鑰不會被偷走。",
+     "forWho": "用 SSH 連伺服器或 GitHub 的 Mac 用戶",
+     "tryIt": "brew install secretive，或到 GitHub Releases 下載",
+     "language": "Swift",
+     "stars": 9617,
+     "gained": 61,
+     "since": "weekly"
+    },
+    {
+     "repo": "cloudflare/security-audit-skill",
+     "does": "Cloudflare 出的技能包，讓 AI 分階段檢查你的程式有沒有資安漏洞，每個發現都會再驗證。",
+     "forWho": "想在上線前做資安檢查的人",
+     "tryIt": "終端機輸入 npx skills add https://github.com/cloudflare/security-audit-skill",
+     "language": "JavaScript",
+     "stars": 82170,
+     "gained": 24416,
+     "since": "monthly"
+    },
+    {
+     "repo": "gogs/gogs",
+     "does": "超輕量的自架 Git 服務，像自己的私人 GitHub，樹莓派也跑得動。",
+     "forWho": "想把程式碼放在自己機器上的人",
+     "tryIt": "到 gogs.io 看安裝說明，下載執行檔或用 Docker",
+     "language": "Go",
+     "stars": 48027,
+     "gained": 30,
+     "since": "weekly"
+    },
+    {
+     "repo": "twentyhq/twenty",
+     "does": "開源的客戶管理系統（CRM），可以取代 Salesforce，聯絡人、商機、流程都能管。",
+     "forWho": "小公司、接案的人",
+     "tryIt": "可以自己用 Docker Compose 架，或用官方雲端版試用",
+     "language": "TypeScript",
+     "stars": 61874,
+     "gained": 50,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "ossu/computer-science",
+     "does": "免費自學電腦科學的完整課表，照大學資工系的順序排好，每門課都連到免費線上課程。",
+     "forWho": "想從頭自學資工的人",
+     "tryIt": "直接在 GitHub 頁面往下讀，從 Intro CS 開始",
+     "language": "HTML",
+     "stars": 212169,
+     "gained": 284,
+     "since": "daily"
+    },
+    {
+     "repo": "jaywcjlove/awesome-mac",
+     "does": "精選 Mac 好用軟體清單，按用途分類，標示哪些免費、哪些開源，有中文版。",
+     "forWho": "剛換 Mac、在找軟體的人",
+     "tryIt": "在 GitHub 頁面找 README-zh 看中文版清單",
+     "language": "Swift",
+     "stars": 120186,
+     "gained": 80,
+     "since": "daily"
+    },
+    {
+     "repo": "ComposioHQ/awesome-claude-skills",
+     "does": "整理好的 Claude 技能清單：寫作、設計、資料分析、自動化，每個都附連結和說明。",
+     "forWho": "想幫 Claude 加新本事的人",
+     "tryIt": "在 GitHub 頁面依分類找，有興趣的再點進去看安裝方式",
+     "language": "Python",
+     "stars": 80972,
+     "gained": 613,
+     "since": "weekly"
+    },
+    {
+     "repo": "shanraisshan/claude-code-best-practice",
+     "does": "Claude Code 的實戰心得整理：外掛、技能、子代理、指令怎麼搭配，附官方文件連結。",
+     "forWho": "已經在用 Claude Code、想用得更好的人",
+     "tryIt": "直接在 GitHub 頁面讀，表格裡的連結都能點",
+     "language": "HTML",
+     "stars": 69649,
+     "gained": 23,
+     "since": "daily"
+    },
+    {
+     "repo": "DeanChensj/jiangshan-map",
+     "does": "互動式中國歷史地圖，拉時間軸看西元前 403 年到現在 18 個朝代的疆域變化。",
+     "forWho": "喜歡歷史地理的人",
+     "tryIt": "要先裝 Docker，在專案資料夾輸入 docker compose up -d --build 再開瀏覽器",
+     "language": "JavaScript",
+     "stars": 9967,
+     "gained": 600,
+     "since": "weekly"
+    },
+    {
+     "repo": "HKUDS/DeepTutor",
+     "does": "香港大學團隊做的 AI 家教，會依你的程度出題、解題、整理筆記，陪你長期學習。",
+     "forWho": "想要 AI 陪讀的學生和自學者",
+     "tryIt": "到 deeptutor.info 看介紹，或從 GitHub Releases 下載桌面版",
+     "warn": "要自己接 AI 模型的金鑰，用量會照該服務收費",
+     "language": "Python",
+     "stars": 65530,
+     "gained": 11071,
+     "since": "monthly"
     }
    ]
   }
@@ -129,16 +641,22 @@
    "yt": "zUnWZMiOVBs"
   },
   {
+   "repo": "thedotmack/claude-mem",
+   "title": "Claude Code 必裝外掛 claude-mem：重開對話也不會忘記",
+   "source": "傑克 IT 誌",
+   "yt": "kQ_1b4OOeLQ"
+  },
+  {
    "repo": "ChromeDevTools/chrome-devtools-mcp",
    "title": "Chrome DevTools MCP：讓 AI 自動測試網頁、產生 SOP 文件",
    "source": "凱文大叔AI程式設計教室",
    "yt": "4FaZOn9XW6k"
   },
   {
-   "repo": "toeverything/AFFiNE",
-   "title": "AFFiNE：開源的 Notion、Miro、Airtable 替代品（英文）",
-   "source": "Better Stack",
-   "yt": "PK5B_xapfxg"
+   "repo": "microsoft/markitdown",
+   "title": "MarkItDown：Word、Excel、PPT、PDF 全部轉成 Markdown",
+   "source": "偉代碼 Rick Hau",
+   "yt": "kR7VplelF4o"
   },
   {
    "repo": "jingyaogong/minimind",
@@ -151,6 +669,18 @@
    "title": "AutoClip：從找精華到輸出短片全自動",
    "source": "GitCovery",
    "yt": "fkpUANf_wj4"
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "title": "AFFiNE：開源的 Notion、Miro、Airtable 替代品（英文）",
+   "source": "Better Stack",
+   "yt": "PK5B_xapfxg"
+  },
+  {
+   "repo": "janhq/jan",
+   "title": "Jan：在 Windows、Linux 離線跑本地 AI（英文）",
+   "source": "ExplainingComputers",
+   "yt": "mzrrVhgWTq4"
   }
  ]
 }
