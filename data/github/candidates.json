@@ -121,7 +121,11 @@
    "gained": 833,
    "since": "daily",
    "readmeVideos": [
-    "QQRa8nDmNbc"
+    {
+     "yt": "QQRa8nDmNbc",
+     "title": "The only downloader you need | Ghost Downloader",
+     "channel": "晓游"
+    }
    ]
   },
   {
@@ -132,11 +136,31 @@
    "gained": 694,
    "since": "daily",
    "readmeVideos": [
-    "A_156w0aYtU",
-    "OhOmLqR5nN4",
-    "DuRcrbP3kag",
-    "OJV8AaWCxQQ",
-    "jZh55CQwSh8"
+    {
+     "yt": "A_156w0aYtU",
+     "title": "Bill Gates: A.I. ‘Makes Nuclear Weapons Look Like Nothing’ | The Ezra Klein Show",
+     "channel": "The Ezra Klein Show"
+    },
+    {
+     "yt": "OhOmLqR5nN4",
+     "title": "AI Experts Debate: The AI Labs Are Lying To Everyone, Is There A 99% Chance Of Human Extinction?",
+     "channel": "The Diary Of A CEO"
+    },
+    {
+     "yt": "DuRcrbP3kag",
+     "title": "The Next 36 Months Will Change Everything - Tony Robbins (4K)",
+     "channel": "Chris Williamson"
+    },
+    {
+     "yt": "OJV8AaWCxQQ",
+     "title": "Andrew Garfield | Good Hang with Amy Poehler",
+     "channel": "Good Hang with Amy Poehler"
+    },
+    {
+     "yt": "jZh55CQwSh8",
+     "title": "How Sam Altman Actually Uses Dots to Run OpenAI and His Life",
+     "channel": "Every"
+    }
    ]
   },
   {
@@ -147,7 +171,11 @@
    "gained": 1153,
    "since": "weekly",
    "readmeVideos": [
-    "a_AT7cEN_9I"
+    {
+     "yt": "a_AT7cEN_9I",
+     "title": "Claude Code Plan Mode Plugin - Plannotator",
+     "channel": "Michael"
+    }
    ]
   },
   {
@@ -238,7 +266,11 @@
    "gained": 675,
    "since": "weekly",
    "readmeVideos": [
-    "1p-SMEiK6Kg"
+    {
+     "yt": "1p-SMEiK6Kg",
+     "title": "Demo: Build Your Own Collaboration Tool with Univer Office SDK",
+     "channel": "Univer"
+    }
    ]
   },
   {
@@ -369,9 +401,21 @@
    "gained": 8402,
    "since": "monthly",
    "readmeVideos": [
-    "1VQvcKMcVsk",
-    "ahcFBHCOk_Y",
-    "COMnNlUakQk"
+    {
+     "yt": "1VQvcKMcVsk",
+     "title": "I Let 12 AI Agents Loose on My Website's SEO",
+     "channel": "Daniel Agrici"
+    },
+    {
+     "yt": "ahcFBHCOk_Y",
+     "title": "Claude SEO Masterclass: Full Site Audit With AI Agents (Free)",
+     "channel": "Daniel Agrici"
+    },
+    {
+     "yt": "COMnNlUakQk",
+     "title": "Claude Code skills just replaced your entire SEO stack (12 free tools)",
+     "channel": "Daniel Agrici"
+    }
    ]
   },
   {
@@ -438,7 +482,11 @@
    "gained": 8,
    "since": "daily",
    "readmeVideos": [
-    "VYWRjcUqW6w"
+    {
+     "yt": "VYWRjcUqW6w",
+     "title": "Lecture 39: Torchtitan",
+     "channel": "GPU MODE"
+    }
    ]
   },
   {
@@ -497,8 +545,16 @@
    "gained": 198,
    "since": "daily",
    "readmeVideos": [
-    "8hHCpNVLhmI",
-    "2IArMAhkJcE"
+    {
+     "yt": "8hHCpNVLhmI",
+     "title": "Open Source Friday: Spec Kit part 2",
+     "channel": "GitHub"
+    },
+    {
+     "yt": "2IArMAhkJcE",
+     "title": "Open Source Friday with Spec-Kit",
+     "channel": "GitHub"
+    }
    ]
   },
   {
@@ -581,7 +637,11 @@
    "gained": 268,
    "since": "weekly",
    "readmeVideos": [
-    "qIgwTZOmMmM"
+    {
+     "yt": "qIgwTZOmMmM",
+     "title": "How To Become an Online Detective Using Maigret",
+     "channel": "The Git Guild"
+    }
    ]
   },
   {
@@ -600,7 +660,11 @@
    "gained": 215,
    "since": "weekly",
    "readmeVideos": [
-    "1FZji2L-LmM"
+    {
+     "yt": "1FZji2L-LmM",
+     "title": "What is PostHog? (Official Demo & Tutorial)",
+     "channel": "PostHog"
+    }
    ]
   },
   {
@@ -811,7 +875,11 @@
    "gained": 11,
    "since": "daily",
    "readmeVideos": [
-    "ly3bed99Dy8"
+    {
+     "yt": "ly3bed99Dy8",
+     "title": "Claude with MCPs Replaced Cursor & Windsurf — How Did That Happen?",
+     "channel": "Eduards Ruzga"
+    }
    ]
   },
   {
@@ -870,7 +938,11 @@
    "gained": 1153,
    "since": "weekly",
    "readmeVideos": [
-    "4dCT-V5xs4M"
+    {
+     "yt": "4dCT-V5xs4M",
+     "title": "HappyWan 1.0 API Free Guide: Happy-Wan Unlimited, How to Access It",
+     "channel": "Anil Chandra Naidu Matcha"
+    }
    ]
   },
   {
@@ -937,7 +1009,11 @@
    "gained": 88,
    "since": "daily",
    "readmeVideos": [
-    "R70x5Ddzs1o"
+    {
+     "yt": "R70x5Ddzs1o",
+     "title": "PentAGI overview",
+     "channel": "VXControl"
+    }
    ]
   },
   {
@@ -956,7 +1032,11 @@
    "gained": 41,
    "since": "daily",
    "readmeVideos": [
-    "ZEzkCFJkzjY"
+    {
+     "yt": "ZEzkCFJkzjY",
+     "title": "Agent Substrate OSS Launch Demo",
+     "channel": "agent-substrate"
+    }
    ]
   },
   {
@@ -991,7 +1071,11 @@
    "gained": 26,
    "since": "daily",
    "readmeVideos": [
-    "sm63oAVPqAM"
+    {
+     "yt": "sm63oAVPqAM",
+     "title": "Derek Collison  - NATS: A new nervous system for distributed cloud platforms - SCALE 13x",
+     "channel": "Southern California Linux Expo"
+    }
    ]
   },
   {
@@ -1050,7 +1134,11 @@
    "gained": 1776,
    "since": "weekly",
    "readmeVideos": [
-    "L29q2LRiMRc"
+    {
+     "yt": "L29q2LRiMRc",
+     "title": "No way this actually works",
+     "channel": "The PrimeTime"
+    }
    ]
   },
   {
@@ -1085,7 +1173,11 @@
    "gained": 47,
    "since": "weekly",
    "readmeVideos": [
-    "UHgxZa_9jGs"
+    {
+     "yt": "UHgxZa_9jGs",
+     "title": "🚀 Stop Paying for SaaS! BillionMail: Open-Source, Self-Hosted Email Marketing (100% Free!)",
+     "channel": "aaPanel"
+    }
    ]
   },
   {
@@ -1136,7 +1228,11 @@
    "gained": 25,
    "since": "daily",
    "readmeVideos": [
-    "7L_nG3EBjck"
+    {
+     "yt": "7L_nG3EBjck",
+     "title": "This software factory is rewriting Postgres in Rust",
+     "channel": "The SF Database Meetup"
+    }
    ]
   },
   {
@@ -1211,11 +1307,26 @@
    "gained": 37,
    "since": "daily",
    "readmeVideos": [
-    "v5Y5ftlGNhU",
-    "lDpIu4dnp78",
-    "IO-HJsGdleE",
-    "no0qChjvdgQ",
-    "0ut-ynvBpGI"
+    {
+     "yt": "lDpIu4dnp78",
+     "title": "Streaming Cross-Sectional Data Visualization with Perspective + Spark",
+     "channel": "Databricks"
+    },
+    {
+     "yt": "IO-HJsGdleE",
+     "title": "Junyuan Tan - Streaming, cross-sectional data visualization in Jupyterlab | JupyterCon 2020",
+     "channel": "JupyterCon"
+    },
+    {
+     "yt": "no0qChjvdgQ",
+     "title": "FINOS Open Source in Fintech Meetup | Build an Order Book Simulation With Perspective | March 21",
+     "channel": "FINOS"
+    },
+    {
+     "yt": "0ut-ynvBpGI",
+     "title": "Perspective in 3D - Andrew Stein, The Prospective Company",
+     "channel": "The Linux Foundation"
+    }
    ]
   },
   {
@@ -1714,11 +1825,31 @@
    "gained": 23,
    "since": "daily",
    "readmeVideos": [
-    "eAtvoGlpeRU",
-    "8lF7HmQ_RgY",
-    "YwZR6tc7qYg",
-    "-QFHIoCo-Ko",
-    "julbw1JuAz0"
+    {
+     "yt": "eAtvoGlpeRU",
+     "title": "Ralph Wiggum Tutorial: How to Run It Safely and Efficiently",
+     "channel": "JeredBlu"
+    },
+    {
+     "yt": "8lF7HmQ_RgY",
+     "title": "The creator of OpenClaw: \"I ship code I don't read\"",
+     "channel": "The Pragmatic Engineer"
+    },
+    {
+     "yt": "YwZR6tc7qYg",
+     "title": "Everything We Got Wrong About Research-Plan-Implement -  Dexter Horthy",
+     "channel": "AAIF Live"
+    },
+    {
+     "yt": "-QFHIoCo-Ko",
+     "title": "Full Walkthrough: Workflow for AI Coding — Matt Pocock",
+     "channel": "AI Engineer"
+    },
+    {
+     "yt": "julbw1JuAz0",
+     "title": "Building Claude Code with Boris Cherny",
+     "channel": "The Pragmatic Engineer"
+    }
    ]
   },
   {
@@ -1801,7 +1932,11 @@
    "gained": 76,
    "since": "weekly",
    "readmeVideos": [
-    "AtsX0dPCG_4"
+    {
+     "yt": "AtsX0dPCG_4",
+     "title": "What are Intelligent Guided Tests",
+     "channel": "Deque Systems"
+    }
    ]
   },
   {
@@ -1852,8 +1987,16 @@
    "gained": 7,
    "since": "daily",
    "readmeVideos": [
-    "q4V9GYjA1pE",
-    "xfyK03MEZ9Q"
+    {
+     "yt": "q4V9GYjA1pE",
+     "title": "CARLA 0.9.15 release",
+     "channel": "CARLA Simulator"
+    },
+    {
+     "yt": "xfyK03MEZ9Q",
+     "title": "The Conference on Robot Learning 2017",
+     "channel": "Google TechTalks"
+    }
    ]
   },
   {
@@ -1872,7 +2015,11 @@
    "gained": 22,
    "since": "daily",
    "readmeVideos": [
-    "KxPKkwxGWZs"
+    {
+     "yt": "KxPKkwxGWZs",
+     "title": "Making robot Paimon, Ep10 \"The AI Part 1\"",
+     "channel": "Melted Cheese"
+    }
    ]
   },
   {
@@ -1947,7 +2094,11 @@
    "gained": 664,
    "since": "weekly",
    "readmeVideos": [
-    "ZJ42jzNAbik"
+    {
+     "yt": "ZJ42jzNAbik",
+     "title": "Run GTA 6 at 120 FPS with DLSS 5 Enabled",
+     "channel": "Likely7AI"
+    }
    ]
   },
   {
@@ -2014,7 +2165,11 @@
    "gained": 205,
    "since": "weekly",
    "readmeVideos": [
-    "P83tKA1iz2Y"
+    {
+     "yt": "P83tKA1iz2Y",
+     "title": "MuJoCo simulate tutorial",
+     "channel": "Mohammad Hamid"
+    }
    ]
   },
   {
@@ -2025,7 +2180,11 @@
    "gained": 329,
    "since": "weekly",
    "readmeVideos": [
-    "uj7hVta4blM"
+    {
+     "yt": "uj7hVta4blM",
+     "title": "Auto-generating subtitles using Whisper",
+     "channel": "Georgi Gerganov"
+    }
    ]
   },
   {
@@ -2044,10 +2203,26 @@
    "gained": 184,
    "since": "weekly",
    "readmeVideos": [
-    "wLrTlU5LLWI",
-    "5A9gRYE0v2M",
-    "mKBNLaFOVDA",
-    "-NmqMH9y4EY"
+    {
+     "yt": "wLrTlU5LLWI",
+     "title": "ClickHouse 26.9 Release Call: PromQL Support, Iceberg Incremental Views, Faster Log Search",
+     "channel": "ClickHouse"
+    },
+    {
+     "yt": "5A9gRYE0v2M",
+     "title": "ClickHouse 26.8 Release Call: 98 New Features, 100+ Performance Optimizations, LTS Release",
+     "channel": "ClickHouse"
+    },
+    {
+     "yt": "mKBNLaFOVDA",
+     "title": "ClickHouse v26.7 Release Webinar",
+     "channel": "ClickHouse"
+    },
+    {
+     "yt": "-NmqMH9y4EY",
+     "title": "ClickHouse v26.6 Release Webinar: Streaming Queries, Distributed Shuffle, Hypothetical Indexes",
+     "channel": "ClickHouse"
+    }
    ]
   },
   {
@@ -2066,8 +2241,16 @@
    "gained": 29,
    "since": "weekly",
    "readmeVideos": [
-    "8mfOSTcTQNs",
-    "k_mGNwrxR5M"
+    {
+     "yt": "8mfOSTcTQNs",
+     "title": "ｒｅｓｕｌｔ　＆　ｃｈｉｌｌ　Sonic LoFi Hip Hop ゅ日ニ【 REMIX】Sonic 06 Hotline Sehwani",
+     "channel": "Hotline Sehwani"
+    },
+    {
+     "yt": "k_mGNwrxR5M",
+     "title": "Result",
+     "channel": "SEGA - Topic"
+    }
    ]
   },
   {
@@ -2078,7 +2261,11 @@
    "gained": 113,
    "since": "weekly",
    "readmeVideos": [
-    "fJJclgBHrEw"
+    {
+     "yt": "fJJclgBHrEw",
+     "title": "Our February Microgrant Recipients",
+     "channel": "FUTO"
+    }
    ]
   },
   {
@@ -2201,11 +2388,31 @@
    "gained": 6,
    "since": "daily",
    "readmeVideos": [
-    "RfXO5GOnbW4",
-    "AzDxEZuMBwM",
-    "7N34q65mthk",
-    "Jm-D0xvOtek",
-    "3Z9jSCaHnYg"
+    {
+     "yt": "RfXO5GOnbW4",
+     "title": "What Is StarRocks: Features and Use Cases",
+     "channel": "PhoenixAI (Creator of the StarRocks Project)"
+    },
+    {
+     "yt": "AzDxEZuMBwM",
+     "title": "Real-time Analytics at Airbnb with StarRocks",
+     "channel": "PhoenixAI (Creator of the StarRocks Project)"
+    },
+    {
+     "yt": "7N34q65mthk",
+     "title": "Real-World Case Studies at Alibaba Group: How StarRocks+Apache Paimon Power the Streaming Lakehouse",
+     "channel": "PhoenixAI (Creator of the StarRocks Project)"
+    },
+    {
+     "yt": "Jm-D0xvOtek",
+     "title": "Celonis: StarRocks as a Process Mining Query Engine",
+     "channel": "PhoenixAI (Creator of the StarRocks Project)"
+    },
+    {
+     "yt": "3Z9jSCaHnYg",
+     "title": "[Coinbase Lakehouse Architecture] Achieving Data Warehouse Performance on a Data Lakehouse",
+     "channel": "PhoenixAI (Creator of the StarRocks Project)"
+    }
    ]
   },
   {
@@ -2232,7 +2439,11 @@
    "gained": 0,
    "since": "daily",
    "readmeVideos": [
-    "FlVd-0YAo6c"
+    {
+     "yt": "FlVd-0YAo6c",
+     "title": "Swagger-UI demo Apache Fineract",
+     "channel": "Manthan Surkar"
+    }
    ]
   },
   {

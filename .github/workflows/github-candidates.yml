@@ -1,0 +1,26 @@
+# Every morning before the 07:00 (Taipei) cloud run: fetch GitHub Trending into data/github/candidates.json.
+# Runs here because the cloud sandbox can't reach most sites. Cron is 05:30 Taipei: GitHub often starts scheduled
+# jobs 10-60 minutes late. Also runs when this file or the script changes, and by hand (Actions tab → Run workflow).
+name: github candidates
+on:
+  schedule:
+    - cron: '30 21 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/github-candidates.yml', 'scripts/github-candidates.mjs']
+permissions:
+  contents: write
+jobs:
+  candidates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/github-candidates.mjs
+      - run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qam "GitHub 候選清單" && git pull -q --rebase && git push -q

@@ -30,15 +30,29 @@ const all = [];
 for (const [since, lang] of pages) all.push(...await trending(since, lang));
 const seen = new Set(), list = all.filter(x => !seen.has(x.repo) && seen.add(x.repo));
 if (list.length < 60) { console.error(`FAIL: only ${list.length} repos parsed — GitHub Trending markup changed?`); process.exit(1); }
-// README videos: every YouTube video the repo's own README links (up to 5). The daily run looks at their titles and
-// picks the one that is really a demo, if any; add-github.mjs only accepts a demo from this list. Keyword rules alone
-// kept picking sample inputs, grants and conference talks.
+// From each README (the cloud run may not reach GitHub, so everything it needs is saved here):
+// - readmeVideos: every YouTube video the README links (up to 5), with title and channel from oEmbed. The daily run
+//   judges which one is really a demo, if any; add-github.mjs only accepts a demo from this list. Keyword rules alone
+//   kept picking sample inputs, grants and conference talks.
+// - readmeInstall: up to 4 README lines that look like install/download instructions, so 「怎麼試」 isn't guessed.
 const YTID = /(?:youtube\.com\/(?:watch\?(?:[^"'\s)]*&)?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{11})(?![\w-])/g;
 const videosIn = md => [...new Set([...md.matchAll(YTID)].map(m => m[1]))].slice(0, 5);
+const INSTALL = /(npm (i|install)|npx |pip install|uvx? |brew install|docker (run|compose)|cargo install|go install|winget|\/plugin|mcp add|skills add|releases|app store|google play|f-droid|download|curl -|\.dmg|\.exe|apt install)/i;
+const installIn = md => md.split('\n').map(l => text(l)).filter(l => INSTALL.test(l) && !/badge|shields\.io/i.test(l)).slice(0, 4).map(l => l.slice(0, 160));
+const oembed = async yt => {
+  try {
+    const r = await fetch(`https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=${yt}`, { signal: AbortSignal.timeout(10000) });
+    if (!r.ok) return null; // 401 no embedding, 404 gone
+    const j = await r.json(); return { yt, title: j.title, channel: j.author_name };
+  } catch (e) { return null; }
+};
 for (let i = 0; i < list.length; i += 20) await Promise.all(list.slice(i, i + 20).map(async x => {
   try {
     const r = await fetch(`https://raw.githubusercontent.com/${x.repo}/HEAD/README.md`, { signal: AbortSignal.timeout(15000) });
-    const v = r.ok ? videosIn(await r.text()) : [];
+    if (!r.ok) return;
+    const md = await r.text(), inst = installIn(md);
+    const v = (await Promise.all(videosIn(md).map(oembed))).filter(Boolean);
+    if (inst.length) x.readmeInstall = inst;
     if (v.length) x.readmeVideos = v;
   } catch (e) {}
 }));

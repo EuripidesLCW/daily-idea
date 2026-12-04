@@ -36,13 +36,22 @@ const out = groups.map(g => {
     if (!line(it.tryIt, 90)) fail(`${it.repo}: tryIt (one line, max 90) missing`);
     if (it.warn != null && !line(it.warn, 60)) fail(`${it.repo}: warn must be one line, max 60`);
     const dm = it.demo == null ? null : YT.exec(it.demo);
-    if (it.demo != null && !(dm && (c.readmeVideos || []).indexOf(dm[1]) >= 0)) fail(`${it.repo}: demo must be a YouTube link from its README (readmeVideos)`);
+    if (it.demo != null && !(dm && (c.readmeVideos || []).some(v => v.yt === dm[1]))) fail(`${it.repo}: demo must be a YouTube link from its README (readmeVideos)`);
     return Object.assign({ repo: c.repo, does: it.does.trim(), forWho: it.forWho.trim(), tryIt: it.tryIt.trim() }, it.warn ? { warn: it.warn.trim() } : {},
       { language: c.language, stars: c.stars, gained: c.gained, since: c.since }, dm ? { demo: dm[1] } : {});
   }) };
 });
 const n = out.reduce((s, g) => s + g.items.length, 0);
 if (n < 15 || n > 80) fail(`pick 15-80 repos, got ${n}`);
+// Weekly/monthly Trending changes slowly: at most a third of today's repos may have been shown in the previous 7 days.
+const idxFile = 'data/github/index.json';
+let idx = []; try { idx = JSON.parse(readFileSync(idxFile, 'utf8')); } catch (e) {}
+const shown = new Set();
+for (const d of idx.filter(d => d < date).slice(0, 7)) {
+  try { JSON.parse(readFileSync(`data/github/${d}.json`, 'utf8')).groups.forEach(g => g.items.forEach(i => shown.add(i.repo))); } catch (e) {}
+}
+const again = out.reduce((s, g) => s.concat(g.items.filter(i => shown.has(i.repo)).map(i => i.repo)), []);
+if (again.length * 3 > n) fail(`${again.length} of ${n} repos were already shown in the last 7 days (max a third): ${again.join(', ')}`);
 
 const vlist = picks.videos == null ? [] : picks.videos;
 if (!Array.isArray(vlist) || vlist.length > 8) fail('videos must be an array of at most 8');
@@ -55,8 +64,6 @@ const videos = vlist.map(v => {
 
 const doc = Object.assign({ date, generated: new Date().toISOString(), groups: out }, videos.length ? { videos } : {});
 writeFileSync(`data/github/${date}.json`, JSON.stringify(doc, null, 1) + '\n');
-const idxFile = 'data/github/index.json';
-let idx = []; try { idx = JSON.parse(readFileSync(idxFile, 'utf8')); } catch (e) {}
 idx = [date, ...idx.filter(d => d !== date)].sort((a, b) => b.localeCompare(a));
 writeFileSync(idxFile, JSON.stringify(idx) + '\n');
-console.log(`OK: github for ${date}: ${out.map(g => g.name + ' ' + g.items.length).join('、')}${videos.length ? `、影片 ${videos.length}` : ''}`);
+console.log(`OK: github for ${date}: ${out.map(g => g.name + ' ' + g.items.length).join('、')}${videos.length ? `、影片 ${videos.length}` : ''}、前 7 天出現過 ${again.length}`);
