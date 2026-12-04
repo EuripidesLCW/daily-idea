@@ -1,0 +1,145 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T08:52:01.685Z",
+ "groups": [
+  {
+   "name": "Claude Code 外掛與技能",
+   "items": [
+    {
+     "repo": "obra/superpowers",
+     "does": "讓 AI 寫程式前先問清楚需求、拆成計畫、先寫測試再動手，不再一開口就亂改。",
+     "forWho": "用 Claude Code 做專案的人",
+     "tryIt": "在 Claude Code 輸入 /plugin install superpowers@claude-plugins-official",
+     "language": "Shell",
+     "stars": 332499,
+     "gained": 904,
+     "since": "daily"
+    },
+    {
+     "repo": "cathrynlavery/diagram-design",
+     "does": "用一句話叫 AI 畫架構圖、流程圖、四象限圖，輸出成雙擊就能開的網頁檔，有 54 種圖。",
+     "forWho": "常要畫圖解釋東西的人",
+     "tryIt": "終端機輸入 npx skills add cathrynlavery/diagram-design，再叫 AI 畫圖",
+     "language": "HTML",
+     "stars": 78866,
+     "gained": 759,
+     "since": "daily"
+    },
+    {
+     "repo": "kajisho5/ffmpeg-skill",
+     "does": "讓 AI 幫你剪影片：裁直式短片、上字幕、調色、慢動作，全在自己電腦上跑，不用雲端。",
+     "forWho": "想用說的就剪片的人",
+     "tryIt": "電腦要先有 FFmpeg，再輸入 npx ffmpeg-skill 照著設定",
+     "language": "Python",
+     "stars": 14121,
+     "gained": 2577,
+     "since": "weekly"
+    },
+    {
+     "repo": "ChromeDevTools/chrome-devtools-mcp",
+     "does": "Google 官方出品，讓 AI 直接操作和檢查 Chrome：看網路請求、截圖、找網頁變慢的原因。",
+     "forWho": "做網頁、要 AI 幫忙除錯的人",
+     "tryIt": "Claude Code 輸入 /plugin marketplace add ChromeDevTools/chrome-devtools-mcp 後安裝",
+     "warn": "AI 看得到瀏覽器裡的所有內容，別在那個瀏覽器登入重要帳號",
+     "language": "TypeScript",
+     "stars": 60425,
+     "gained": 933,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "開發與學習",
+   "items": [
+    {
+     "repo": "alibaba/open-code-review",
+     "does": "阿里巴巴內部用了兩年的 AI 程式碼審查工具，讀你的修改、逐行標出問題。",
+     "forWho": "想在送出前多一道檢查的人",
+     "tryIt": "npm install -g @alibaba-group/open-code-review，再設定一個 AI 模型的金鑰",
+     "language": "Go",
+     "stars": 58140,
+     "gained": 1511,
+     "since": "weekly"
+    },
+    {
+     "repo": "jingyaogong/minimind",
+     "does": "從零訓練一個迷你 AI 語言模型，單張顯示卡約 2 小時，附完整中文教學。",
+     "forWho": "想真正搞懂 AI 怎麼運作的人",
+     "tryIt": "先讀 README 的中文說明；實際訓練需要 NVIDIA 顯示卡或租雲端 GPU",
+     "language": "Python",
+     "stars": 75474,
+     "gained": 513,
+     "since": "daily"
+    },
+    {
+     "repo": "backnotprop/plannotator",
+     "does": "在瀏覽器裡審閱 AI 寫的計畫和程式修改，直接畫線批註，再把意見送回給 AI。",
+     "forWho": "常要盯 AI 做事的人",
+     "tryIt": "到 plannotator.ai 看示範，再照 README 裝進 Claude Code",
+     "language": "TypeScript",
+     "stars": 16421,
+     "gained": 1153,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "toeverything/AFFiNE",
+     "does": "筆記、白板、表格合在一起的開源工具，可以當免費的 Notion＋Miro，資料存在自己電腦。",
+     "forWho": "想換掉 Notion 的人",
+     "tryIt": "到 app.affine.pro 直接在瀏覽器試用，或到官網下載桌面版",
+     "language": "TypeScript",
+     "stars": 82282,
+     "gained": 446,
+     "since": "daily"
+    },
+    {
+     "repo": "zhouxiaoka/autoclip",
+     "does": "丟一支長影片或直播連結，自動剪成可上傳的短片，含字幕、封面和標題，開源免訂閱。",
+     "forWho": "做 Podcast、直播、想剪精華的人",
+     "tryIt": "從 GitHub 的 Releases 下載桌面版，有繁體中文說明",
+     "language": "Python",
+     "stars": 21852,
+     "gained": 694,
+     "since": "daily"
+    },
+    {
+     "repo": "n8n-io/nod",
+     "does": "在自己電腦上跑的 AI 助理，會幫你追帳款、準備會議資料、取消試用，動手前先問你。",
+     "forWho": "雜事多、想交給 AI 的人",
+     "tryIt": "Windows 11 版還是預覽版；需要 ChatGPT Plus 或 AI 金鑰",
+     "warn": "會用你的帳號操作真的網站，權限給多少要想清楚",
+     "language": "TypeScript",
+     "stars": 6646,
+     "gained": 2652,
+     "since": "weekly"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "title": "《無職轉生》第 3 季後半 PV：2027 年播出",
+   "source": "Muse木棉花-TW",
+   "yt": "s4druXG2y-w"
+  },
+  {
+   "title": "《香格里拉・開拓異境》第三季 PV1：2027 年 1 月開播",
+   "source": "Muse木棉花-TW",
+   "yt": "so4JgHcM7OY"
+  },
+  {
+   "title": "好市多新品掃貨開箱：蟹黃拌麵、杜拜巧克力麻糬",
+   "source": "進藤喜彥 Yoziness",
+   "yt": "JxssIMDv--0"
+  },
+  {
+   "title": "最「台」的聖誕交換禮物：把公車投幣箱搬回家",
+   "source": "Sam | 山姆 居家好物開箱",
+   "yt": "RoUwsauX0nY"
+  }
+ ]
+}

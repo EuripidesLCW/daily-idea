@@ -19,10 +19,10 @@
 <style>
 /* VOICE everyday morning briefing: calm, read in five minutes, no shouting
    IDEA a well-set morning newspaper: dated masthead, ruled sections, one idea column
-   PICTURE today's idea as the lead box, its hands-on demo inside; news as ruled category columns
+   PICTURE today's idea as the lead box, its hands-on demo inside; GitHub picks as ruled group columns
    COLOUR white ground by default, near-black via the header toggle, ink, one deep teal accent; nothing else in the chrome
    TYPE Noto Serif TC for headlines + Noto Sans TC for text
-   LAYOUT masthead + tabs; desktop: idea lead full width, news in two columns; phone: one column, same order */
+   LAYOUT masthead + tabs; desktop: GitHub groups in two columns, idea lead below; phone: one column, same order */
 /* plain custom properties only: older iOS Safari has no light-dark() / color-mix() */
 :root{color-scheme:light;--bg:#ffffff;--card:#ffffff;--soft:#f3f6f6;--ink:#15191c;--ink2:#3a4146;--mute:#5b646a;--line:#e2e6e8;
 --acc:#0b5d63;--accsoft:#e6f1f1;--warn:#b07b00;--topbg:rgba(255,255,255,.94)}
@@ -57,18 +57,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,.pick:focus-within{outl
 .lead{background:var(--soft);border-radius:16px;padding:20px 22px;margin:8px 0 12px}
 .lead p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .tops{margin:4px 0 18px}
-.tops ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.tops li{display:flex;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
-.tops b{flex:none;font:700 26px/1 "Noto Serif TC",serif;color:var(--acc)}
-.tops a{font-weight:700;font-size:16.5px;line-height:1.45;text-decoration:none;color:var(--ink)}
-.tops a:hover{color:var(--acc);text-decoration:underline}
-.tops p{margin:6px 0 4px;font-size:14.5px;color:var(--ink2)}
 .cats{position:sticky;z-index:4;top:60px;display:flex;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:var(--bg);padding:8px 0;margin:0 0 14px;border-bottom:1px solid var(--line)}
 .cats::-webkit-scrollbar{display:none}
 .cats .fbtn{min-height:36px;padding:5px 13px}
 .cat li p.sum{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}
 .cat li p.sum.open{display:block}
-.rumor{margin:0 0 4px;font-size:13px;font-weight:700;color:var(--warn)}
+.tops p.note{margin:-2px 0 0;font-size:13px;color:var(--mute)}
+.how{margin:6px 0 4px;font-size:14px;color:var(--ink2);line-height:1.6}
+.how b{font-weight:700;color:var(--acc);margin-right:4px}
+.how .fit{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.how .try{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:3.2em;overflow-wrap:anywhere}
+.how .warn{color:var(--warn);font-weight:700}
 .kicker{font-size:13px;font-weight:700;color:var(--acc);margin:0 0 6px}
 .lead h2{margin:0 0 8px;font:700 clamp(20px,2.4vw,24px)/1.3 "Noto Serif TC",serif;text-wrap:balance}
 .lead p{margin:0 0 14px;max-width:62ch;color:var(--ink2)}
@@ -169,30 +168,33 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
 .nimg>*{position:absolute;top:0;left:0;width:100%;height:100%}
 .nimg img{object-fit:cover;display:block;transition:transform .3s}
 .nimg:hover img{transform:scale(1.03)}
+/* GitHub preview cards are 2:1 with text to the edges: show them whole on white instead of cropping. */
+#news .nimg img{object-fit:contain;background:#fff}
+/* Each group spans the page; its repos sit two per row, so rows line up and no column is left half empty. */
+#news{grid-template-columns:minmax(0,1fr)}
+#news .cat ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
+/* Safety warnings are never cut: cards in a row stretch to the tallest and the meta line sits at the bottom. */
+#news .cat li{display:flex;flex-direction:column}
+#news .cat li .meta{margin-top:auto}
+@media(max-width:820px){#news .cat ol{grid-template-columns:minmax(0,1fr)}#news .cat li>a:not(.nmedia){min-height:0}}
 /* Every card has the same 16:9 slot: no photo (or a failed one) shows a headline card instead, so rows stay aligned. */
 .ncover{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:6% 8%;background:var(--soft);border-left:5px solid var(--acc);text-decoration:none;box-sizing:border-box;overflow:hidden}
 .ncover i{font-style:normal;font-size:13px;font-weight:700;color:var(--acc);letter-spacing:.1em}
 .ncover b{font:700 clamp(18px,2.2vw,24px)/1.4 "Noto Serif TC",serif;color:var(--ink);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .ncover small{font-size:13px;color:var(--mute)}
-.tops .ncover{gap:4px;padding:5% 7%}.tops .ncover b{font-size:16px;-webkit-line-clamp:3}
 /* Headline is inside the card: hide the text headline and let the summary take its two lines, so rows stay aligned. */
-.cat li.noimg>a:not(.nmedia),.tops li.noimg>div>a{display:none}
+.cat li.noimg>a:not(.nmedia){display:none}
 .cat li.noimg p.sum{-webkit-line-clamp:4}
 @media(min-width:821px){.cat li.noimg p.sum{min-height:6.4em}}
 /* Fixed text rhythm: 2-line titles and summaries, 1-line meta, so neighbouring cards line up. */
-.cat li a,.tops a{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}
+.cat li a{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.9em}
 .cat li p.sum{line-height:1.6;min-height:3.2em}
-.cat li .meta,.tops .meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tops li{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto 1fr;gap:12px}
-.tops li .nmedia{grid-column:1/3;margin:0}
-.tops li>div:not(.nmedia){display:flex;flex-direction:column}
-.tops li .meta{margin-top:auto}
-@media(min-width:821px){.tops a{-webkit-line-clamp:3;min-height:4.35em}}
+.cat li .meta{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .vthumb:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
 .vid b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:8px 0 2px;font-size:15px;line-height:1.45}
 .vid .meta a{color:var(--acc);text-decoration:none;white-space:nowrap}
 [hidden]{display:none!important}
-@media(max-width:820px){.news,.tops ol{grid-template-columns:minmax(0,1fr)}.tops ol{gap:8px}.vrow .vid{flex-basis:80%}}
+@media(max-width:820px){.news{grid-template-columns:minmax(0,1fr)}.vrow .vid{flex-basis:80%}}
 @media(max-width:600px){.bar{gap:8px;padding-top:8px;padding-bottom:8px}.brand{font-size:18px}}
 </style>
 </head>
@@ -231,7 +233,7 @@ footer{color:var(--mute);font-size:13px;text-align:center;padding:40px 16px}
   </section>
 </main>
 <button class="totop" id="totop" type="button" aria-label="回到頂端"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-<footer>每天早上 7 點自動更新。新聞由雲端整理自各媒體，點標題閱讀原文。</footer>
+<footer>每天早上 7 點自動更新。專案取自 GitHub 熱門榜，中文說明由 AI 整理，安裝前請自行判斷。</footer>
 <script>
 window.onerror = function (m) { var d = document.getElementById('dSub'); if (d) d.textContent = '頁面載入出錯：' + m + '（請重新整理，或換用 Safari 開啟）'; };
 (function () {
@@ -243,7 +245,7 @@ const parse = d => { const [y, m, dd] = d.split('-').map(Number); return new Dat
 const longDate = d => { const x = parse(d); return `${x.getMonth() + 1} 月 ${x.getDate()} 日　星期${WD[x.getDay()]}`; };
 const getJSON = async p => { try { const r = await fetch(p + '?t=' + Date.now()); return r.ok ? await r.json() : null; } catch (e) { return null; } };
 
-let ideas = [], newsDates = [], days = [], cur = '', view = 'today', shown = 12, filter = 'all';
+let ideas = [], ghDates = [], days = [], cur = '', view = 'today', shown = 12, filter = 'all';
 // saved on this device only (favourites, star ratings, ticked steps)
 const load = (k, d) => { try { const v = JSON.parse(localStorage.getItem(k)); return v == null ? d : v; } catch (e) { return d; } };
 const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
@@ -367,7 +369,7 @@ const PAGE = 12;
 // lists are newest first: the date itself if present, else the closest earlier one, else the oldest
 const nearest = (list, d) => { for (let k = 0; k < list.length; k++) if (list[k] <= d) return list[k]; return list[list.length - 1]; };
 const navList = () => view === 'idea' ? ideas.map(x => x.date) : days;
-const newsCache = {};
+const ghCache = {};
 
 // Theme: light unless the reader picked dark; remembered on this device.
 const isDark = () => document.documentElement.getAttribute('data-theme') === 'dark';
@@ -407,21 +409,24 @@ input,select{padding:8px 10px;border:1px solid var(--block);border-radius:8px;ba
 addEventListener('message', e => { const fr = document.querySelector('.demo iframe'); if (fr && e.source === fr.contentWindow && e.data && typeof e.data.demoH === 'number') fr.style.height = Math.min(Math.max(e.data.demoH, 120), 1400) + 'px'; });
 
 async function renderToday() {
-  if (!(cur in newsCache)) newsCache[cur] = newsDates.includes(cur) ? await getJSON(`data/news/${cur}.json`) : null;
-  const n = newsCache[cur], it = ideas.find(x => x.date === cur);
-  const count = n ? n.categories.reduce((s, c) => s + c.items.length, 0) : 0;
-  $('dSub').textContent = [n ? `${n.categories.length} 類、${count} 則重點新聞` : '', it ? '1 個點子' : ''].filter(Boolean).join('・') || '這天沒有內容';
-  const link = x => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.title)}</a>`;
-  const tops = n ? n.categories.reduce((acc, c) => acc.concat(c.items.filter(x => x.top).map(x => ({ x: x, c: c.name }))), []) : [];
-  $('tops').innerHTML = tops.length ? `<p class="kicker">今天三件事</p><ol>${tops.map((t, i) =>
-    `${liOpen(t.x)}${nmedia(t.x, t.c)}<b>${i + 1}</b><div>${link(t.x)}<p>${esc(t.x.why)}</p><div class="meta">${esc(t.c)}・${esc(t.x.source)}</div></div></li>`).join('')}</ol>` : '';
-  $('tops').hidden = !tops.length;
-  $('cats').innerHTML = n ? n.categories.map((c, i) => `<button class="fbtn" type="button" data-c="${i}" aria-pressed="false">${esc(c.name)}</button>`).join('') : '';
+  if (!(cur in ghCache)) ghCache[cur] = ghDates.includes(cur) ? await getJSON(`data/github/${cur}.json`) : null;
+  const n = ghCache[cur], it = ideas.find(x => x.date === cur);
+  const count = n ? n.groups.reduce((s, g) => s + g.items.length, 0) : 0;
+  $('dSub').textContent = [n ? `${count} 個 GitHub 熱門專案` : '', it ? '1 個點子' : ''].filter(Boolean).join('・') || '這天沒有內容';
+  $('tops').innerHTML = n ? '<p class="kicker">GitHub 熱門專案</p><p class="note">從 GitHub 熱門榜挑出能用、好懂的，用中文說明它能做什麼</p>' : '';
+  $('tops').hidden = !n;
+  $('cats').innerHTML = n ? n.groups.map((g, i) => `<button class="fbtn" type="button" data-c="${i}" aria-pressed="false">${esc(g.name)}</button>`).join('') : '';
   $('cats').hidden = !n;
-  $('news').innerHTML = n ? n.categories.map((c, i) => `<section class="cat" id="cat${i}"><h2>${esc(c.name)}<span>${c.items.length} 則</span></h2>${
-    c.name === '八卦' ? '<p class="rumor">網友爆料・未經證實，看看就好</p>' : ''}<ol>${
-    c.items.map(x => `${liOpen(x)}${nmedia(x, c.name)}${link(x)}<p class="sum">${esc(x.summary)}</p><div class="meta">${esc(x.source)}・${esc(x.published)}</div></li>`).join('')
-  }</ol></section>`).join('') : '<p class="empty">這天的新聞還沒整理好，每天早上 7 點更新。</p>';
+  // A repo card reuses the news card: GitHub's preview image on top, the repo name card if it fails to load.
+  const card = (r, g) => {
+    const x = { title: r.repo.split('/')[1], source: r.repo.split('/')[0], url: 'https://github.com/' + r.repo, image: 'https://opengraph.githubassets.com/1/' + r.repo };
+    const k = v => v >= 1000 ? (v / 1000).toFixed(v >= 10000 ? 0 : 1) + 'k' : String(v);
+    return `${liOpen(x)}${nmedia(x, g)}<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(r.repo)}</a><p class="sum">${esc(r.does)}</p>
+      <div class="how"><div class="fit"><b>適合</b>${esc(r.forWho)}</div><div class="try"><b>怎麼試</b>${esc(r.tryIt)}</div><div class="warn">${r.warn ? '⚠ ' + esc(r.warn) : ''}</div></div>
+      <div class="meta">${[r.language, '★ ' + k(r.stars), `${r.since === 'weekly' ? '本週' : '今天'} +${k(r.gained)}`].filter(Boolean).map(esc).join('・')}</div></li>`;
+  };
+  $('news').innerHTML = n ? n.groups.map((g, i) => `<section class="cat" id="cat${i}"><h2>${esc(g.name)}<span>${g.items.length} 個</span></h2><ol>${
+    g.items.map(r => card(r, g.name)).join('')}</ol></section>`).join('') : '<p class="empty">這天沒有 GitHub 熱門專案。</p>';
   const vs = n && Array.isArray(n.videos) ? n.videos.filter(okVid) : [];
   $('vids').innerHTML = vs.length ? `<p class="kicker">今日影片</p><div class="vrow">${vs.map(vcard).join('')}</div>` : '';
   $('vids').hidden = !vs.length;
@@ -540,10 +545,10 @@ async function route() {
 }
 
 async function start() {
-  const [i, n] = await Promise.all([getJSON('data/ideas.json'), getJSON('data/news/index.json')]);
+  const [i, n] = await Promise.all([getJSON('data/ideas.json'), getJSON('data/github/index.json')]);
   ideas = (i || []).sort((a, b) => b.date.localeCompare(a.date));
-  newsDates = n || [];
-  days = [...new Set([...newsDates, ...ideas.map(x => x.date)])].sort((a, b) => b.localeCompare(a));
+  ghDates = n || [];
+  days = [...new Set([...ghDates, ...ideas.map(x => x.date)])].sort((a, b) => b.localeCompare(a));
   if (!days.length) { $('dSub').textContent = '還沒有內容。'; return; }
   const step = dir => { const L = navList(), k = L.indexOf(cur) + dir; if (L[k]) go(view, L[k]); };
   $('prev').addEventListener('click', () => step(1));
