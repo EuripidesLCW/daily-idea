@@ -27,7 +27,11 @@ const trending = async (since, lang) => {
 const pages = [['daily'], ['weekly'], ['monthly']];
 for (const l of LANGS) pages.push(['daily', l], ['weekly', l]);
 const all = [];
-for (const [since, lang] of pages) all.push(...await trending(since, lang));
+// One page failing (a 429 or timeout on the Actions runner) must not lose the whole list: skip it and rely on the
+// 60-repo floor below to catch a real breakage.
+for (const [since, lang] of pages) {
+  try { all.push(...await trending(since, lang)); } catch (e) { console.warn('skip: ' + e.message); }
+}
 const seen = new Set(), list = all.filter(x => !seen.has(x.repo) && seen.add(x.repo));
 if (list.length < 60) { console.error(`FAIL: only ${list.length} repos parsed — GitHub Trending markup changed?`); process.exit(1); }
 // From each README (the cloud run may not reach GitHub, so everything it needs is saved here):
