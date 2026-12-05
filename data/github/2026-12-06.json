@@ -1,0 +1,679 @@
+{
+ "date": "2026-12-06",
+ "generated": "2026-12-05T23:15:46.043Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "mattpocock/skills",
+     "does": "資深工程師 Matt Pocock 公開自己 .agents 資料夾裡的一整套技能，讓 AI 寫程式助理照工程師的流程做事。",
+     "forWho": "想讓 AI 寫程式更有紀律的人",
+     "tryIt": "終端機輸入 npx skills@latest add mattpocock/skills，安裝時選要的技能。",
+     "language": "Shell",
+     "stars": 340274,
+     "gained": 1117,
+     "since": "daily"
+    },
+    {
+     "repo": "ayghri/i-have-adhd",
+     "does": "一個給 AI 寫程式助理用的技能，讓它先講結論、少廢話，不再把答案埋在一大段文字裡。",
+     "forWho": "嫌 AI 回答太冗長的人",
+     "tryIt": "照 GitHub 頁面 README 和 AGENTS.md 的說明安裝這個技能或外掛。",
+     "language": "Python",
+     "stars": 64597,
+     "gained": 338,
+     "since": "daily"
+    },
+    {
+     "repo": "mksglu/context-mode",
+     "does": "本機免費外掛，把工具輸出擋在 AI 助理的上下文視窗外，改用 SQLite 全文搜尋取用，省下大量 token。",
+     "forWho": "常用 AI 寫程式工具又怕額度燒太快的人",
+     "tryIt": "照 GitHub 頁面 README 的 Install 說明安裝，支援多種 AI 寫程式工具。",
+     "language": "JavaScript",
+     "stars": 34859,
+     "gained": 86,
+     "since": "daily"
+    },
+    {
+     "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+     "does": "給 AI 助理的設計技能，內建 UI／UX 設計知識，幫它做出看起來專業的跨平台介面。",
+     "forWho": "想請 AI 做出好看介面的開發者",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill 再安裝。",
+     "language": "Python",
+     "stars": 159279,
+     "gained": 536,
+     "since": "daily"
+    },
+    {
+     "repo": "VoltAgent/awesome-design-md",
+     "does": "收集知名品牌設計系統的 DESIGN.md 檔，丟進專案就能讓 AI 助理產生風格相近的介面。",
+     "forWho": "想快速仿出某品牌風格網頁的人",
+     "tryIt": "到 GitHub 頁面挑一份 DESIGN.md，放進自己的專案請 AI 助理照著做。",
+     "language": "",
+     "stars": 134471,
+     "gained": 1682,
+     "since": "daily"
+    },
+    {
+     "repo": "stablyai/orca",
+     "does": "用你自己的訂閱同時指揮多個 AI 寫程式機器人（Claude Code、Codex 等），有桌面版也有手機版。",
+     "forWho": "同時用好幾個 AI 助理寫程式的人",
+     "tryIt": "到 GitHub 頁面下載桌面版，或從 App Store、Google Play 安裝手機版。",
+     "warn": "需要各 AI 工具自己的訂閱或帳號",
+     "language": "TypeScript",
+     "stars": 157981,
+     "gained": 14211,
+     "since": "weekly"
+    },
+    {
+     "repo": "multica-ai/multica",
+     "does": "共用任務看板，讓真人和 AI 寫程式助理像同事一樣分派、追蹤工作，可以自己架設。",
+     "forWho": "帶小團隊又想善用 AI 助理的人",
+     "tryIt": "看專案網站的 Quickstart，或照 SELF_HOSTING 用 Docker Compose 自架。",
+     "warn": "需要自己架伺服器，授權為 source-available",
+     "language": "Go",
+     "stars": 59235,
+     "gained": 65,
+     "since": "daily"
+    },
+    {
+     "repo": "AgriciDaniel/claude-obsidian",
+     "does": "把 Obsidian 變成會自己整理的 AI 第二大腦，丟資料進去，Claude 會讀完、串連並歸檔成知識圖譜。",
+     "forWho": "用 Obsidian 做筆記又想讓 AI 幫忙整理的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，搭配 Obsidian 與 Claude Code 使用。",
+     "warn": "需要 Claude Code",
+     "language": "Python",
+     "stars": 16969,
+     "gained": 25,
+     "since": "daily"
+    },
+    {
+     "repo": "nicobailon/visual-explainer",
+     "does": "AI 助理技能，能把圖表、程式差異審查、計畫稽核、專案回顧自動做成漂亮的 HTML 頁面或簡報。",
+     "forWho": "想讓 AI 解釋結果更直觀的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add nicobailon/visual-explainer 再安裝。",
+     "language": "JavaScript",
+     "stars": 11518,
+     "gained": 39,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "unslothai/unsloth",
+     "does": "本機介面，可以直接執行與訓練語言模型和圖像生成模型，支援 GGUF、MLX 與多種熱門開源模型。",
+     "forWho": "想在自己電腦跑或微調模型的人",
+     "tryIt": "到 GitHub 頁面下載對應作業系統的 Unsloth Desktop 桌面版。",
+     "warn": "訓練模型通常需要不錯的顯示卡",
+     "language": "Python",
+     "stars": 81093,
+     "gained": 175,
+     "since": "daily"
+    },
+    {
+     "repo": "karpathy/autoresearch",
+     "does": "讓 AI 代理在單張 GPU 上，自動反覆改程式、訓練小型模型並比較結果，等於 AI 自己做研究。",
+     "forWho": "想看 AI 自主做實驗長什麼樣的研究者",
+     "tryIt": "照 README 先安裝 uv，再依步驟準備資料並跑訓練。",
+     "warn": "需要一張 NVIDIA 顯示卡",
+     "language": "Python",
+     "stars": 101383,
+     "gained": 246,
+     "since": "daily"
+    },
+    {
+     "repo": "debpalash/VoiceStudio",
+     "does": "完全在本機執行的 ElevenLabs 替代品：語音複製、聲音設計、影片配音、聽寫轉錄與有聲書製作。",
+     "forWho": "想離線做配音、聽寫的創作者",
+     "tryIt": "到 GitHub 頁面下載安裝檔，再只下載需要的模型。",
+     "warn": "模型檔很大，效能取決於電腦",
+     "language": "Python",
+     "stars": 123409,
+     "gained": 738,
+     "since": "daily"
+    },
+    {
+     "repo": "Niko1221/Strata",
+     "does": "一鍵安裝的推論引擎，讓大型 AI 模型能在一般消費級硬體上跑，支援 Intel、AMD、Nvidia 與 Apple。",
+     "forWho": "想在普通電腦上跑大模型的人",
+     "tryIt": "到 GitHub Releases 下載 Windows、Linux 或 Mac 安裝程式。",
+     "language": "C++",
+     "stars": 51782,
+     "gained": 787,
+     "since": "daily"
+    },
+    {
+     "repo": "jundot/omlx",
+     "does": "為 Apple Silicon 打造的 LLM 推論伺服器，支援連續批次處理與 SSD 快取，從 macOS 選單列管理。",
+     "forWho": "用 Mac 跑本地模型的人",
+     "tryIt": "到 GitHub Releases 下載 .dmg，或終端機輸入 brew install jundot/omlx/omlx。",
+     "warn": "只支援 Apple Silicon 的 Mac",
+     "language": "Python",
+     "stars": 24395,
+     "gained": 75,
+     "since": "daily"
+    },
+    {
+     "repo": "Helldez/BigMoeOnEdge",
+     "does": "讓比記憶體還大的 MoE 模型也能在手機、筆電等小裝置上跑，不損失品質，跑在原版 llama.cpp 上。",
+     "forWho": "想在手機或舊電腦試大模型的人",
+     "tryIt": "到 GitHub 最新 Release 下載 Android APK、Mac 或桌面版安裝檔。",
+     "language": "C++",
+     "stars": 1400,
+     "gained": 46,
+     "since": "daily"
+    },
+    {
+     "repo": "ollama/ollama",
+     "does": "最常見的本機模型執行工具，一個指令就能下載並跑 DeepSeek、Qwen、Gemma 等開源模型，也能用雲端模型。",
+     "forWho": "第一次想在自己電腦跑 AI 的人",
+     "tryIt": "到 GitHub 頁面 Download 區下載安裝，再用指令拉模型。",
+     "language": "Go",
+     "stars": 189239,
+     "gained": 162,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "thesysdev/openui",
+     "does": "生成式 UI 的開放標準，讓 AI 回覆時直接長出互動介面而不只是純文字。",
+     "forWho": "想做 AI 聊天介面的前端開發者",
+     "tryIt": "終端機輸入 npx @openuidev/cli@latest create --name genui-chat-app。",
+     "language": "TypeScript",
+     "stars": 17970,
+     "gained": 969,
+     "since": "daily"
+    },
+    {
+     "repo": "wailsapp/wails",
+     "does": "用 Go 加上網頁技術寫桌面應用程式，做出跨平台又好看的軟體。",
+     "forWho": "會 Go 想做桌面程式的人",
+     "tryIt": "終端機輸入 go install github.com/wailsapp/wails/v2/cmd/wails@latest。",
+     "warn": "需要先安裝 Go",
+     "language": "Go",
+     "stars": 37275,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "goreleaser/goreleaser",
+     "does": "把專案打包、發行到 GitHub Releases 與各平台的流程自動化，主要給 Go 專案用。",
+     "forWho": "要發行命令列工具的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "Go",
+     "stars": 16189,
+     "gained": 8,
+     "since": "daily"
+    },
+    {
+     "repo": "Tracer-Cloud/opensre",
+     "does": "針對 CI/CD 可靠度的開源 AI 代理，幫你查部署失敗與流程異常的原因。",
+     "forWho": "常被部署失敗困擾的維運工程師",
+     "tryIt": "終端機輸入 curl -fsSL https://install.opensre.com | bash -s -- -gh。",
+     "warn": "安裝腳本會下載執行，先看過內容",
+     "language": "Python",
+     "stars": 18242,
+     "gained": 2049,
+     "since": "weekly"
+    },
+    {
+     "repo": "firecrawl/firecrawl",
+     "does": "把網頁內容抓取、搜尋後整理成 AI 好讀的資料，讓 AI 代理能連上網路。",
+     "forWho": "要讓 AI 讀網頁資料的開發者",
+     "tryIt": "終端機輸入 npx -y firecrawl-cli@latest scrape https://firecrawl.dev。",
+     "warn": "完整功能需 API 金鑰",
+     "language": "TypeScript",
+     "stars": 217136,
+     "gained": 5570,
+     "since": "weekly"
+    },
+    {
+     "repo": "xtool-org/xtool",
+     "does": "跨平台的 Xcode 替代品，在 Linux、Windows、macOS 都能用 SwiftPM 建置並部署 iOS App。",
+     "forWho": "想不靠 Mac 寫 iOS App 的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "Swift",
+     "stars": 16399,
+     "gained": 40,
+     "since": "daily"
+    },
+    {
+     "repo": "langfuse/langfuse",
+     "does": "開源 AI 工程平台，含 AI Gateway、代理追蹤觀測、評測與提示詞管理，可自架。",
+     "forWho": "開發 AI 應用想看清楚運作狀況的團隊",
+     "tryIt": "看 GitHub 頁面的自架說明，用 Docker Compose 啟動。",
+     "warn": "自架需要 Docker",
+     "language": "TypeScript",
+     "stars": 38240,
+     "gained": 29,
+     "since": "daily"
+    },
+    {
+     "repo": "grafana/agento11y",
+     "does": "幫 AI 代理做可觀測性的工具，記錄代理做了什麼，方便除錯與檢查。",
+     "forWho": "想追蹤 AI 代理行為的開發者",
+     "tryIt": "終端機輸入 brew install grafana/grafana/agento11y，或用 README 的 curl 安裝腳本。",
+     "language": "Go",
+     "stars": 252,
+     "gained": 19,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "kunkundi/crossdesk",
+     "does": "輕量的跨平台遠端桌面軟體，也能直接用網頁版連線。",
+     "forWho": "想自己遠端操作電腦的人",
+     "tryIt": "到 GitHub 頁面的 Download 區下載，或開啟 Web Client。",
+     "language": "C++",
+     "stars": 11824,
+     "gained": 2913,
+     "since": "weekly"
+    },
+    {
+     "repo": "yuan278501381/Tools3000",
+     "does": "Windows 工具合集共 28 個小工具，含檔案瞬間搜尋、視窗分割與工作區等，很省資源。",
+     "forWho": "想讓 Windows 更好用的人",
+     "tryIt": "到 GitHub Releases 下載安裝檔 .exe 或免安裝 .zip。",
+     "warn": "只支援 Windows",
+     "language": "C++",
+     "stars": 557,
+     "gained": 43,
+     "since": "daily"
+    },
+    {
+     "repo": "steipete/CodexBar",
+     "does": "macOS 選單列小工具，不用登入就能看到 Codex 與 Claude Code 的用量統計。",
+     "forWho": "常用 AI 寫程式工具的 Mac 使用者",
+     "tryIt": "到 GitHub Releases 下載，或終端機輸入 brew install --cask codexbar。",
+     "warn": "需要 macOS 14 以上",
+     "language": "Swift",
+     "stars": 23603,
+     "gained": 22,
+     "since": "daily"
+    },
+    {
+     "repo": "XiaoYouChR/Ghost-Downloader-3",
+     "does": "功能完整的下載管理工具，介面簡潔、支援多工與多線程加速。",
+     "forWho": "常下載大檔案的人",
+     "tryIt": "到 GitHub 頁面下載對應系統的版本。",
+     "language": "Python",
+     "stars": 24828,
+     "gained": 5097,
+     "since": "weekly",
+     "demo": "QQRa8nDmNbc"
+    },
+    {
+     "repo": "n8n-io/nod",
+     "does": "開源個人 AI 代理，擁有自己的電腦，能追發票、準備通話資料、在真實網站取消試用，行動前會先問你。",
+     "forWho": "想把瑣事交給 AI 代辦的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "會操作網站與帳號，使用前要小心授權",
+     "language": "TypeScript",
+     "stars": 6879,
+     "gained": 2552,
+     "since": "weekly"
+    },
+    {
+     "repo": "braedonsaunders/codeflow",
+     "does": "貼上任一個 GitHub 網址，就產生互動式架構圖，看出檔案怎麼連結、改動會影響哪裡。",
+     "forWho": "想快速看懂別人專案的人",
+     "tryIt": "clone 整個專案後打開 index.html，不用安裝或註冊。",
+     "language": "HTML",
+     "stars": 5869,
+     "gained": 136,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "dmtrKovalenko/fframes",
+     "does": "用程式描述影片、速度很快的渲染框架，可以大量自動產生影片。",
+     "forWho": "想用程式批次做影片的開發者",
+     "tryIt": "終端機輸入 cargo install --locked cargo-fframes，或 npx skills add https://fframes.studio。",
+     "language": "Rust",
+     "stars": 5605,
+     "gained": 523,
+     "since": "daily"
+    },
+    {
+     "repo": "Hao0321/Editkin",
+     "does": "本機優先的影片剪輯器，有可編輯的時間軸，還能用結構化 AI 指令剪片。",
+     "forWho": "想用 AI 輔助剪片的人",
+     "tryIt": "看 GitHub 頁面說明，可用 npm run dev 在本機開啟網頁版。",
+     "warn": "原始碼只更新到 0.15.0 預覽版",
+     "language": "TypeScript",
+     "stars": 952,
+     "gained": 239,
+     "since": "daily"
+    },
+    {
+     "repo": "Vincentwei1021/video-shotcraft",
+     "does": "給 Claude Code 與 Codex 的影片技能，用 Remotion 做出電影感、可編輯的產品宣傳片，附 124 張鏡頭配方卡。",
+     "forWho": "想自己做產品宣傳影片的人",
+     "tryIt": "終端機輸入 npx skills add Vincentwei1021/video-shotcraft。",
+     "warn": "需要 AI 寫程式工具",
+     "language": "TypeScript",
+     "stars": 25073,
+     "gained": 218,
+     "since": "daily"
+    },
+    {
+     "repo": "FreeCAD/FreeCAD",
+     "does": "免費開源的參數式 3D 建模軟體，能做機械零件、建築與產品設計。",
+     "forWho": "想自己畫 3D 模型的人",
+     "tryIt": "到 GitHub 最新 Releases 頁面下載 Windows、macOS 或 Linux 版本。",
+     "language": "C++",
+     "stars": 36120,
+     "gained": 50,
+     "since": "daily"
+    },
+    {
+     "repo": "hakimel/reveal.js",
+     "does": "用 HTML 做簡報的框架，能做出有動畫、能在瀏覽器播放的簡報。",
+     "forWho": "想做網頁簡報的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "JavaScript",
+     "stars": 72703,
+     "gained": 13,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "sudiptacmd/homedroid",
+     "does": "把閒置的 Android 手機變成家用伺服器：SSH、網站、Jellyfin、Immich、Home Assistant 與網頁管理介面。",
+     "forWho": "有舊 Android 手機想拿來自架服務的人",
+     "tryIt": "看專案網站的影片教學，從 GitHub Release 取得 APK。",
+     "warn": "目前為 beta 版",
+     "language": "Kotlin",
+     "stars": 1077,
+     "gained": 177,
+     "since": "daily"
+    },
+    {
+     "repo": "kaishi00/hermes-conduit",
+     "does": "原生 SwiftUI 寫成的 iOS 用戶端，用來連接 Hermes Agent。",
+     "forWho": "用 Hermes Agent 又想在 iPhone 操作的人",
+     "tryIt": "加入 README 提供的 TestFlight 測試版。",
+     "warn": "需要先有 Hermes Agent",
+     "language": "Swift",
+     "stars": 778,
+     "gained": 10,
+     "since": "daily"
+    },
+    {
+     "repo": "permissionlesstech/bitchat",
+     "does": "用藍牙 Mesh 組成的聊天 App，沒有網路也能在附近的人之間傳訊。",
+     "forWho": "想要離線也能通訊的人",
+     "tryIt": "在 App Store 搜尋 bitchat 安裝。",
+     "language": "Swift",
+     "stars": 37262,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "home-assistant/android",
+     "does": "Home Assistant 的 Android 官方 App，用手機控制智慧家庭並回報手機狀態。",
+     "forWho": "已經在用 Home Assistant 的 Android 使用者",
+     "tryIt": "到 Play Store 下載 Home Assistant 官方 App。",
+     "warn": "需要有自己的 Home Assistant 主機",
+     "language": "Kotlin",
+     "stars": 4111,
+     "gained": 3,
+     "since": "daily"
+    },
+    {
+     "repo": "osfans/trime",
+     "does": "同文輸入法，Android 上的 Rime 輸入法引擎，可自訂輸入方案，支援繁體字。",
+     "forWho": "想在手機用 Rime 輸入的人",
+     "tryIt": "到 F-Droid 搜尋 Trime 安裝。",
+     "language": "Kotlin",
+     "stars": 4861,
+     "gained": 2,
+     "since": "daily"
+    },
+    {
+     "repo": "andreknieriem/open-headunit",
+     "does": "把手機的 Android Auto 和 CarPlay 畫面顯示到車機螢幕的 App。",
+     "forWho": "想讓車機也能用手機導航的人",
+     "tryIt": "在 Google Play 搜尋 README 提到的 Wireless Helper 安裝。",
+     "warn": "需要相容的車機或硬體",
+     "language": "Kotlin",
+     "stars": 3636,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "TelegramMessenger/Telegram-iOS",
+     "does": "Telegram 官方 iOS 版原始碼，想看大型聊天 App 怎麼做的可以參考。",
+     "forWho": "想研究 iOS 聊天 App 架構的開發者",
+     "tryIt": "需要 Xcode，並照 README 的 Build 步驟編譯。",
+     "warn": "一般使用者請直接用 App Store 版",
+     "language": "Swift",
+     "stars": 9569,
+     "gained": 17,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "juanfont/headscale",
+     "does": "Tailscale 控制伺服器的開源自架版本，用自己的主機組成私人網路。",
+     "forWho": "想自己掌控私人 VPN 網路的人",
+     "tryIt": "照 GitHub 頁面 README 與官方文件安裝。",
+     "warn": "需要自備伺服器",
+     "language": "Go",
+     "stars": 46479,
+     "gained": 59,
+     "since": "daily"
+    },
+    {
+     "repo": "NationalSecurityAgency/ghidra",
+     "does": "美國國安局開源的逆向工程框架，能拆解程式、分析執行檔裡在做什麼。",
+     "forWho": "學資安或檢查程式行為的人",
+     "tryIt": "到 GitHub Releases 下載 release 檔案（不要下載 Source Code）。",
+     "warn": "需要 Java 環境，只在合法範圍使用",
+     "language": "Java",
+     "stars": 102219,
+     "gained": 98,
+     "since": "daily"
+    },
+    {
+     "repo": "Velocidex/velociraptor",
+     "does": "端點監控與數位鑑識工具，能收集主機資料、查找可疑跡象。",
+     "forWho": "管理多台電腦的資安人員",
+     "tryIt": "到 Release 頁面下載對應平台的執行檔。",
+     "warn": "權限很大，只用於自己管理的系統",
+     "language": "Go",
+     "stars": 4560,
+     "gained": 11,
+     "since": "daily"
+    },
+    {
+     "repo": "tailscale/tailcat",
+     "does": "像 netcat，但走 Tailscale 的資料通道，在你的裝置之間傳送資料。",
+     "forWho": "常在自己裝置間傳資料的工程師",
+     "tryIt": "照 GitHub 頁面 README 的說明。",
+     "warn": "需要 Tailscale 網路",
+     "language": "Go",
+     "stars": 12129,
+     "gained": 1761,
+     "since": "weekly"
+    },
+    {
+     "repo": "k3s-io/k3s",
+     "does": "輕量版 Kubernetes，一個小執行檔就能在小機器甚至樹莓派上架起叢集。",
+     "forWho": "想在家用主機練習 Kubernetes 的人",
+     "tryIt": "照 K3s 官方文件的安裝說明。",
+     "language": "Go",
+     "stars": 34661,
+     "gained": 19,
+     "since": "daily"
+    },
+    {
+     "repo": "Infisical/infisical",
+     "does": "開源的機密管理平台，集中保管密碼、API 金鑰、憑證與 AI 代理的權限。",
+     "forWho": "不想把金鑰寫死在程式裡的團隊",
+     "tryIt": "照 README 用 Git 與 Docker 在本機啟動，或看自架說明。",
+     "warn": "自架需要 Docker",
+     "language": "TypeScript",
+     "stars": 31793,
+     "gained": 513,
+     "since": "daily"
+    },
+    {
+     "repo": "FiloSottile/age",
+     "does": "簡單現代的檔案加密工具，金鑰小、沒有一堆設定。",
+     "forWho": "想加密備份或檔案的人",
+     "tryIt": "終端機輸入 brew install age，Windows 用 winget install --id FiloSottile.age。",
+     "language": "Go",
+     "stars": 24747,
+     "gained": 49,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "google/comprehensive-rust",
+     "does": "Google Android 團隊用的 Rust 課程，附完整教材，能快速學會 Rust。",
+     "forWho": "想系統學 Rust 的人",
+     "tryIt": "到專案 GitHub 頁面照 README 連結讀教材。",
+     "language": "Rust",
+     "stars": 33628,
+     "gained": 9,
+     "since": "daily"
+    },
+    {
+     "repo": "datawhalechina/hello-agents",
+     "does": "《從零開始構建智能體》中文教學，從原理到實作一步步學 AI 代理。",
+     "forWho": "想學 AI 代理的中文讀者",
+     "tryIt": "到 GitHub 頁面閱讀，或從 Releases 下載 PDF。",
+     "warn": "內容為簡體中文",
+     "language": "Python",
+     "stars": 88776,
+     "gained": 69,
+     "since": "daily"
+    },
+    {
+     "repo": "yvoronoy/awesome-english",
+     "does": "整理好的英文學習資源清單，一次找到各種免費教材與工具。",
+     "forWho": "想自學英文的人",
+     "tryIt": "直接打開 GitHub 頁面瀏覽清單。",
+     "language": "HTML",
+     "stars": 5044,
+     "gained": 25,
+     "since": "daily"
+    },
+    {
+     "repo": "ashishps1/awesome-low-level-design",
+     "does": "用免費資源學低階設計（LLD）、準備面試，有 Java 範例。",
+     "forWho": "準備軟體工程面試的人",
+     "tryIt": "直接打開 GitHub 頁面照目錄學習。",
+     "language": "Java",
+     "stars": 28393,
+     "gained": 28,
+     "since": "daily"
+    },
+    {
+     "repo": "algorithm-visualizer/algorithm-visualizer",
+     "does": "互動式網站，貼上程式碼就能看演算法一步步怎麼跑。",
+     "forWho": "學資料結構與演算法的人",
+     "tryIt": "照 GitHub 頁面的連結打開線上平台。",
+     "language": "JavaScript",
+     "stars": 49696,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "aishwaryanr/awesome-generative-ai-guide",
+     "does": "生成式 AI 研究進度、面試資源與 notebook 的精選整理。",
+     "forWho": "想追生成式 AI 知識的人",
+     "tryIt": "直接打開 GitHub 頁面瀏覽資源。",
+     "warn": "內容為英文",
+     "language": "HTML",
+     "stars": 30511,
+     "gained": 19,
+     "since": "daily"
+    },
+    {
+     "repo": "TheAlgorithms/Java",
+     "does": "用 Java 實作各種演算法的大型合集，可當作學習參考。",
+     "forWho": "學 Java 與演算法的人",
+     "tryIt": "直接打開 GitHub 頁面讀程式碼。",
+     "language": "Java",
+     "stars": 67446,
+     "gained": 18,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "unslothai/unsloth",
+   "title": "在自己電腦上微調 AI 模型，Unsloth Studio 完整教學重點整理",
+   "source": "Markluce AI",
+   "yt": "2XdGqehZ9Z0"
+  },
+  {
+   "repo": "ollama/ollama",
+   "title": "Ollama 安裝本地 AI，免費又安全的私人助理，還有會議摘要教學",
+   "source": "大有牧森 Austin Chou",
+   "yt": "HY_g2On4ACY"
+  },
+  {
+   "repo": "FreeCAD/FreeCAD",
+   "title": "FreeCAD 中文教學第一課：下載與安裝，從零開始學 3D 建模",
+   "source": "mu",
+   "yt": "W_PPVdoNOcM"
+  },
+  {
+   "repo": "home-assistant/android",
+   "title": "智慧家庭 DIY：一步步教你安裝 Home Assistant",
+   "source": "智慧家庭 Home Assistant",
+   "yt": "_VTKYikLWgA"
+  },
+  {
+   "repo": "Infisical/infisical",
+   "title": "Infisical 是什麼？集中管理金鑰、憑證與特權存取的一站式平台（英文）",
+   "source": "Infisical",
+   "yt": "2GrrScI2Qms"
+  },
+  {
+   "repo": "NationalSecurityAgency/ghidra",
+   "title": "Ghidra 新手教學：拆解你的第一支程式，從 Hello World 開始（英文）",
+   "source": "Dungeons and Diving - Cyber",
+   "yt": "OFAxXXcLXbc"
+  },
+  {
+   "repo": "juanfont/headscale",
+   "title": "Headscale 自架版 Tailscale：從頭看懂架設流程（英文）",
+   "source": "Easy Self Host",
+   "yt": "ycmn4D_fWrs"
+  }
+ ]
+}
