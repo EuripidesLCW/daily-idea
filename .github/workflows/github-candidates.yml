@@ -1,10 +1,13 @@
 # Every morning before the 07:00 (Taipei) cloud run: fetch GitHub Trending into data/github/candidates.json.
-# Runs here because the cloud sandbox can't reach most sites. Cron is 05:30 Taipei: GitHub often starts scheduled
-# jobs 10-60 minutes late. Also runs when this file or the script changes, and by hand (Actions tab → Run workflow).
+# Runs here so the list (with README videos and install lines) is ready before the cloud run. Crons are 01:00 and
+# 04:00 Taipei: GitHub can start scheduled jobs hours late (on 12-05 it ran 5.5 h late and the 07:00 run got
+# yesterday's list), so the second run is a backup and also refreshes the list. Also runs when this file or the
+# script changes, and by hand (Actions tab → Run workflow).
 name: github candidates
 on:
   schedule:
-    - cron: '30 21 * * *'
+    - cron: '0 17 * * *'
+    - cron: '0 20 * * *'
   workflow_dispatch:
   push:
     branches: [main]

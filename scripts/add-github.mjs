@@ -43,15 +43,21 @@ const out = groups.map(g => {
 });
 const n = out.reduce((s, g) => s + g.items.length, 0);
 if (n < 15 || n > 80) fail(`pick 15-80 repos, got ${n}`);
-// Weekly/monthly Trending changes slowly: at most a third of today's repos may have been shown in the previous 7 days.
+// Weekly/monthly Trending changes slowly: at most 10% of today's repos may have been shown in the previous 7 days,
+// and no video (intro or demo) shown in those days may be shown again.
 const idxFile = 'data/github/index.json';
 let idx = []; try { idx = JSON.parse(readFileSync(idxFile, 'utf8')); } catch (e) {}
-const shown = new Set();
+const shown = new Set(), shownYt = new Set();
 for (const d of idx.filter(d => d < date).slice(0, 7)) {
-  try { JSON.parse(readFileSync(`data/github/${d}.json`, 'utf8')).groups.forEach(g => g.items.forEach(i => shown.add(i.repo))); } catch (e) {}
+  try {
+    const doc = JSON.parse(readFileSync(`data/github/${d}.json`, 'utf8'));
+    doc.groups.forEach(g => g.items.forEach(i => { shown.add(i.repo); if (i.demo) shownYt.add(i.demo); }));
+    (doc.videos || []).forEach(v => shownYt.add(v.yt));
+  } catch (e) {}
 }
 const again = out.reduce((s, g) => s.concat(g.items.filter(i => shown.has(i.repo)).map(i => i.repo)), []);
-if (again.length * 3 > n) fail(`${again.length} of ${n} repos were already shown in the last 7 days (max a third): ${again.join(', ')}`);
+if (again.length > Math.floor(n / 10)) fail(`${again.length} of ${n} repos were already shown in the last 7 days (max ${Math.floor(n / 10)}, 10%): ${again.join(', ')}`);
+out.forEach(g => g.items.forEach(i => { if (i.demo && shownYt.has(i.demo)) fail(`${i.repo}: demo ${i.demo} was already shown in the last 7 days`); }));
 
 const vlist = picks.videos == null ? [] : picks.videos;
 if (!Array.isArray(vlist) || vlist.length > 8) fail('videos must be an array of at most 8');
@@ -59,6 +65,7 @@ const videos = vlist.map(v => {
   if (!v || !line(v.title, 80) || !line(v.source, 40)) fail('video needs title and source (one line)');
   if (!seen.has(v.repo)) fail(`video 「${v.title}」: repo must be one of today's picks`);
   const m = YT.exec(v.url || ''); if (!m) fail(`video 「${v.title}」: url must be a YouTube video link`);
+  if (shownYt.has(m[1])) fail(`video 「${v.title}」 (${m[1]}) was already shown in the last 7 days: pick another`);
   return { repo: v.repo, title: v.title.trim(), source: v.source.trim(), yt: m[1] };
 });
 
