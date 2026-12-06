@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-06T23:31:05.618Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "addyosmani/agent-skills",
+     "does": "給 AI 寫程式工具用的 26 個工程技能包，涵蓋程式碼審查、需求釐清等流程，讓 AI 做事更有章法。",
+     "forWho": "用 Claude Code、Codex 等 AI 寫程式的人",
+     "tryIt": "執行 npx skills add addyosmani/agent-skills 全部安裝，或加 --list 先瀏覽再挑。",
+     "language": "JavaScript",
+     "stars": 123048,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "ChromeDevTools/chrome-devtools-mcp",
+     "does": "讓 AI 寫程式助理直接操作 Chrome 開發者工具，能看網頁錯誤、分析效能、自動測試。",
+     "forWho": "做網站、想讓 AI 幫忙除錯網頁的人",
+     "tryIt": "npm i chrome-devtools-mcp@latest -g，Claude Code 另有 /plugin 安裝方式，見 README。",
+     "warn": "會操作你的 Chrome 瀏覽器",
+     "language": "TypeScript",
+     "stars": 61306,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "samber/cc-skills-golang",
+     "does": "一組 Go 語言專用的 AI 技能，例如效能調校，裝上後 Claude Code 寫 Go 更內行。",
+     "forWho": "用 AI 寫 Go 程式的人",
+     "tryIt": "執行 npx skills add https://github.com/samber/cc-skills-golang --all",
+     "language": "Go",
+     "stars": 4088,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "vercel-labs/agent-browser",
+     "does": "給 AI 代理用的瀏覽器自動化指令列工具，讓 AI 能開網頁、點擊、讀內容。",
+     "forWho": "想讓 AI 代理上網操作的開發者",
+     "tryIt": "npx agent-browser open example.com 免安裝試用，或 npm install -g agent-browser。",
+     "warn": "第一次要下載 Chrome for Testing",
+     "language": "Rust",
+     "stars": 55741,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "weave-os/router",
+     "does": "AI 模型路由器，依每個提問挑合適的模型，宣稱能省 40~70% 成本，只需換一個端點。",
+     "forWho": "常用 Claude、Codex 且在意 API 費用的人",
+     "tryIt": "執行 npx @weave-os/router，搭配 Claude 加 --claude，搭配 Codex 加 --codex。",
+     "warn": "需要自己的模型 API 金鑰",
+     "language": "Go",
+     "stars": 5721,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "flyhero/antumi",
+     "does": "多 Agent 工作台，可同時管理 Claude Code、Codex、Cursor，看得到額度、額度用完能接著做、任務可平行。",
+     "forWho": "同時用多個 AI 寫程式工具的人",
+     "tryIt": "到 GitHub 最新版本下載 macOS、Windows 或 Linux 安裝包，自帶執行環境不需 Node。",
+     "warn": "macOS 安裝後需要去掉隔離屬性，Windows 會跳 SmartScreen",
+     "language": "TypeScript",
+     "stars": 969,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "deepcoldy/botmux",
+     "does": "把飛書／Lark 橋接到 Claude Code、Codex 等 AI 寫程式工具，每則訊息或群組話題都開一個即時串流的工作階段。",
+     "forWho": "用飛書、想在聊天裡遙控 AI 寫程式的人",
+     "tryIt": "執行 README 的 curl 安裝指令（install.sh），或 npm install -g botmux。",
+     "warn": "Windows 需用 WSL2；要有飛書帳號",
+     "language": "TypeScript",
+     "stars": 2329,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "Parcha-ai/agentrun",
+     "does": "開源的代理作業系統，在你選的 AI 代理與模型上加上自我改進、可中斷續跑與控制台。",
+     "forWho": "要讓 AI 代理穩定跑長任務的開發者",
+     "tryIt": "執行 npx @parcha/agentrun 啟動，細節見 README。",
+     "warn": "偏進階，需熟悉 Node 與代理框架",
+     "language": "JavaScript",
+     "stars": 1372,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "vllm-project/vllm",
+     "does": "高吞吐、省記憶體的大型語言模型推論與服務引擎，能把模型架成可呼叫的 API 服務。",
+     "forWho": "想自己部署、服務大型語言模型的工程師",
+     "tryIt": "uv pip install vllm，再依 README 啟動模型服務。",
+     "warn": "通常需要獨立顯示卡",
+     "language": "Python",
+     "stars": 98327,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "PaddlePaddle/PaddleOCR",
+     "does": "把 PDF 或圖片轉成結構化文字資料的 OCR 工具包，支援 100 多種語言，可餵給 AI 使用。",
+     "forWho": "要辨識文件、表格、發票文字的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，用 pip 安裝後可直接辨識圖片。",
+     "language": "Python",
+     "stars": 93875,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "trymirai/uzu",
+     "does": "高效能 AI 模型推論引擎，附 mirai 指令可瀏覽、下載並與模型聊天。",
+     "forWho": "想在 Mac 本機跑 AI 模型的人",
+     "tryIt": "brew install --cask mirai，執行 mirai 瀏覽、下載並聊天。",
+     "warn": "首次使用會自動下載模型，佔空間",
+     "language": "Rust",
+     "stars": 3554,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "magnitudedev/magnitude",
+     "does": "開源推論引擎，把模型分散到 GPU、記憶體與 SSD，讓一般 Mac 與電腦也能跑大模型，沒顯卡用 CPU 也行。",
+     "forWho": "想在普通電腦上跑大模型的人",
+     "tryIt": "執行 curl -fsSL https://magnitude.dev/install.sh | sh（macOS／Linux）。",
+     "language": "Rust",
+     "stars": 10523,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "Tencent/WeKnora",
+     "does": "開源 LLM 知識庫平台，把文件變成可提問的問答系統，還能自動整理成 Wiki。",
+     "forWho": "想把公司或個人文件做成 AI 問答的人",
+     "tryIt": "需要 Docker 與 Git，clone 後依 README 執行 docker compose pull 再啟動。",
+     "warn": "需自備模型或 API 金鑰",
+     "language": "Go",
+     "stars": 38967,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "carla-simulator/carla",
+     "does": "開源自動駕駛模擬器，可在虛擬城市裡測試感測器與駕駛演算法。",
+     "forWho": "做自動駕駛、機器人研究的人",
+     "tryIt": "到 GitHub Releases 下載預編譯版；自行編譯需連結 GitHub 帳號取得 Unreal Engine 原始碼。",
+     "warn": "需要獨立顯示卡，編譯門檻高",
+     "language": "C++",
+     "stars": 14779,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "jesseduffield/lazygit",
+     "does": "終端機裡的 Git 圖形介面，用鍵盤就能暫存、提交、rebase，不必背一堆 git 指令。",
+     "forWho": "常用 Git 又想少打指令的人",
+     "tryIt": "用 brew install lazygit 或到 Binary Releases 下載，在 repo 裡執行 lazygit。",
+     "language": "Go",
+     "stars": 84375,
+     "gained": 0,
+     "since": "daily",
+     "demo": "VDXvbHZYeKY"
+    },
+    {
+     "repo": "duckdb/duckdb",
+     "does": "高效能的分析型資料庫，不用架伺服器，直接用 SQL 查 CSV、Parquet 等檔案。",
+     "forWho": "要分析大量資料的分析師與工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，或到官網下載命令列工具。",
+     "language": "C++",
+     "stars": 43801,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "likec4/likec4",
+     "does": "用程式碼描述軟體架構，自動產生可互動、隨時更新的架構圖。",
+     "forWho": "要畫架構圖並讓團隊共用的工程師",
+     "tryIt": "執行 npx likec4 start 即可啟動預覽。",
+     "language": "TypeScript",
+     "stars": 6475,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "e2e-inc/e2e",
+     "does": "新一代網頁與手機 App 端對端測試框架，結合 AI 代理操作，可快取成不再呼叫模型。",
+     "forWho": "要寫自動化測試的開發者",
+     "tryIt": "執行 npx e2e init 建立專案，並可用 npx e2e mcp 接上 AI 工具。",
+     "warn": "預設會送遙測資料，可用 npx e2e telemetry disable 關閉",
+     "language": "TypeScript",
+     "stars": 14832,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "helm/helm",
+     "does": "Kubernetes 的套件管理工具，用 Chart 一次安裝、升級、回復整套應用。",
+     "forWho": "用 Kubernetes 部署服務的維運與開發者",
+     "tryIt": "brew install helm，或到 Releases 頁下載執行檔。",
+     "warn": "需要已有 Kubernetes 叢集",
+     "language": "Go",
+     "stars": 30611,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "cloudflare/workerd",
+     "does": "驅動 Cloudflare Workers 的 JavaScript／Wasm 執行環境，可在本機或自己的主機跑 Worker。",
+     "forWho": "想本機測試 Workers 或自架執行環境的開發者",
+     "tryIt": "執行 npx workerd serve ./app/wrangler.json，或用 docker run 啟動。",
+     "warn": "偏進階",
+     "language": "C++",
+     "stars": 9653,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "Automattic/harper",
+     "does": "離線、注重隱私的英文文法檢查器，用 Rust 寫成，速度快又不吃記憶體。",
+     "forWho": "寫英文又不想把文字送上雲端的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Rust",
+     "stars": 18236,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "ankitects/anki",
+     "does": "間隔重複的記憶卡片軟體，系統會在你快忘記時再出現卡片，適合背單字與考試。",
+     "forWho": "準備考試、學語言要背大量內容的人",
+     "tryIt": "到 Anki 官網下載電腦版，或照 GitHub README 說明。",
+     "language": "Rust",
+     "stars": 33304,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "mg-chao/snow-shot",
+     "does": "免費開源的截圖與錄影軟體，支援標註、滾動長截圖、離線 OCR 與釘選圖片。",
+     "forWho": "常截圖做教學或文件的人",
+     "tryIt": "到 GitHub Releases 下載，Windows 也可用 WinGet 安裝。",
+     "warn": "只支援 Windows 與 macOS",
+     "language": "C++",
+     "stars": 8308,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "tt-a1i/archify",
+     "does": "把想法、計畫或程式碼變成互動式圖表或一頁式說明，輸出單一 HTML 檔，瀏覽器直接開。",
+     "forWho": "想把複雜架構或流程視覺化的人",
+     "tryIt": "照 README 範例下載 HTML 開啟瀏覽，或把它當 Agent Skill 裝進 Claude Code、Codex。",
+     "language": "JavaScript",
+     "stars": 104474,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "firecrawl/yoji",
+     "does": "極簡的 AI 代理工作區，把工作需要的東西集中在同一個地方。",
+     "forWho": "想要簡潔 AI 工作區的人",
+     "tryIt": "到 yoji 官網下載 release，下載版不需 Node、git 或終端機。",
+     "warn": "會連到你的 Convex 部署",
+     "language": "TypeScript",
+     "stars": 621,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "ManimCommunity/manim",
+     "does": "社群維護的 Python 數學動畫框架，就是 3Blue1Brown 風格影片的做法，用程式畫出算式與圖形動畫。",
+     "forWho": "想做數學教學動畫的老師與創作者",
+     "tryIt": "用 uv 管理環境後安裝，詳見 README 的安裝指南。",
+     "language": "Python",
+     "stars": 43604,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "MrNeRF/LichtFeld-Studio",
+     "does": "一個原生應用程式搞定 3D Gaussian Splatting 場景的訓練、檢視、編輯與匯出，也有 Python API 與外掛。",
+     "forWho": "做 3D 掃描、場景重建的創作者",
+     "tryIt": "到 LichtFeld Portal 下載 Windows 版。",
+     "warn": "Windows 預編譯版需註冊並捐款，需要 NVIDIA 顯示卡",
+     "language": "C++",
+     "stars": 4089,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "WhiteTowerAI/ohmygame",
+     "does": "開源的 AI 遊戲工作室應用，有遊戲畫布，自備金鑰就能用 AI 一個人做遊戲。",
+     "forWho": "想用 AI 做小遊戲的獨立創作者",
+     "tryIt": "到 README 的 Download 區下載 Mac 或 Windows 版。",
+     "warn": "需要自備 AI 服務的 API 金鑰",
+     "language": "TypeScript",
+     "stars": 5621,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "xikhar/pixelcore",
+     "does": "給 AI 寫程式工具用的技能，專門協助製作像素風遊戲與動畫。",
+     "forWho": "想做像素藝術遊戲的創作者",
+     "tryIt": "執行 npx skills add xikhar/pixelcore（目前專案）或加 -g（所有專案）。",
+     "language": "JavaScript",
+     "stars": 773,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "okimesem1983/blender-ai-mcp-addon",
+     "does": "Blender 的 AI 助理與 MCP 外掛，可對話式建立場景，支援 Claude、ChatGPT、Gemini、Ollama。",
+     "forWho": "用 Blender 做 3D 又想讓 AI 幫忙的人",
+     "tryIt": "到 Releases 下載 mcp-for-blender-pro.zip，依 Getting started 文件安裝。",
+     "warn": "來源較新，安裝前請先檢查內容",
+     "language": "",
+     "stars": 1577,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "frappe/erpnext",
+     "does": "免費開源的企業資源規劃系統，管理進銷存、會計、人事等。",
+     "forWho": "想自架 ERP 的小公司與工作室",
+     "tryIt": "準備 Docker Compose v2，執行 docker compose -f pwd.yml up -d。",
+     "warn": "設定較複雜，需要一台主機",
+     "language": "Python",
+     "stars": 41921,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "project-zot/zot",
+     "does": "符合 OCI 規格的容器映像檔倉庫，可自己架一個私有的 Docker 映像倉庫。",
+     "forWho": "要自架容器映像倉庫的團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Go",
+     "stars": 3152,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "kyverno/kyverno",
+     "does": "Kubernetes 的原則即程式碼工具，自動檢查並限制叢集裡違規的設定。",
+     "forWho": "要管控 Kubernetes 安全規範的維運人員",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要已有 Kubernetes 叢集",
+     "language": "Go",
+     "stars": 8417,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "airbytehq/airbyte",
+     "does": "開源資料搬運平台，把 API、資料庫與檔案的資料同步到資料倉儲，可自架也有雲端版。",
+     "forWho": "要整合各處資料的資料工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Python",
+     "stars": 22489,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "usestrix/strix",
+     "does": "開源 AI 滲透測試工具，幫你找出自己應用程式的漏洞並協助修補。",
+     "forWho": "想檢查自己網站或應用安全的開發者",
+     "tryIt": "執行 curl -sSL https://strix.ai/install | bash，也可用 pipx 安裝。",
+     "warn": "只能用來測試自己擁有的系統，需要 AI 服務金鑰",
+     "language": "Python",
+     "stars": 79379,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "Shubhamsaboo/awesome-llm-apps",
+     "does": "收集 100 多個 AI 代理、技能與 RAG 應用範例，全部免費開源，可直接照著跑。",
+     "forWho": "想學做 AI 應用的人",
+     "tryIt": "clone 後挑一個範例，pip install -r requirements.txt 再執行。",
+     "language": "Python",
+     "stars": 147077,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "slavakurilyak/awesome-ai-agents",
+     "does": "精選 300 多個 AI 代理相關資源的清單。",
+     "forWho": "想了解 AI 代理生態的人",
+     "tryIt": "直接打開 GitHub 頁面瀏覽分類清單。",
+     "language": "Go",
+     "stars": 3080,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "poteto/hiring-without-whiteboards",
+     "does": "整理不用白板考題、面試流程比較合理的公司清單。",
+     "forWho": "找工程師工作的人",
+     "tryIt": "直接打開 GitHub 頁面瀏覽公司清單。",
+     "language": "JavaScript",
+     "stars": 53923,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "remoteintech/remote-jobs",
+     "does": "社群維護的遠端友善科技公司目錄，對應網站 remoteintech.company。",
+     "forWho": "想找遠端工作的人",
+     "tryIt": "到 remoteintech.company 瀏覽，或照 README 在本機 npm install。",
+     "language": "JavaScript",
+     "stars": 41377,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "google-deepmind/formal-papers",
+     "does": "Google DeepMind 公開的 Lean 4 形式化驗證數學與電腦科學論文集合。",
+     "forWho": "學習形式化證明、Lean 的人",
+     "tryIt": "照 README 安裝 Lean，用 lake exe cache get 下載預編快取。",
+     "warn": "需先裝 Lean 4 環境",
+     "language": "Lean",
+     "stars": 819,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "1c7/chinese-independent-developer",
+     "does": "中文獨立開發者作品清單，看大家都在做什麼產品。",
+     "forWho": "想找靈感或使用小工具的人",
+     "tryIt": "直接打開 GitHub 頁面瀏覽。",
+     "language": "Python",
+     "stars": 62564,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "ankitects/anki",
+   "title": "手把手帶你從網頁版開始用 Anki 做間隔複習，英文單字記得更久",
+   "source": "青茶說",
+   "yt": "9nPo_hLfwag"
+  },
+  {
+   "repo": "PaddlePaddle/PaddleOCR",
+   "title": "PaddleOCR 3.0 核心解析：從單純文字擷取到文件級 AI 理解",
+   "source": "GitCovery",
+   "yt": "JmjIzrSPjiA"
+  },
+  {
+   "repo": "ChromeDevTools/chrome-devtools-mcp",
+   "title": "實測 Chrome DevTools MCP 能讓 AI 幫你完成的 6 大除錯能力",
+   "source": "AI Toolbox",
+   "yt": "qWvNoPcPOQ8"
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "title": "用 vLLM 部署視覺語言模型做 OCR，從推論部署到實作",
+   "source": "itricollege科技知識學習",
+   "yt": "R1QYkSZZSIU"
+  },
+  {
+   "repo": "ManimCommunity/manim",
+   "title": "數學動畫工具 Manim 安裝指南，一步步帶你完成設定",
+   "source": "数汇",
+   "yt": "WFWK5cNqkmY"
+  },
+  {
+   "repo": "duckdb/duckdb",
+   "title": "100 秒看懂 DuckDB 這個嵌入式分析資料庫的賣點（英文）",
+   "source": "Fireship",
+   "yt": "uHm6FEb2Re4"
+  },
+  {
+   "repo": "helm/helm",
+   "title": "新手入門 Helm 與 Helm Charts 的運作原理與用法（英文）",
+   "source": "DevOps Journey",
+   "yt": "w51lDVuRWuk"
+  },
+  {
+   "repo": "jesseduffield/lazygit",
+   "title": "Lazygit 簡介：用終端機介面更輕鬆操作 Git（英文）",
+   "source": "LinuxTechGeek",
+   "yt": "OruqTNWAvDA"
+  }
+ ]
+}
