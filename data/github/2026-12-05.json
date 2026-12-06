@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-06T23:33:06.506Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "Jakeschincariol/instagram-agent-skill",
+     "does": "13 個 Claude 技能，協助經營 Instagram：用 26 種評分過的開頭公式寫 Reels 腳本，另有爆紅研究、文案檢查與去 AI 味工具。",
+     "forWho": "經營 Instagram 又想用 Claude 幫忙的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add Jakeschincariol/instagram-agent-skill",
+     "warn": "需要 Claude Code 環境",
+     "language": "Python",
+     "stars": 12399,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "trailhq/Trail-Code",
+     "does": "讓團隊裡的 Claude Code、Cursor、Codex 共用同一份記憶，知道程式碼地圖與過去的決策，下次接著做不用重講。",
+     "forWho": "團隊一起用多種 AI 寫程式工具的人",
+     "tryIt": "終端機輸入 npm install -g @trailhq/trail-code && trail init",
+     "language": "TypeScript",
+     "stars": 11669,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "trycua/cua",
+     "does": "開源的電腦操作（computer-use）工具組，提供驅動程式、跨系統沙盒與評測，讓 AI 代理能操作桌面與應用程式。",
+     "forWho": "想讓 AI 代理操作電腦的開發者",
+     "tryIt": "終端機輸入 curl -fsSL https://cua.ai/install.sh | sh；macOS 也可下載 .dmg",
+     "warn": "AI 代理會操作電腦畫面，權限大",
+     "language": "Rust",
+     "stars": 34563,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "alibaba/open-code-review",
+     "does": "結合固定規則與 LLM 代理的程式碼審查工具，能給出逐行意見，內建空指標、執行緒安全、XSS、SQL 注入等檢查。",
+     "forWho": "想讓 AI 幫忙做程式碼審查的人",
+     "tryIt": "npx skills add alibaba/open-code-review，或 npm install -g @alibaba-group/open-code-review",
+     "warn": "需要 OpenAI 或 Anthropic 相容的模型金鑰",
+     "language": "Go",
+     "stars": 58457,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "coytx/gora",
+     "does": "把一整個 AI 團隊放進一個應用程式，在自己的伺服器上跑，有桌面版安裝檔，也可選用 Claude 代理模式。",
+     "forWho": "想自架 AI 團隊協作工具的人",
+     "tryIt": "到 GitHub Releases 下載 macOS、Windows、Linux 安裝檔",
+     "warn": "安裝檔未付費簽章，系統可能跳警告",
+     "language": "TypeScript",
+     "stars": 409,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "ggml-org/llama.cpp",
+     "does": "用 C/C++ 寫的 LLM 推論引擎，能在自己的電腦上跑各種開源模型，許多本地 AI 工具的底層都是它。",
+     "forWho": "想在自己電腦上跑大型語言模型的人",
+     "tryIt": "終端機輸入 curl -LsSf https://llama.app/install.sh | sh，或到 releases 頁下載預編譯檔",
+     "warn": "大模型吃記憶體，顯卡越好越快",
+     "language": "C++",
+     "stars": 137923,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "lightseekorg/tokenspeed",
+     "does": "主打極致速度的 LLM 推論引擎，用來更快地提供大型語言模型服務。",
+     "forWho": "要部署 LLM 服務、在意速度的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "通常需要 GPU 伺服器",
+     "language": "Python",
+     "stars": 3031,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "sfumato-ai/tela",
+     "does": "用 C++20 與 CUDA 寫的 MiniMax-H3 影像生成推論引擎，宣稱比 ComfyUI 快，只要約 6 GB 顯示記憶體也能跑。",
+     "forWho": "有 NVIDIA 顯卡、想本機生成圖像的人",
+     "tryIt": "從 GitHub Releases 下載 Linux 或 Windows 版，再用 huggingface-cli 下載模型權重",
+     "warn": "需要 NVIDIA 顯卡與 CUDA 12.8 以上驅動；仍是早期版本",
+     "language": "C++",
+     "stars": 781,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "gofiber/fiber",
+     "does": "受 Express 啟發的 Go 網頁框架，寫路由與 API 簡單、速度快。",
+     "forWho": "想用 Go 寫網站或 API 的人",
+     "tryIt": "需要 Go 1.26 以上，照 README 建立專案；也可 go install github.com/gofiber/cli/fiber@latest",
+     "language": "Go",
+     "stars": 40437,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "argoproj/argo-cd",
+     "does": "Kubernetes 的宣告式持續部署工具，讓 Git 裡的設定檔自動同步成叢集上實際運行的狀態（GitOps）。",
+     "forWho": "管理 Kubernetes 部署的人",
+     "tryIt": "到 GitHub 頁面 Releases 下載，照 README 的安裝說明",
+     "warn": "需要已有 Kubernetes 叢集",
+     "language": "Go",
+     "stars": 24768,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "istio/istio",
+     "does": "微服務的服務網格，用來連接、保護、控制並觀察服務之間的流量。",
+     "forWho": "維運大量微服務的團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要 Kubernetes 環境，學習門檻較高",
+     "language": "Go",
+     "stars": 38562,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "google/googletest",
+     "does": "Google 出品的 C++ 單元測試與 Mock 框架，用來替 C++ 程式寫測試。",
+     "forWho": "寫 C++ 想補上測試的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，最新釋出版為 1.18.0",
+     "language": "C++",
+     "stars": 39830,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "hydra-db/hydradb",
+     "does": "建在物件儲存上的高速圖形資料庫，可用 Docker 啟動，也能自行編譯。",
+     "forWho": "想試新型圖形資料庫的開發者",
+     "tryIt": "用 docker run -d --name hydradb 啟動，再以 curl http://127.0.0.1:9090/readyz 確認就緒",
+     "warn": "偏新專案，指令請照 README 完整內容",
+     "language": "Rust",
+     "stars": 13173,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "finiteloop/truss",
+     "does": "專為「AI 代理寫程式」設計的新程式語言，目標是讓代理產出的軟體更容易檢查。",
+     "forWho": "對 AI 寫程式與語言設計好奇的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "實驗性質專案",
+     "language": "Rust",
+     "stars": 856,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "DEEIX-AI/cpui",
+     "does": "用 Rust 寫桌面原生應用程式，畫面完全由 CPU 繪製，不依賴顯示卡。",
+     "forWho": "想用 Rust 做桌面程式的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "實驗性質專案",
+     "language": "Rust",
+     "stars": 1445,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "traefik/traefik",
+     "does": "雲端原生的反向代理與負載平衡器，能自動偵測 Docker 服務並設定路由與 HTTPS。",
+     "forWho": "在自己主機上架多個服務的人",
+     "tryIt": "到 releases 頁下載執行檔，或 docker run -d -p 8080:8080 -p 80:80 traefik，搭配設定檔",
+     "language": "Go",
+     "stars": 66010,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "ArnasDon/wacrm",
+     "does": "可自架的 WhatsApp 客戶管理範本，有共用收件匣、聯絡人、銷售管線、群發與免程式自動化。",
+     "forWho": "想用 WhatsApp 做客戶經營的小商家",
+     "tryIt": "終端機 npm install，或用 Dockerfile 與 Docker Compose 部署",
+     "warn": "需要自己的伺服器與 WhatsApp 設定",
+     "language": "TypeScript",
+     "stars": 3552,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "matheusmongarde/zapflow",
+     "does": "免費開源，把 WhatsApp 變成 CRM：客服、看板式銷售漏斗、排程，還能接 Claude、GPT、Gemini 當 AI 代理。",
+     "forWho": "想自架 WhatsApp 客服與 CRM 的人",
+     "tryIt": "用 docker run -d --name zapflow -p 4180:4180 zapflow，或用 instalar.sh 安裝",
+     "warn": "README 以葡萄牙文為主；AI 代理需自備 API 金鑰",
+     "language": "JavaScript",
+     "stars": 399,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "ggml-org/llama.cpp",
+   "title": "手把手教你用 llama.cpp 在本機跑大型語言模型，含 GGUF 轉換與量化",
+   "source": "畅的科技工坊",
+   "yt": "tcvXNThnHok"
+  },
+  {
+   "repo": "traefik/traefik",
+   "title": "一小時學會 Traefik 3：用它當 Docker 反向代理並自動申請憑證（英文）",
+   "source": "Simple-Homelab",
+   "yt": "KMZIyoZ3jWM"
+  },
+  {
+   "repo": "argoproj/argo-cd",
+   "title": "Argo CD 從入門到上線的 GitOps 課程導覽（英文）",
+   "source": "Cloud With VarJosh",
+   "yt": "Q5RvLl6KDqU"
+  },
+  {
+   "repo": "istio/istio",
+   "title": "30 分鐘搞懂 Istio 服務網格的初學者教學（英文）",
+   "source": "LimeGuru",
+   "yt": "oJnLRSj8UkY"
+  },
+  {
+   "repo": "google/googletest",
+   "title": "JetBrains 示範如何用 Google Test 替 C++ 程式寫單元測試（英文）",
+   "source": "JetBrains",
+   "yt": "16FI1-d2P4E"
+  },
+  {
+   "repo": "gofiber/fiber",
+   "title": "Go Fiber 完整課程：從 Hello World 一路做到 CRUD JSON API（英文）",
+   "source": "CoderVlogger",
+   "yt": "oVHoMPV3ZF8"
+  }
+ ]
+}
