@@ -1,0 +1,497 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-06T23:24:10.298Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "anomalyco/opencode",
+     "does": "開源的 AI 寫程式代理，在終端機或桌面版裡幫你寫程式、改檔案，可接多種模型",
+     "forWho": "想用開源 AI 寫程式工具的人",
+     "tryIt": "終端機輸入 curl -fsSL https://opencode.ai/v2/install | bash，或 brew install opencode",
+     "warn": "需要自備模型帳號或 API 金鑰",
+     "language": "TypeScript",
+     "stars": 231406,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "earendil-works/pi",
+     "does": "極簡的 AI 代理工具包，附統一的 LLM API 與終端機寫程式代理 CLI",
+     "forWho": "喜歡在終端機用 AI 寫程式的人",
+     "tryIt": "終端機輸入 npm install -g @earendil-works/pi-coding-agent",
+     "warn": "需要 Node.js 22.19 以上與模型金鑰",
+     "language": "TypeScript",
+     "stars": 125890,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "github/spec-kit",
+     "does": "GitHub 出的規格驅動開發工具包，先寫規格再讓 AI 代理照著產出程式",
+     "forWho": "想讓 AI 寫程式更有條理的人",
+     "tryIt": "終端機輸入 uv tool install specify-cli，細節看 README 安裝說明",
+     "warn": "需要搭配 AI 寫程式工具使用",
+     "language": "Python",
+     "stars": 154157,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "gastownhall/beads",
+     "does": "幫 AI 寫程式代理加上長期記憶，讓它能記住任務與進度",
+     "forWho": "常用 AI 代理做長專案的人",
+     "tryIt": "macOS 或 Linux 可用 brew install beads，或 npm install -g @beads/bd",
+     "language": "Go",
+     "stars": 29428,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "HKUDS/CLI-Anything",
+     "does": "把各種軟體包成指令列介面，讓 AI 代理也能直接操作它們",
+     "forWho": "想讓 AI 代理控制更多軟體的人",
+     "tryIt": "終端機輸入 pip install cli-anything-hub，再用 cli-hub install 安裝需要的",
+     "language": "Python",
+     "stars": 71465,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "DietrichGebert/ponytail",
+     "does": "Claude Code 外掛，讓 AI 少寫多餘程式、像資深工程師一樣能省則省",
+     "forWho": "用 Claude Code 寫程式的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add DietrichGebert/ponytail 後再安裝",
+     "language": "JavaScript",
+     "stars": 205897,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "Imbad0202/academic-research-skills",
+     "does": "Claude Code 技能組，從研究、寫作、審稿到修改定稿一條龍輔助論文",
+     "forWho": "需要寫論文或研究報告的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add Imbad0202/academic-research-skills 再安裝",
+     "warn": "需要 Claude Code",
+     "language": "Python",
+     "stars": 59822,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "google-labs-code/stitch-skills",
+     "does": "搭配 Stitch MCP 的代理技能庫，讓 AI 代理協助做介面設計",
+     "forWho": "想用 AI 做介面設計的人",
+     "tryIt": "終端機輸入 npx skills add google-labs-code/stitch-skills --skill '*'",
+     "warn": "需要設定 Stitch MCP 與 Google 帳號",
+     "language": "TypeScript",
+     "stars": 16952,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "awslabs/cli-agent-orchestrator",
+     "does": "用 tmux 隔離環境同時協調 Claude Code、Codex 等多個 AI 寫程式工具",
+     "forWho": "想讓多個 AI 代理分工的開發者",
+     "tryIt": "終端機輸入 uv tool install git+https://github.com/awslabs/cli-agent-orchestrator.git@main",
+     "warn": "需要 tmux 與各 AI 工具帳號",
+     "language": "Python",
+     "stars": 1904,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "affaan-m/ECC",
+     "does": "為 Claude Code、Codex、Cursor 等代理提供技能、記憶與安全檢查的強化套件",
+     "forWho": "想把 AI 寫程式工具調得更好用的人",
+     "tryIt": "終端機輸入 npx ecc-universal@2.2.3 setup",
+     "language": "JavaScript",
+     "stars": 317666,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "incoai/splash",
+     "does": "專為 Apple 晶片打造的本機 AI 推論引擎，附桌面 App，在自己的 Mac 上跑模型",
+     "forWho": "想在 Mac 本機跑 AI 的人",
+     "tryIt": "到 GitHub Releases 下載 Splash.dmg，或 brew install incoai/tap/splash",
+     "warn": "只支援 Apple 晶片，首次執行要下載模型",
+     "language": "C++",
+     "stars": 3421,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "openvinotoolkit/openvino",
+     "does": "Intel 的開源工具包，把 AI 模型最佳化後在 CPU、顯示卡等硬體上跑得更快",
+     "forWho": "要部署 AI 模型的開發者",
+     "tryIt": "終端機輸入 pip install -U openvino",
+     "language": "C++",
+     "stars": 13814,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "pytorch/torchtitan",
+     "does": "PyTorch 官方原生的生成式 AI 模型訓練平台，示範大模型分散式訓練",
+     "forWho": "研究或訓練大型模型的人",
+     "tryIt": "照 GitHub 頁面 README，先 pip install -r requirements.txt 再跑除錯模型",
+     "warn": "需要 GPU，偏進階",
+     "language": "Python",
+     "stars": 6063,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "google-research/paper-orchestra",
+     "does": "Google Research 的多代理框架，自動協助撰寫 AI 研究論文",
+     "forWho": "對自動化論文寫作有興趣的研究者",
+     "tryIt": "終端機輸入 pip install -r requirements.txt，再照 README 準備資料集",
+     "warn": "研究性質，需要自備資料集與模型",
+     "language": "Python",
+     "stars": 7361,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "sveltejs/svelte",
+     "does": "Svelte 前端框架，用編譯方式做出輕巧、好寫的網頁介面",
+     "forWho": "想學新前端框架的網頁開發者",
+     "tryIt": "照 GitHub 頁面 README 與官網教學的安裝說明",
+     "language": "JavaScript",
+     "stars": 90288,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "bendlang/bend",
+     "does": "Bend 2 程式語言，用形式證明擋下 AI 寫出的錯誤",
+     "forWho": "想嘗試新語言、讓 AI 程式更可靠的人",
+     "tryIt": "終端機輸入 curl -fsSL https://bend-lang.com/install.sh | sh",
+     "warn": "新語言，生態還小",
+     "language": "TypeScript",
+     "stars": 26222,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "malisper/pgrust",
+     "does": "用 Rust 重寫的 PostgreSQL，號稱效能比原版更快",
+     "forWho": "對資料庫與 Rust 有興趣的開發者",
+     "tryIt": "到 pgrust 官網下載對應系統的 release tarball",
+     "warn": "還是 beta 版，別用在正式資料",
+     "language": "Rust",
+     "stars": 6417,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "apache/airflow",
+     "does": "用程式碼定義、排程與監控資料流程的工作流程平台",
+     "forWho": "做資料處理與排程的工程師",
+     "tryIt": "終端機輸入 pip install 'apache-airflow==3.4.0'，建議照官方 constraints 說明",
+     "warn": "安裝需搭配官方 constraints 檔",
+     "language": "Python",
+     "stars": 47854,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "nats-io/nats-server",
+     "does": "高效能的訊息傳遞伺服器，用於微服務、雲端與邊緣裝置之間溝通",
+     "forWho": "做分散式系統的後端工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Go",
+     "stars": 21359,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "oxc-project/tsrs",
+     "does": "用 Rust 重寫的 TypeScript 7 型別檢查器，主打速度",
+     "forWho": "想加快型別檢查的 TypeScript 開發者",
+     "tryIt": "透過 npm 安裝，細節照 GitHub 頁面 README",
+     "warn": "新專案，行為可能與官方不同",
+     "language": "Rust",
+     "stars": 3621,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "gabime/spdlog",
+     "does": "快速的 C++ 日誌函式庫，輸出格式彈性",
+     "forWho": "寫 C++ 的開發者",
+     "tryIt": "Debian 用 sudo apt install libspdlog-dev，macOS 用 brew install spdlog",
+     "language": "C++",
+     "stars": 29940,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "perspective-dev/perspective",
+     "does": "可處理大量或即時串流資料的資料視覺化與分析元件",
+     "forWho": "做資料儀表板的前端開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Rust",
+     "stars": 12043,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "twentyhq/twenty",
+     "does": "開源的客戶關係管理（CRM）系統，是 Salesforce 的替代品，內建 AI 功能",
+     "forWho": "想自己掌握客戶資料的小團隊",
+     "tryIt": "終端機輸入 npm install -g twenty，或用 Docker Compose 自架",
+     "language": "TypeScript",
+     "stars": 61945,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "NYLLON-SOFTWARE/SignuDoc",
+     "does": "開源的電子文件簽署平台，簽署者用手機或電腦寄連結就能簽",
+     "forWho": "想自架電子簽名服務的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，先 npm install",
+     "warn": "需要自己架設主機",
+     "language": "TypeScript",
+     "stars": 4131,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "Donglai-Wang/scholar-board",
+     "does": "連動 Canvas 的 AI 學習副駕，管理 GPA、課表、筆記與練習",
+     "forWho": "用 Canvas 上課的大學生",
+     "tryIt": "到 GitHub Releases 下載 Windows 的 setup.exe 或 macOS 的 dmg",
+     "warn": "只支援 Windows 與 macOS，介面以中文為主",
+     "language": "TypeScript",
+     "stars": 448,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "rokartur/vsrustium",
+     "does": "用 Rust 重新打造的 Visual Studio Code，追求更輕快",
+     "forWho": "想試試輕量編輯器的人",
+     "tryIt": "到 GitHub Releases 下載",
+     "warn": "新專案，尚在早期",
+     "language": "Rust",
+     "stars": 1342,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "odoo/odoo",
+     "does": "開源的企業管理軟體，整合 CRM、銷售、庫存、會計等多種應用",
+     "forWho": "想自架企業管理系統的小公司",
+     "tryIt": "照 GitHub 頁面 README 與官方說明安裝",
+     "warn": "設定較複雜，建議先看教學",
+     "language": "Python",
+     "stars": 56345,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "Henglie/Evihcra",
+     "does": "Windows 壓縮工具，產生標準壓縮包且不填充無效資料",
+     "forWho": "需要壓縮檔案的 Windows 使用者",
+     "tryIt": "到 GitHub Releases 下載 Evihcra.exe，雙擊開啟介面",
+     "warn": "只支援 Windows",
+     "language": "C++",
+     "stars": 727,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "wrong-nebula/forma",
+     "does": "只有 1.2 MB 的純 Rust 3D 建模引擎，是給 AI 代理用的無頭 Blender，有 CLI 與 MCP",
+     "forWho": "想讓 AI 做 3D 模型的人",
+     "tryIt": "終端機輸入 npx -y forma-3d eval --strict --out flange.glb，細節看 README",
+     "language": "Rust",
+     "stars": 11097,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "FlashML-org/FreeVideo",
+     "does": "在自己電腦上跑 MiniMax H3 生成影片，最低約 8GB 顯示卡記憶體",
+     "forWho": "想在本機生成影片的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，或到 Releases 看版本",
+     "warn": "需要獨立顯示卡，至少 8GB VRAM",
+     "language": "Python",
+     "stars": 5990,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "lumtekvn/lumreels",
+     "does": "輸入文字就生成直式 9:16 短影片，有上百種風格與配樂旁白",
+     "forWho": "想快速做短影音的人",
+     "tryIt": "下載 release 裡的 LumReels-Setup.cmd 執行",
+     "warn": "需要 Windows 與 AI 模型金鑰",
+     "language": "JavaScript",
+     "stars": 572,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Moh4696/inkworks-skill",
+     "does": "讓 AI 代理做出像工程圖紙風格的互動式 3D 原理說明網頁",
+     "forWho": "想做互動說明網頁的人",
+     "tryIt": "終端機輸入 npx skills add Moh4696/inkworks-skill",
+     "warn": "需要 Node.js 22.20 以上與 AI 代理",
+     "language": "JavaScript",
+     "stars": 890,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "forguse/ref-to-pptx-skill",
+     "does": "把視覺參考圖拆解並重現成可編輯的 PowerPoint 簡報",
+     "forWho": "常做簡報的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，安裝後執行自檢指令",
+     "warn": "需要 Python 環境與 AI 代理",
+     "language": "Python",
+     "stars": 597,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "nexu-io/opengame",
+     "does": "讓 AI 代理做遊戲的技能組，附上百款可改作的範例遊戲",
+     "forWho": "想用 AI 做小遊戲的人",
+     "tryIt": "終端機輸入 npx skills add https://github.com/nexu-io/opengame/tree/skills --skill opengame",
+     "warn": "需要 Git LFS 與 Node.js 22.18 以上",
+     "language": "TypeScript",
+     "stars": 5806,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "mocasus/unprompted",
+     "does": "替 AI 寫的網頁設計把關，提供配色檢查與風格範本",
+     "forWho": "用 AI 做網頁設計的人",
+     "tryIt": "終端機輸入 npx github:mocasus/unprompted audit ./src",
+     "language": "JavaScript",
+     "stars": 698,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "getarcaneapp/arcane",
+     "does": "介面現代的 Docker 管理工具，用網頁就能管理容器",
+     "forWho": "自架服務的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要已安裝 Docker",
+     "language": "Go",
+     "stars": 10885,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "appwrite/appwrite",
+     "does": "開源後端雲平台，內建登入、資料庫、儲存、函式與訊息，可自架",
+     "forWho": "想快速做 App 後端的開發者",
+     "tryIt": "終端機用 README 的 docker run 指令安裝",
+     "warn": "需要 Docker",
+     "language": "TypeScript",
+     "stars": 58921,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "gary23w/f-ck_data_brokers",
+     "does": "Python 腳本，替你向資料商寄出刪除個人資料的請求，保護隱私",
+     "forWho": "想把個人資料從資料商移除的人",
+     "tryIt": "終端機輸入 pip install fuck-data-brokers",
+     "warn": "需要 Python 3.8 以上",
+     "language": "Python",
+     "stars": 4818,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "TencentCloud/CubeSandbox",
+     "does": "為 AI 代理設計的輕量安全沙盒，可快速並行啟動",
+     "forWho": "要讓 AI 代理安全執行程式的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "偏企業級，需自行架設",
+     "language": "Go",
+     "stars": 13560,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "anomalyco/opencode",
+   "title": "OpenCode 從零開始一次教完，免費入門開源 AI 寫程式代理",
+   "source": "三師爸Sense Bar",
+   "yt": "hiHkWkvycwA"
+  },
+  {
+   "repo": "github/spec-kit",
+   "title": "GitHub Spec-Kit 完全上手，示範用規格讓 AI 建出完整應用",
+   "source": "YIHUI",
+   "yt": "fy9VRS7y5XA"
+  },
+  {
+   "repo": "twentyhq/twenty",
+   "title": "一小時自架專屬 CRM：用開源的 twenty 拿回客戶資料主導權",
+   "source": "GitCovery",
+   "yt": "IObeLTXUzds"
+  },
+  {
+   "repo": "appwrite/appwrite",
+   "title": "Appwrite 官方快速入門，從建立第一個專案開始動手做（英文）",
+   "source": "Appwrite",
+   "yt": "aM_dyQsZWwk"
+  },
+  {
+   "repo": "sveltejs/svelte",
+   "title": "Svelte 5 入門第一課，認識這個新一代前端框架（英文）",
+   "source": "Code Hub",
+   "yt": "2A94VS0ZUtg"
+  },
+  {
+   "repo": "apache/airflow",
+   "title": "五分鐘看懂 Apache Airflow 3 是什麼、能做什麼（英文）",
+   "source": "Orchestra",
+   "yt": "01Uh3ERY7UI"
+  },
+  {
+   "repo": "odoo/odoo",
+   "title": "Odoo 教學第一課：在 Ubuntu 虛擬機裡一步步安裝 Odoo",
+   "source": "SamYeh",
+   "yt": "94KyFyNPzh0"
+  }
+ ]
+}
