@@ -1,0 +1,255 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-06T23:28:04.092Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "agentscope-ai/agentscope",
+     "does": "用來建立、執行並檢視 AI 代理的 Python 框架，讓你看得懂代理每一步在做什麼",
+     "forWho": "想自己做可觀察、可除錯 AI 代理的人",
+     "tryIt": "終端機輸入 uv pip install agentscope，其餘照 README 說明",
+     "warn": "需要自備模型服務的 API 金鑰",
+     "language": "Python",
+     "stars": 37249,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "mastra-ai/mastra",
+     "does": "用 TypeScript 開發 AI 應用與代理的框架，內建工作流程、記憶與開發介面",
+     "forWho": "會寫 TypeScript、想做 AI 代理的人",
+     "tryIt": "照 README 建立專案後，用 npm run dev 啟動開發伺服器",
+     "warn": "需要自備模型 API 金鑰",
+     "language": "TypeScript",
+     "stars": 30046,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "SaladDay/cc-switch-cli",
+     "does": "一個命令列工具，集中管理並切換 Claude Code、Codex 與 Gemini CLI 的設定",
+     "forWho": "同時使用多種 AI 寫程式工具的人",
+     "tryIt": "照 README 用 curl 執行 releases 裡的 install.sh 安裝，或下載 Universal Binary",
+     "warn": "會修改你的 AI 工具設定檔",
+     "language": "Rust",
+     "stars": 5671,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "michael-denyer/pstack-claude",
+     "does": "把 Cursor 的 pstack 技能組移植給 Claude Code、Codex 等工具，讓 AI 按嚴謹流程做事",
+     "forWho": "想讓 AI 寫程式更有紀律的人",
+     "tryIt": "終端機輸入 npx open-pstack，或 npm install -g open-pstack",
+     "warn": "需要 Node.js 與已安裝的 AI 寫程式工具",
+     "language": "JavaScript",
+     "stars": 5315,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "sherwinvishesh/clara",
+     "does": "專案管理工具，看板以 Markdown 存在你的 repo 裡，人用命令列與網頁看板，AI 代理用 MCP 操作",
+     "forWho": "和 AI 代理一起開發軟體的團隊",
+     "tryIt": "終端機輸入 npx clara-ipm demo 先看範例，正式使用再 npx clara init",
+     "warn": "預覽階段專案，功能可能還在變動",
+     "language": "TypeScript",
+     "stars": 972,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "cursor/plugins",
+     "does": "Cursor 官方的外掛規格與一批常見開發工具、服務的官方外掛",
+     "forWho": "使用 Cursor 編輯器、想擴充功能的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要 Cursor 編輯器",
+     "language": "TypeScript",
+     "stars": 22091,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "superdesigndev/treg",
+     "does": "給 AI 代理用的工具市集，登入後各種工具就能直接被代理呼叫",
+     "forWho": "想讓 AI 代理快速用到更多工具的人",
+     "tryIt": "終端機輸入 curl -fsSL https://treg.to/install.sh | sh，再執行 treg 登入",
+     "warn": "需要註冊登入服務，會替代理開放工具權限",
+     "language": "Python",
+     "stars": 10438,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "nlohmann/json",
+     "does": "C++ 最常用的 JSON 函式庫，單一標頭檔就能解析與產生 JSON，語法像 Python",
+     "forWho": "寫 C++ 需要處理 JSON 的人",
+     "tryIt": "下載單一檔案 json.hpp 加進專案，或用 CMake FetchContent 引入",
+     "warn": "只適用 C++ 專案",
+     "language": "C++",
+     "stars": 51138,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "solidjs/solid",
+     "does": "不用虛擬 DOM、以訊號驅動更新的網頁介面框架，語法像 React 但更快",
+     "forWho": "想嘗試 React 之外前端框架的人",
+     "tryIt": "終端機輸入 npx degit solidjs/templates/solid-v2/basic my-app，再 npm install",
+     "language": "TypeScript",
+     "stars": 37105,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "visgl/deck.gl",
+     "does": "用 WebGL2 在瀏覽器畫大量資料的視覺化框架，常用來做地圖與 3D 圖層",
+     "forWho": "要做地圖或大型資料視覺化的前端開發者",
+     "tryIt": "終端機輸入 npm install deck.gl；Python 使用者可 pip install pydeck",
+     "language": "TypeScript",
+     "stars": 14867,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "micromatch/picomatch",
+     "does": "快速精準的 JavaScript glob 比對函式庫，支援大括號、extglob 等 Bash 寫法",
+     "forWho": "需要在 Node 專案比對檔案路徑樣式的人",
+     "tryIt": "終端機輸入 npm install --save picomatch",
+     "warn": "純函式庫，要在程式裡呼叫",
+     "language": "JavaScript",
+     "stars": 1354,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "egoist/mygo",
+     "does": "用 Go 開發桌面應用，可選原生介面或網頁前端，也能打包到手機",
+     "forWho": "想用 Go 做桌面或手機 App 的人",
+     "tryIt": "終端機輸入 bunx mygo-cli init my-app，或 npx mygo-cli init my-app",
+     "warn": "需要安裝 Bun 或 Node.js",
+     "language": "Go",
+     "stars": 7636,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "chrisryugj/kordoc",
+     "does": "把韓國公文常用的 HWP、PDF、Office 與掃描圖轉成 Markdown，也能反向產生 HWPX，可當 CLI 或 MCP 伺服器",
+     "forWho": "需要讓 AI 讀韓文公文與表單的人",
+     "tryIt": "終端機輸入 npx kordoc，或 npm install kordoc",
+     "warn": "文件格式以韓國公文為主，介紹為韓文",
+     "language": "TypeScript",
+     "stars": 3249,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "0xPlaygrounds/rig",
+     "does": "用 Rust 打造模組化、可擴充的 LLM 應用的函式庫",
+     "forWho": "想用 Rust 開發 AI 應用的人",
+     "tryIt": "終端機輸入 cargo install rig",
+     "warn": "還沒到 1.0，版本更新可能改動介面",
+     "language": "Rust",
+     "stars": 9399,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "fzakaria/tabernetes",
+     "does": "一個有趣的實驗：讓 Kubernetes 叢集的節點全是瀏覽器分頁",
+     "forWho": "對 Kubernetes 與瀏覽器技巧好奇的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "實驗性質專案，不適合正式環境",
+     "language": "Go",
+     "stars": 369,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "datazip-inc/olake-go",
+     "does": "把 Postgres、MySQL、MongoDB、Kafka、S3 等資料來源同步到 Apache Iceberg 與 Parquet 的開源工具，附管理網頁",
+     "forWho": "需要把資料庫搬到資料湖的資料工程師",
+     "tryIt": "照 README 用 Docker Compose 一行指令啟動 OLake UI 管理介面",
+     "warn": "需要 Docker 與 Docker Compose",
+     "language": "Go",
+     "stars": 2598,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "huladabang/luci-theme-maofan",
+     "does": "OpenWrt / ImmortalWrt 路由器的極簡主題，附家用網路儀表板",
+     "forWho": "用 OpenWrt 路由器想換介面的人",
+     "tryIt": "在路由器 SSH 執行 README 提供的 install.sh 安裝指令",
+     "warn": "需要 OpenWrt 24.10 以上，改動路由器介面請先備份",
+     "language": "JavaScript",
+     "stars": 519,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Tencent/LoopForge",
+     "does": "自架的工作流程平台，用腳本與人工核准關卡協調 CodeBuddy、Codex、Claude Code 交付程式",
+     "forWho": "想自架 AI 寫程式流程管控的團隊",
+     "tryIt": "先 clone 專案，再執行 README 的 ./start.sh，會檢查並安裝 Docker 等需求",
+     "warn": "本機版已預告停止維護，需要 Docker",
+     "language": "Go",
+     "stars": 6405,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "mastra-ai/mastra",
+   "title": "手把手用 TypeScript 與 Mastra 打造 AI 代理（英文）",
+   "source": "Arize AI",
+   "yt": "eNbza7cBL0U"
+  },
+  {
+   "repo": "solidjs/solid",
+   "title": "Fireship 百秒帶你看懂 Solid 為何能不靠虛擬 DOM 跑得快（英文）",
+   "source": "Fireship",
+   "yt": "hw3Bx5vxKl0"
+  },
+  {
+   "repo": "agentscope-ai/agentscope",
+   "title": "AgentScope 1.0 開發教學：實作能操作瀏覽器的 AI 代理（英文）",
+   "source": "Tongyi Lab",
+   "yt": "prEmGlCkR6E"
+  },
+  {
+   "repo": "visgl/deck.gl",
+   "title": "用 deck.gl 搭配 React 做出 3D 地圖資料視覺化（英文）",
+   "source": "Reactadelphia",
+   "yt": "_WK9JnB7yO8"
+  },
+  {
+   "repo": "nlohmann/json",
+   "title": "十五分鐘學會在 C++ 用 nlohmann/json 處理 JSON（英文）",
+   "source": "Asa",
+   "yt": "Sa8bdVogGIo"
+  },
+  {
+   "repo": "chrisryugj/kordoc",
+   "title": "kordoc 公開基準測試結果：看韓文公文轉換準確度（韓文）",
+   "source": "딴짓하는 류주임",
+   "yt": "9kRbwiTRQLs"
+  }
+ ]
+}
