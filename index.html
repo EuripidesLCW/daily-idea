@@ -438,7 +438,7 @@ async function renderToday() {
     const demo = okVid({ yt: r.demo }) ? `<button class="vdemo" type="button" data-yt="${r.demo}" aria-label="播放示範影片：${esc(r.repo)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>示範影片</button>` : '';
     return `${liOpen(x)}${demo ? `<div class="dwrap">${nmedia(x, g)}${demo}</div>` : nmedia(x, g)}<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(r.repo)}</a><p class="sum">${esc(r.does)}</p>
       <div class="how"><div class="fit"><b>適合</b>${esc(r.forWho)}</div><div class="try"><b>怎麼試</b>${esc(r.tryIt)}</div><div class="warn">${r.warn ? '⚠ ' + esc(r.warn) : ''}</div></div>
-      <div class="meta">${[r.language, '★ ' + k(r.stars), `${r.since === 'weekly' ? '本週' : r.since === 'monthly' ? '本月' : '今天'} +${k(r.gained)}`].filter(Boolean).map(esc).join('・')}</div></li>`;
+      <div class="meta">${[r.language, '★ ' + k(r.stars), r.since === 'new' ? '新專案' : r.gained ? `${r.since === 'weekly' ? '本週' : r.since === 'monthly' ? '本月' : '今天'} +${k(r.gained)}` : ''].filter(Boolean).map(esc).join('・')}</div></li>`;
   };
   // Each category shows FOLD cards; the rest are only built on tap, so old Safari (no lazy images) loads fewer previews.
   const FOLD = 5;
