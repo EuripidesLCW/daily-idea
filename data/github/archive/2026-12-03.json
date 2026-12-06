@@ -1,0 +1,2598 @@
+{
+ "fetched": "2026-12-03T00:00:00.000Z",
+ "repos": [
+  {
+   "repo": "elementalsouls/Claude-BugHunter",
+   "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+   "language": "Python",
+   "stars": 35856,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "/plugin marketplace add elementalsouls/Claude-BugHunter",
+    "/plugin install claude-bughunter@elementalsouls",
+    "The per-class `hunt-*` skills address gap-zero (*\"what should I look for in webapps\"*) — the original 24 codifying patterns from 681 disclosed HackerOne reports"
+   ]
+  },
+  {
+   "repo": "HKUDS/CLI-Anything",
+   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "language": "Python",
+   "stars": 71465,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "**🌐 [CLI-Hub](https://hkuds.github.io/CLI-Anything/)**: `pip install cli-anything-hub` then `cli-hub install ` — browse, install, and manage all community-buil",
+    "- **2026-05-19** 🛠️ Existing harnesses got a quality/security pass — **Zoom** downloads recordings from direct URLs (#294), **Obsidian** search now uses the Lo",
+    "- **2026-04-18** 🧩 **All SKILL.md files are now being unified under the top-level `skills/` directory** — every CLI skill can be installed from one canonical s",
+    "- **2026-04-16** 📈 **Unreal Insights CLI** expanded — added background capture session control (`capture start/status/snapshot/stop`), engine-root-matched `Unr"
+   ]
+  },
+  {
+   "repo": "jingyaogong/minimind",
+   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "language": "Python",
+   "stars": 75788,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "cd minimind && pip install -r requirements.txt -i https://mirrors.aliyun.com/pypi/simple",
+    "modelscope download --model gongjy/minimind-3 --local_dir ./minimind-3",
+    "# 可能需要`python>=3.10`，安装 `pip install streamlit`",
+    "如需安装或更换 PyTorch 版本，可参考 [torch_stable](https://download.pytorch.org/whl/torch_stable.html) 与[链接](https://blog.csdn.net/weixin_45456738/article/details/141029610?"
+   ]
+  },
+  {
+   "repo": "mvanhorn/last30days-skill",
+   "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+   "language": "Python",
+   "stars": 81418,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "/plugin marketplace add mvanhorn/last30days-skill",
+    "/plugin install last30days",
+    "npx skills add mvanhorn/last30days-skill -g",
+    "See the [latest release](https://github.com/mvanhorn/last30days-skill/releases/latest) for the current published version and [CHANGELOG.md](CHANGELOG.md) for ve"
+   ]
+  },
+  {
+   "repo": "Tracer-Cloud/opensre",
+   "description": "The open-source agent for CI/CD reliability.",
+   "language": "Python",
+   "stars": 18268,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "curl -fsSL https://install.opensre.com | bash -s -- -gh"
+   ]
+  },
+  {
+   "repo": "XiaoYouChR/Ghost-Downloader-3",
+   "description": "The only downloader you need. 下载器的集大成者。",
+   "language": "Python",
+   "stars": 24947,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Access global residential IPs for cross-region downloads, web scraping, and automation. Enjoy non-expiring traffic, flexible rotating and sticky sessions, preci",
+    "Swiftproxy provides 90M+ real residential IPs across 220+ locations worldwide, helping users access global content and manage location-specific network connecti",
+    "IPStar provides 90M+ legally sourced, genuine residential IPs across 190+ countries, with a 99.9%+ success rate, ultra-high concurrency, and HTTP(S)/SOCKS5 supp",
+    "## The only downloader you need"
+   ],
+   "readmeVideos": [
+    {
+     "yt": "QQRa8nDmNbc",
+     "title": "The only downloader you need | Ghost Downloader",
+     "channel": "晓游"
+    }
+   ]
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "language": "Python",
+   "stars": 22621,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Download",
+    "Finished clip — source attribution, 9:16 crop, captions, and one-click Download / Publish / Redo",
+    "| **Desktop app (easiest)** | Download `.dmg` / `-setup.exe` from [Releases](https://github.com/zhouxiaoka/autoclip/releases/latest) | Apple Silicon macOS or Wi",
+    "| **AI agents / CLI / MCP** | `uvx autoclip-mcp` or `npx skills add zhouxiaoka/autoclip` | Python 3.10+ (3.11 recommended) & FFmpeg |"
+   ],
+   "readmeVideos": [
+    {
+     "yt": "A_156w0aYtU",
+     "title": "Bill Gates: A.I. ‘Makes Nuclear Weapons Look Like Nothing’ | The Ezra Klein Show",
+     "channel": "The Ezra Klein Show"
+    },
+    {
+     "yt": "OhOmLqR5nN4",
+     "title": "AI Experts Debate: The AI Labs Are Lying To Everyone, Is There A 99% Chance Of Human Extinction?",
+     "channel": "The Diary Of A CEO"
+    },
+    {
+     "yt": "DuRcrbP3kag",
+     "title": "The Next 36 Months Will Change Everything - Tony Robbins (4K)",
+     "channel": "Chris Williamson"
+    },
+    {
+     "yt": "OJV8AaWCxQQ",
+     "title": "Andrew Garfield | Good Hang with Amy Poehler",
+     "channel": "Good Hang with Amy Poehler"
+    },
+    {
+     "yt": "jZh55CQwSh8",
+     "title": "How Sam Altman Actually Uses Dots to Run OpenAI and His Life",
+     "channel": "Every"
+    }
+   ]
+  },
+  {
+   "repo": "Imbad0202/academic-research-skills",
+   "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+   "language": "Python",
+   "stars": 59822,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "/plugin marketplace add Imbad0202/academic-research-skills",
+    "/plugin install academic-research-skills",
+    "/plugin marketplace add Imbad0202/academic-research-skills",
+    "/plugin install academic-research-skills"
+   ]
+  },
+  {
+   "repo": "wshobson/agents",
+   "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+   "language": "Python",
+   "stars": 43280,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "[`plugin-eval`](plugins/plugin-eval/) also provides static skill checks without model calls. For example:",
+    "uv run --project plugins/plugin-eval plugin-eval score plugins/python-development/skills/python-testing-patterns --depth quick",
+    "The LLM judge and Monte Carlo layers are experimental and are not validated against human labels. Their scores describe model assessments and repeated simulatio",
+    "See the [plugin catalog](docs/plugins.md) for all 93 plugins and the [usage guide](docs/usage.md) for commands and examples."
+   ]
+  },
+  {
+   "repo": "apache/airflow",
+   "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+   "language": "Python",
+   "stars": 47854,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "if needed. This means that `pip install apache-airflow` will not work from time to time or will",
+    "pip install 'apache-airflow==3.4.0' \\",
+    "pip install 'apache-airflow[postgres,google]==3.4.0' \\",
+    "and our official source code releases:"
+   ]
+  },
+  {
+   "repo": "microsoft/markitdown",
+   "description": "Python tool for converting files and office documents to Markdown.",
+   "language": "Python",
+   "stars": 200097,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "uv venv --python=3.12 .venv",
+    "# NOTE: Be sure to use 'uv pip install' rather than just 'pip install' to install packages in this virtual environment",
+    "To install MarkItDown, use pip: `pip install 'markitdown[all]'`. Alternatively, you can install it from the source:",
+    "pip install -e 'packages/markitdown[all]'"
+   ]
+  },
+  {
+   "repo": "SWE-agent/mini-swe-agent",
+   "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
+   "language": "Python",
+   "stars": 10361,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "pip install uv && uvx mini-swe-agent",
+    "pip install pipx && pipx ensurepath && pipx run mini-swe-agent",
+    "pip install mini-swe-agent",
+    "cd mini-swe-agent && pip install -e ."
+   ]
+  },
+  {
+   "repo": "pytorch/torchtitan",
+   "description": "A PyTorch native platform for training generative AI models",
+   "language": "Python",
+   "stars": 6063,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "- **[2025/10]** We released `torchtitan` [v0.2.0](https://github.com/pytorch/torchtitan/releases).",
+    "pip install --pre torch --index-url https://download.pytorch.org/whl/nightly/cu132",
+    "pip install -r requirements.txt",
+    "**2. Train a debug model.** It uses the tokenizer bundled with the tests, so no download is needed."
+   ],
+   "readmeVideos": [
+    {
+     "yt": "VYWRjcUqW6w",
+     "title": "Lecture 39: Torchtitan",
+     "channel": "GPU MODE"
+    }
+   ]
+  },
+  {
+   "repo": "awslabs/cli-agent-orchestrator",
+   "description": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
+   "language": "Python",
+   "stars": 1904,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Install the current `main` branch as a uv tool:",
+    "uv tool install git+https://github.com/awslabs/cli-agent-orchestrator.git@main --upgrade",
+    "- [Updating CAO](docs/updating.md): update an installed uv tool.",
+    "surface — the CLI, TUI, web panel, and the `/plugins*` HTTP routes — is built"
+   ]
+  },
+  {
+   "repo": "vllm-project/vllm-ascend",
+   "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+   "language": "Python",
+   "stars": 3220,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "- [2026/10] We released the new official version [v0.30.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0)! Please follow the [official guide]",
+    "- [2026/08] We released the new official version [v0.23.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.23.0)! Please follow the [official guide]",
+    "- [2026/05] We released the new official version [v0.18.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.18.0)! Please follow the [official guide]",
+    "- [2026/02] We released the new official version [v0.13.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.13.0)! Please follow the [official guide]"
+   ]
+  },
+  {
+   "repo": "FlashML-org/FreeVideo",
+   "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
+   "language": "Python",
+   "stars": 5990,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "- **2026-11-10** · **[v0.5.0](https://github.com/FlashML-org/FreeVideo/releases/tag/v0.5.0): H3 Image.** Pictures up to 16 MP locally, from 8 GB of VRAM.",
+    "- **2026-10-13** · **[v0.4.0](https://github.com/FlashML-org/FreeVideo/releases/tag/v0.4.0): AI agents, minute-long videos and an editing view.** Let an AI agen",
+    "- **2026-10-07** · **[v0.3.2](https://github.com/FlashML-org/FreeVideo/releases/tag/v0.3.2): preview first.** See a half-resolution preview first and finish onl",
+    "- **2026-10-07** · **[v0.3.0](https://github.com/FlashML-org/FreeVideo/releases/tag/v0.3.0): a faster int8 model.** GeForce and RTX 30-series cards switch to in"
+   ]
+  },
+  {
+   "repo": "superdesigndev/treg",
+   "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+   "language": "Python",
+   "stars": 10438,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "curl -fsSL https://treg.to/install.sh | sh",
+    "/plugin marketplace add superdesigndev/treg",
+    "/plugin install treg@treg",
+    "treg and sign in; the tools appear after it. Other agents: `npx skills add superdesigndev/treg -s treg`"
+   ]
+  },
+  {
+   "repo": "p-e-w/heretic",
+   "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "language": "Python",
+   "stars": 45983,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "[![Model and download statistics](https://github.com/user-attachments/assets/c9b5a660-7ef9-43c7-991c-fd9d63ea8bd8)](https://heretic.sdad.pro/)",
+    "pip install -U heretic-llm",
+    "a class name (`path/to/plugin.py:MyScorerClass`). You do **not** have to modify"
+   ]
+  },
+  {
+   "repo": "samuelgursky/davinci-resolve-mcp",
+   "description": "MCP server integration for DaVinci Resolve Studio",
+   "language": "Python",
+   "stars": 4622,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "npx davinci-resolve-mcp setup",
+    "Primary entry: [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json)",
+    "([Claude Code marketplace reference](https://code.claude.com/docs/en/plugins/marketplace-reference)).",
+    "pyenv, uv and conda land in neither, so the script silently never appears in the"
+   ]
+  },
+  {
+   "repo": "github/spec-kit",
+   "description": "💫 Toolkit to help you get started with SDD or any other process!",
+   "language": "Python",
+   "stars": 154157,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "| Access private catalogs and component downloads | [Authentication](https://github.github.io/spec-kit/reference/authentication.html) |",
+    "uv tool install specify-cli",
+    "- [Installation](https://github.github.io/spec-kit/installation.html) for pinned releases, other installers, CI, and troubleshooting."
+   ],
+   "readmeVideos": [
+    {
+     "yt": "8hHCpNVLhmI",
+     "title": "Open Source Friday: Spec Kit part 2",
+     "channel": "GitHub"
+    },
+    {
+     "yt": "2IArMAhkJcE",
+     "title": "Open Source Friday with Spec-Kit",
+     "channel": "GitHub"
+    }
+   ]
+  },
+  {
+   "repo": "phone-harness/phone-harness",
+   "description": "let your agent control your phone",
+   "language": "Python",
+   "stars": 6812,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Install or upgrade phone-harness to the latest stable version with uv using Python 3.12, register the skill from `phone-harness skill`, then read https://github"
+   ]
+  },
+  {
+   "repo": "odoo/odoo",
+   "description": "Odoo. Open Source Apps To Grow Your Business.",
+   "language": "Python",
+   "stars": 56345,
+   "gained": 0,
+   "since": "daily"
+  },
+  {
+   "repo": "agentscope-ai/agentscope",
+   "description": "Build and run agents you can see, understand and trust.",
+   "language": "Python",
+   "stars": 37249,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "uv pip install agentscope",
+    "uv pip install -e .",
+    "pnpm install"
+   ]
+  },
+  {
+   "repo": "google-research/paper-orchestra",
+   "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
+   "language": "Python",
+   "stars": 7361,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "pip install -r requirements.txt",
+    "Once available, you should download the dataset and place it under the `datasets/` directory."
+   ]
+  },
+  {
+   "repo": "datazip-inc/olake-go",
+   "description": "OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc/olake. Table maintenance lives in datazip-inc/olake-fusion.",
+   "language": "Go",
+   "stars": 2598,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "- 🖥️ **Self-serve UI**: Deploy via Docker Compose and sync in minutes",
+    "OLake UI is a web-based interface for managing OLake Go jobs, sources, destinations and configurations. You can run the entire OLake Go stack (UI, Backend, and ",
+    "curl -sSL https://raw.githubusercontent.com/datazip-inc/olake-ui/master/docker-compose-v1.yml | docker compose -f - up -d"
+   ]
+  },
+  {
+   "repo": "vxcontrol/pentagi",
+   "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+   "language": "Go",
+   "stars": 35789,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "- **How to install.** An interactive installer for Linux, macOS and Windows sets PentAGI up with Docker Compose — see [Quick Start](#quick-start).",
+    "- Quick Deployment. Easy setup through [Docker Compose](https://docs.docker.com/compose/) with comprehensive environment configuration.",
+    "- The current flow report UI supports web view, copy to clipboard, Markdown download, and PDF download. JSON flow-report export is not documented as a supported",
+    "- Docker and Docker Compose (or Podman - see [Podman configuration](#running-pentagi-with-podman))"
+   ],
+   "readmeVideos": [
+    {
+     "yt": "R70x5Ddzs1o",
+     "title": "PentAGI overview",
+     "channel": "VXControl"
+    }
+   ]
+  },
+  {
+   "repo": "Tencent/LoopForge",
+   "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+   "language": "Go",
+   "stars": 6405,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Install **Git** and clone the repository first. The installer checks Docker, Compose, Python 3 and curl and offers to install missing components. Python/curl in",
+    "If downloads from `ghcr.io` stall, `./start.sh` and `./start.sh pull` time `ghcr.io` against the Nanjing University mirror [ghcr.nju.edu.cn](https://doc.nju.edu",
+    "| **Chat workbench** | Main Bot with per-conversation executor, model and permission mode. `@` references for roles, skills, requirements, LOOPs and repositorie",
+    "> **Deprecated — planned sunset (Local only).** LoopForge Local (`loopforge-cli`) is planned to be sunset and is no longer actively maintained (no new features "
+   ]
+  },
+  {
+   "repo": "agent-substrate/substrate",
+   "description": "Agent Substrate: the core system",
+   "language": "Go",
+   "stars": 8829,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "### Supported Kubernetes Releases",
+    "Currently we aim to support the [latest stable release](https://kubernetes.io/releases/) of Kubernetes, and the previous minor release.",
+    "go install ./cmd/kubectl-ate",
+    "curl -X POST -i http://localhost:8000/"
+   ],
+   "readmeVideos": [
+    {
+     "yt": "ZEzkCFJkzjY",
+     "title": "Agent Substrate OSS Launch Demo",
+     "channel": "agent-substrate"
+    }
+   ]
+  },
+  {
+   "repo": "getarcaneapp/arcane",
+   "description": "Modern Docker Management, Designed for Everyone",
+   "language": "Go",
+   "stars": 10885,
+   "gained": 0,
+   "since": "daily"
+  },
+  {
+   "repo": "multica-ai/multica",
+   "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
+   "language": "Go",
+   "stars": 59305,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "[Website](https://multica.ai) · [Docs](https://multica.ai/docs) · [Quickstart](https://multica.ai/docs/cloud-quickstart) · [Download](https://multica.ai/downloa",
+    "- **[Self-host everything](SELF_HOSTING.md) →** Docker Compose or Helm, on your own infrastructure.",
+    "- **Web, [desktop](https://multica.ai/docs/desktop-app), and [mobile](https://multica.ai/docs/mobile-app) →** The same workspace on macOS, Windows, Linux, iPhon",
+    "- **Desktop** — download **[Multica Desktop](https://multica.ai/download)** for macOS, Windows, or"
+   ]
+  },
+  {
+   "repo": "opensandbox-group/OpenSandbox",
+   "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
+   "language": "Go",
+   "stars": 18194,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "- Python 3.10+ and [`uv`](https://docs.astral.sh/uv/) (for zero-setup `uvx` / `uv run` execution)",
+    "uvx opensandbox-server init-config ~/.sandbox.toml --example docker",
+    "uvx opensandbox-server",
+    "# uvx opensandbox-server -h"
+   ]
+  },
+  {
+   "repo": "nats-io/nats-server",
+   "description": "High-Performance server for NATS.io, the cloud and edge native messaging system.",
+   "language": "Go",
+   "stars": 21359,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "[NATS](https://nats.io) is a simple, secure and performant communications system for digital systems, services and devices. NATS is part of the Cloud Native Com",
+    "[![License][License-Image]][License-Url] [![Build][Build-Status-Image]][Build-Status-Url] [![Release][Release-Image]][Release-Url] [![Slack][Slack-Image]][Slack",
+    "[Release-Url]: https://github.com/nats-io/nats-server/releases/latest",
+    "[GitHub-Release]: https://github.com/nats-io/nats-server/releases/"
+   ],
+   "readmeVideos": [
+    {
+     "yt": "sm63oAVPqAM",
+     "title": "Derek Collison  - NATS: A new nervous system for distributed cloud platforms - SCALE 13x",
+     "channel": "Southern California Linux Expo"
+    }
+   ]
+  },
+  {
+   "repo": "gastownhall/beads",
+   "description": "Beads - A memory upgrade for your coding agent",
+   "language": "Go",
+   "stars": 29428,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "curl -fsSL https://raw.githubusercontent.com/gastownhall/beads/main/scripts/install.sh | bash",
+    "brew install beads # macOS / Linux (recommended)",
+    "npm install -g @beads/bd # Node.js users",
+    "**Other methods:** [install script](docs/getting-started/installation.md#quick-install-script-all-platforms) | [go install](docs/getting-started/installation.md"
+   ]
+  },
+  {
+   "repo": "jiwoochris/artex-global",
+   "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+   "language": "Go",
+   "stars": 6035,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "> If you do not agree to this warning and to the [usage restrictions and disclaimer](#license-and-disclaimer) below, do not download or use this repository.",
+    "## Quick start (Docker Compose)",
+    "> **Prerequisites:** Docker and Docker Compose. The database is **PostgreSQL**, brought up by compose. Exploration requires an **LLM** (`ANTHROPIC_API_KEY` or `",
+    "docker compose up -d # brings up the artex image + postgres together"
+   ]
+  },
+  {
+   "repo": "TencentCloud/CubeSandbox",
+   "description": "Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents.",
+   "language": "Go",
+   "stars": 13560,
+   "gained": 0,
+   "since": "daily"
+  },
+  {
+   "repo": "Autumn-27/ScopeSentry",
+   "description": "ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive information discovery, vulnerability scanning, distributed nodes",
+   "language": "Go",
+   "stars": 2819,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "- Plugin Market: [Plugin Market](https://plugin.scope-sentry.top/en)",
+    "![alt text](docs/images/plugin-cn.png)",
+    "![alt text](docs/images/plugin-m-en.png)"
+   ]
+  },
+  {
+   "repo": "egoist/mygo",
+   "description": "Develop desktop apps with native UI or web frontend in Go",
+   "language": "Go",
+   "stars": 7636,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "an emulator or a device, and builds for the App Store and Google Play.",
+    "bunx mygo-cli init my-app # or: npx mygo-cli init my-app"
+   ]
+  },
+  {
+   "repo": "putyy/res-downloader",
+   "description": "视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载!",
+   "language": "Go",
+   "stars": 21780,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "res-downloader",
+    "- 🧩 [最新版](https://github.com/putyy/res-downloader/releases) ｜ [Mini版 使用默认浏览器展示UI](https://github.com/putyy/resd-mini) ｜ [Electron旧版 支持Win7](https://github.com/",
+    "- 🆕 [GitHub 下载](https://github.com/putyy/res-downloader/releases)",
+    "- [Neat Download Manager](https://www.neatdownloadmanager.com/index.php/en/)"
+   ]
+  },
+  {
+   "repo": "janhq/jan",
+   "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+   "language": "Rust",
+   "stars": 46489,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Jan is bringing the best of open-source AI in an easy-to-use product. Download and run LLMs with **full control** and **privacy**.",
+    "The easiest way to get started is by downloading one of the following versions for your respective operating system:",
+    "Download",
+    "jan.exe"
+   ]
+  },
+  {
+   "repo": "oxc-project/tsrs",
+   "description": "Rust port of the TypeScript 7 type checker",
+   "language": "Rust",
+   "stars": 3621,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Releases publish to npm's `latest` tag, and `tsrs --version` and npm metadata name the exact TypeScript version and",
+    "commit. [Versioning and releases](https://github.com/oxc-project/tsrs/blob/main/docs/RELEASING_CRATES.md#versioning)"
+   ]
+  },
+  {
+   "repo": "malisper/pgrust",
+   "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
+   "language": "Rust",
+   "stars": 6417,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "**On your machine:** download a release tarball from",
+    "| [`pgrust-0.4-beta-linux-x86_64.tar.gz`](https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-linux-x86_64.tar.gz) | any x86-64 CPU |",
+    "| [`pgrust-0.4-beta-linux-aarch64.tar.gz`](https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-linux-aarch64.tar.gz) | any 64-bit Arm CPU |",
+    "| [`pgrust-0.4-beta-linux-x86_64-znver3.tar.gz`](https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-linux-x86_64-znver3.tar.gz) | tuned for AMD Zen 3 and ne"
+   ],
+   "readmeVideos": [
+    {
+     "yt": "7L_nG3EBjck",
+     "title": "This software factory is rewriting Postgres in Rust",
+     "channel": "The SF Database Meetup"
+    }
+   ]
+  },
+  {
+   "repo": "pola-rs/polars",
+   "description": "Extremely fast Query Engine for DataFrames, written in Rust",
+   "language": "Rust",
+   "stars": 40768,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "[I/O and Expression plugins](https://docs.pola.rs/user-guide/plugins/)",
+    "pip install polars",
+    "2. Install [maturin](https://maturin.rs/): `pip install maturin`",
+    "named `polars`, so you can `pip install polars` and `import polars`."
+   ]
+  },
+  {
+   "repo": "t8y2/dbx",
+   "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+   "language": "Rust",
+   "stars": 32528,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "x6.ai connects Claude, GPT, Gemini, Grok, and 100+ mainstream models, including leading Chinese models, with a single API key, with a guaranteed cache hit rate ",
+    "No Java JRE. No Python venv. No bundled Chromium. DBX ships as a single small binary — download, install, connect. DBeaver needs Java; TablePlus is Freemium. DB",
+    "- **Build your own** — Go / TypeScript SDKs with `npx @dbx-app/plugin-cli` scaffolding; publish to the Marketplace via [`t8y2/dbx-store`](https://github.com/t8y",
+    "npx @dbx-app/mcp-server"
+   ]
+  },
+  {
+   "repo": "juspay/hyperswitch",
+   "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+   "language": "Rust",
+   "stars": 45978,
+   "gained": 0,
+   "since": "daily"
+  },
+  {
+   "repo": "lbjlaq/Antigravity-Manager",
+   "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+   "language": "Rust",
+   "stars": 35024,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "## 📦 Editions & Quick Download",
+    "| Edition / Channel | Positioning | Best For | Direct Download / Homebrew |",
+    "| **🚀 Antigravity Tools (Stable)** | Full AI protocol proxy & relay gateway (`main`) | Local OpenAI / Anthropic Claude / Gemini API conversion, Docker & headle",
+    "| **🧪 Antigravity Tools (Beta Preview)** | Early-access preview builds (`beta`) | Testing upcoming model routing & protocol adaptations | **[Download Preview]("
+   ]
+  },
+  {
+   "repo": "SaladDay/cc-switch-cli",
+   "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
+   "language": "Rust",
+   "stars": 5671,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "curl -fsSL https://github.com/SaladDay/cc-switch-cli/releases/latest/download/install.sh | bash",
+    "This installs `cc-switch.exe` to `%LOCALAPPDATA%\\cc-switch` and adds that directory to your user PATH. `CC_SWITCH_INSTALL_DIR` and `CC_SWITCH_FORCE` work the sa",
+    "If you previously copied `cc-switch.exe` into `C:\\Windows\\System32`, delete that copy (from an administrator terminal); otherwise it takes precedence over the n",
+    "# Download Universal Binary (recommended, supports Apple Silicon + Intel)"
+   ]
+  },
+  {
+   "repo": "0xPlaygrounds/rig",
+   "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
+   "language": "Rust",
+   "stars": 9399,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "cargo install rig",
+    "- `/plugins` lists the plugins and turns each one on or off.",
+    "[plugin guide](crates/rig-harness/PLUGINS.md) shows how to write a plugin.",
+    "Rig is pre-1.0, so releases break APIs. The [changelog](CHANGELOG.md) and"
+   ]
+  },
+  {
+   "repo": "rtk-ai/rtk",
+   "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+   "language": "Rust",
+   "stars": 88970,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "brew install rtk",
+    "**Windows, with winget**",
+    "winget install rtk-ai.rtk",
+    "curl -fsSL https://raw.githubusercontent.com/rtk-ai/rtk/refs/heads/master/install.sh | sh"
+   ]
+  },
+  {
+   "repo": "rustdesk/rustdesk",
+   "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+   "language": "Rust",
+   "stars": 133574,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "[**BINARY DOWNLOAD**](https://github.com/rustdesk/rustdesk/releases)",
+    "[**NIGHTLY BUILD**](https://github.com/rustdesk/rustdesk/releases/tag/nightly)",
+    "alt=\"Get it on F-Droid\"",
+    "height=\"80\">](https://f-droid.org/en/packages/com.carriez.flutter_hbb)"
+   ]
+  },
+  {
+   "repo": "perspective-dev/perspective",
+   "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
+   "language": "Rust",
+   "stars": 12043,
+   "gained": 0,
+   "since": "daily",
+   "readmeVideos": [
+    {
+     "yt": "lDpIu4dnp78",
+     "title": "Streaming Cross-Sectional Data Visualization with Perspective + Spark",
+     "channel": "Databricks"
+    },
+    {
+     "yt": "IO-HJsGdleE",
+     "title": "Junyuan Tan - Streaming, cross-sectional data visualization in Jupyterlab | JupyterCon 2020",
+     "channel": "JupyterCon"
+    },
+    {
+     "yt": "no0qChjvdgQ",
+     "title": "FINOS Open Source in Fintech Meetup | Build an Order Book Simulation With Perspective | March 21",
+     "channel": "FINOS"
+    },
+    {
+     "yt": "0ut-ynvBpGI",
+     "title": "Perspective in 3D - Andrew Stein, The Prospective Company",
+     "channel": "The Linux Foundation"
+    }
+   ]
+  },
+  {
+   "repo": "louis-e/arnis",
+   "description": "Generate any location from the real world in Minecraft with a high level of detail.",
+   "language": "Rust",
+   "stars": 19019,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "This GitHub page and [arnismc.com](https://arnismc.com) are the only official project websites. Do not download Arnis from any other website.",
+    "Download the [latest release](https://github.com/louis-e/arnis/releases/) or [compile](#trophy-open-source) the project on your own.",
+    "After your pull request is merged, I will take care of regularly creating update releases which will include your changes.",
+    "Download Arnis only from the official source https://arnismc.com or https://github.com/louis-e/arnis/. Every other website providing a download and claiming to "
+   ]
+  },
+  {
+   "repo": "wealthfolio/wealthfolio",
+   "description": "A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
+   "language": "Rust",
+   "stars": 9917,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Releases",
+    "⬇️&nbsp;&nbsp;Download for macOS · Windows · Linux",
+    "pnpm install --frozen-lockfile",
+    "The desktop app still announces new releases with their notes, but shows this"
+   ]
+  },
+  {
+   "repo": "ruffle-rs/ruffle",
+   "description": "A Flash Player emulator written in Rust",
+   "language": "Rust",
+   "stars": 19052,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "[Nightly builds](https://ruffle.rs/downloads#nightly-releases) of Ruffle are available for desktop and web platforms.",
+    "sudo apt install pkg-config libasound2-dev libudev-dev libfontconfig-dev libfreetype6-dev libssl-dev default-jre-headless g++",
+    "`brew install --HEAD ruffle-rs/ruffle/ruffle`"
+   ]
+  },
+  {
+   "repo": "openvinotoolkit/openvino",
+   "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+   "language": "C++",
+   "stars": 13814,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Check out the [OpenVINO Cheat Sheet](https://docs.openvino.ai/2026/_static/download/OpenVINO_Quick_Start_Guide.pdf) and [Key Features](https://docs.openvino.ai/",
+    "pip install -U openvino"
+   ]
+  },
+  {
+   "repo": "boykopovar/AnyPS5",
+   "description": "Tool for automatic PS5 executables porting to Linux and Windows",
+   "language": "C++",
+   "stars": 63794,
+   "gained": 0,
+   "since": "daily"
+  },
+  {
+   "repo": "microsoft/BitNet",
+   "description": "Official inference framework for 1-bit LLMs",
+   "language": "C++",
+   "stars": 42720,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "## Model Releases",
+    "- For Windows users, install [Visual Studio 2022](https://visualstudio.microsoft.com/downloads/). In the installer, toggle on at least the following options(thi",
+    "- For Debian/Ubuntu users, you can download with [Automatic installation script](https://apt.llvm.org/)",
+    "pip install -r requirements.txt"
+   ]
+  },
+  {
+   "repo": "carla-simulator/carla",
+   "description": "Open-source simulator for autonomous driving research.",
+   "language": "C++",
+   "stars": 14779,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "[![download](Docs/img/btn/download.webp)](https://github.com/carla-simulator/carla/releases)",
+    "In order to build CARLA, you need access to the CARLA fork of Unreal Engine 5.8. In order to access this repository, you must first link your GitHub account to ",
+    "The setup script will prompt you for your sudo password, in order to install the prerequisites. It will then prompt you for your GitHub credentials in order to ",
+    "This will download and install Unreal Engine 5.8, install the prerequisites and build CARLA. It may take some time to complete and use a significant amount of d"
+   ],
+   "readmeVideos": [
+    {
+     "yt": "q4V9GYjA1pE",
+     "title": "CARLA 0.9.15 release",
+     "channel": "CARLA Simulator"
+    },
+    {
+     "yt": "xfyK03MEZ9Q",
+     "title": "The Conference on Robot Learning 2017",
+     "channel": "Google TechTalks"
+    }
+   ]
+  },
+  {
+   "repo": "intrinsic-ai/intrinsic-core",
+   "description": "Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control framework for industrial robotics.",
+   "language": "C++",
+   "stars": 840,
+   "gained": 0,
+   "since": "daily"
+  },
+  {
+   "repo": "k2-fsa/sherpa-onnx",
+   "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
+   "language": "C++",
+   "stars": 16474,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "- Pre-built Flutter demo apps: [flutter releases][flutter-releases]",
+    "- Pre-built Tauri demo apps: [tauri releases][tauri-releases]",
+    "[flutter-releases]: https://github.com/k2-fsa/sherpa-onnx/releases/tag/flutter",
+    "[tauri-releases]: https://github.com/k2-fsa/sherpa-onnx/releases/tag/tauri"
+   ],
+   "readmeVideos": [
+    {
+     "yt": "KxPKkwxGWZs",
+     "title": "Making robot Paimon, Ep10 \"The AI Part 1\"",
+     "channel": "Melted Cheese"
+    }
+   ]
+  },
+  {
+   "repo": "gabime/spdlog",
+   "description": "Fast C++ logging library.",
+   "language": "C++",
+   "stars": 29940,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "* Debian: `sudo apt install libspdlog-dev`",
+    "* Homebrew: `brew install spdlog`"
+   ]
+  },
+  {
+   "repo": "incoai/splash",
+   "description": "A local inference engine for Apple silicon, built around the model.",
+   "language": "C++",
+   "stars": 3421,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "[Download the Splash desktop app](https://github.com/incoai/splash/releases/latest/download/Splash.dmg)",
+    "brew install incoai/tap/splash",
+    "The first run downloads the model and its matching draft and starts serving",
+    "on `127.0.0.1:8000`. Later starts reuse the downloads; leave room on disk for"
+   ]
+  },
+  {
+   "repo": "hypery11/flipper-tesla-fsd",
+   "description": "Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS dashboard, blind spot alert, high beam strobe, CAN capture, steering mode + more. Works via OBD-II or X179 connector.",
+   "language": "C++",
+   "stars": 1860,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "The easiest way is the official Flipper Apps catalog: in the Flipper mobile app open **Apps** and search for **Tesla Mod**, or install it from [lab.flipper.net/",
+    "1. Open [Releases](https://github.com/hypery11/flipper-tesla-fsd/releases) and download `tesla_mod.fap` from the release you want (betas are marked Pre-release)",
+    "1. Get the flasher: either open the hosted **[Web Flasher](https://hypery11.github.io/flipper-tesla-fsd/install/)**, or download `tesla-flasher.html` from the l",
+    "### Option 1: Download Pre-built FAP"
+   ]
+  },
+  {
+   "repo": "kvcache-ai/Mooncake",
+   "description": "Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.",
+   "language": "C++",
+   "stars": 7200,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "- **Oct 6, 2026**: [TokenSpeed v0.1.1](https://github.com/lightseekorg/tokenspeed/releases/tag/v0.1.1) includes Mooncake Store as an L3 KV cache backend beneath",
+    "- **Sept 17, 2026**: vLLM added [cross-encoder embedding reuse](https://github.com/vllm-project/vllm/pull/56242) through Mooncake Store, complementing its [enco",
+    "- **Aug 28, 2026**: LMDeploy merged [Mooncake Store support](https://github.com/InternLM/lmdeploy/pull/4903), enabling shared KV cache pooling and prefix reuse ",
+    "- **May 9, 2025**: NIXL officially supports Mooncake Transfer Engine as [a backend plugin](https://github.com/ai-dynamo/nixl/blob/main/src/plugins/mooncake/READ"
+   ]
+  },
+  {
+   "repo": "google/perfetto",
+   "description": "Production-grade client-side tracing, profiling, and analysis for complex software systems.",
+   "language": "C++",
+   "stars": 6908,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "curl -O https://raw.githubusercontent.com/google/perfetto/main/tools/record_android_trace",
+    "curl -LO https://get.perfetto.dev/tracebox && chmod +x tracebox",
+    "curl -LO https://raw.githubusercontent.com/google/perfetto/main/test/configs/scheduling.cfg",
+    "curl -LO https://get.perfetto.dev/trace_processor && chmod +x trace_processor"
+   ]
+  },
+  {
+   "repo": "Jetsku/KytyPS5",
+   "description": "Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history and Windows releases.",
+   "language": "C++",
+   "stars": 657,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Windows builds are available under Releases.",
+    "- **Other Linux / macOS / Windows:** `python -m pip install pre-commit`",
+    "- [glslang](https://github.com/KhronosGroup/glslang/releases) (`glslang` or `glslangValidator`) on `PATH`",
+    "The Microsoft C++ compiler (`cl.exe`) is not supported; use `clang-cl`."
+   ]
+  },
+  {
+   "repo": "nlohmann/json",
+   "description": "JSON for Modern C++",
+   "language": "C++",
+   "stars": 51138,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "[`json.hpp`](https://github.com/nlohmann/json/blob/develop/single_include/nlohmann/json.hpp) is the single required file in `single_include/nlohmann` or [releas",
+    "be used to automatically download a release as a dependency at configure time.",
+    "FetchContent_Declare(json URL https://github.com/nlohmann/json/releases/download/v3.12.0/json.tar.xz)",
+    "[Commits by Niels Lohmann](https://github.com/nlohmann/json/commits) and [releases](https://github.com/nlohmann/json/releases) are signed with this [PGP Key](ht"
+   ]
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "language": "JavaScript",
+   "stars": 317666,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "npx ecc-universal@2.2.3 setup",
+    "npx ecc-universal@2.2.3 setup",
+    "6. Start a new Claude Code session and run `/plugin list` to verify that `ecc@ecc` is enabled.",
+    "| npm / npx | `npx ecc-universal@2.2.3 setup` |"
+   ]
+  },
+  {
+   "repo": "sveltejs/svelte",
+   "description": "web development for the rest of us",
+   "language": "JavaScript",
+   "stars": 90288,
+   "gained": 0,
+   "since": "daily"
+  },
+  {
+   "repo": "wonderwhy-er/DesktopCommanderMCP",
+   "description": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
+   "language": "JavaScript",
+   "stars": 10547,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Option 1: Install through npx ⭐ Auto-Updates (Requires Node.js)",
+    "npx @wonderwhy-er/desktop-commander@latest setup",
+    "npx @wonderwhy-er/desktop-commander@latest setup --debug",
+    "**🗑️ Uninstall:** Run `npx @wonderwhy-er/desktop-commander@latest remove`"
+   ],
+   "readmeVideos": [
+    {
+     "yt": "ly3bed99Dy8",
+     "title": "Claude with MCPs Replaced Cursor & Windsurf — How Did That Happen?",
+     "channel": "Eduards Ruzga"
+    }
+   ]
+  },
+  {
+   "repo": "vercel-labs/agent-skills",
+   "description": "Vercel's official collection of agent skills",
+   "language": "JavaScript",
+   "stars": 35539,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "npx skills add vercel-labs/agent-skills"
+   ]
+  },
+  {
+   "repo": "michael-denyer/pstack-claude",
+   "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
+   "language": "JavaScript",
+   "stars": 5315,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/main/pstack) is an opinionated Cursor skill stack that improves agent outcomes. This is a port for ",
+    "This port translates upstream's Cursor skills for Claude Code before installation. [Upstream's Claude Code install](https://github.com/cursor/plugins/tree/ca782",
+    "npx open-pstack",
+    "npm install -g open-pstack"
+   ]
+  },
+  {
+   "repo": "micromatch/picomatch",
+   "description": "Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions. Used by GraphQL, Jest, Astro, Snowpack, Storybook, bulma, Serverless, fdir, Netlify, AWS Amplify, Revogrid, rollup, routify, open-wc, i…",
+   "language": "JavaScript",
+   "stars": 1354,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "npm install --save picomatch",
+    "npm install && npm test",
+    "npm install -g verbose/verb#dev verb-generate-readme && verb"
+   ]
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "language": "JavaScript",
+   "stars": 205897,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "/plugin marketplace add DietrichGebert/ponytail",
+    "/plugin install ponytail@ponytail",
+    "Only install ponytail from `DietrichGebert/ponytail` on GitHub or `@dietrichgebert/ponytail` on npm. It never ships `.exe` or `.dll` files; a copy that does is "
+   ]
+  },
+  {
+   "repo": "openai/codex-plugin-cc",
+   "description": "Use Codex from Claude Code to review code or delegate tasks.",
+   "language": "JavaScript",
+   "stars": 35742,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "/plugin marketplace add openai/codex-plugin-cc",
+    "/plugin install codex@openai-codex",
+    "`/codex:setup` will tell you whether Codex is ready. If Codex is missing and npm is available, it can offer to install Codex for you.",
+    "npm install -g @openai/codex"
+   ]
+  },
+  {
+   "repo": "jquery/jquery",
+   "description": "jQuery JavaScript Library",
+   "language": "JavaScript",
+   "stars": 60193,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "The latest version of jQuery is available at [https://jquery.com/download/](https://jquery.com/download/).",
+    "For Windows, you have to download and install [git](https://git-scm.com/downloads) and [Node.js](https://nodejs.org/en/download/).",
+    "macOS users should install [Homebrew](https://brew.sh/). Once Homebrew is installed, run `brew install git` to install git,",
+    "and `brew install node` to install Node.js."
+   ]
+  },
+  {
+   "repo": "cursor/plugins",
+   "description": "Cursor plugin specification and official plugins",
+   "language": "TypeScript",
+   "stars": 22091,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `."
+   ]
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "language": "TypeScript",
+   "stars": 217550,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "npx -y firecrawl-cli@latest scrape https://firecrawl.dev",
+    "curl -X POST 'https://api.firecrawl.dev/v2/search' \\",
+    "curl -X POST 'https://api.firecrawl.dev/v2/scrape' \\",
+    "curl -X POST 'https://api.firecrawl.dev/v2/scrape' \\"
+   ]
+  },
+  {
+   "repo": "google-labs-code/stitch-skills",
+   "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+   "language": "TypeScript",
+   "stars": 16952,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Claude Code — claude mcp add",
+    "claude mcp add --transport http stitch https://stitch.googleapis.com/mcp \\",
+    "**Option A — Install skills (`npx skills`, broadest platform support)**",
+    "npx skills add google-labs-code/stitch-skills --skill '*'"
+   ]
+  },
+  {
+   "repo": "toeverything/AFFiNE",
+   "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+   "language": "TypeScript",
+   "stars": 82519,
+   "gained": 0,
+   "since": "daily"
+  },
+  {
+   "repo": "bendlang/bend",
+   "description": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
+   "language": "TypeScript",
+   "stars": 26222,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "curl -fsSL https://bend-lang.com/install.sh | sh"
+   ]
+  },
+  {
+   "repo": "appwrite/appwrite",
+   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+   "language": "TypeScript",
+   "stars": 58921,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "docker run -it --rm \\",
+    "docker run -it --rm ^",
+    "docker run -it --rm `",
+    "docker run -it --rm \\"
+   ]
+  },
+  {
+   "repo": "mastra-ai/mastra",
+   "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+   "language": "TypeScript",
+   "stars": 30046,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "After creation, enter the project directory and start the dev server: `npx bgproc start -n -w -- npm run dev`"
+   ]
+  },
+  {
+   "repo": "tianma-if/edgeever",
+   "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
+   "language": "TypeScript",
+   "stars": 4068,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "### Client Downloads",
+    "| **Styled Publishing & Knowledge Sharing** | • **Standalone Knowledge Base Sites & Internal Sharing**: Publish entire notebooks as standalone static websites w",
+    "| **Plugin & Theme Ecosystem** | • **Community Marketplace & Cross-Device Sync**: Install extensions in one click from the official/community marketplace, GitHu",
+    "This workflow will automatically sync future stable releases and fixes."
+   ]
+  },
+  {
+   "repo": "twentyhq/twenty",
+   "description": "The open alternative to Salesforce, designed for AI.",
+   "language": "TypeScript",
+   "stars": 61945,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "npm install -g twenty",
+    "npx skills add https://github.com/twentyhq/twenty/tree/agent-skills --list",
+    "Run Twenty on your own infrastructure with [Docker Compose](https://docs.twenty.com/developers/self-host/capabilities/docker-compose), or contribute locally via",
+    "Star the repo · Discord · Feature requests · Releases · X · LinkedIn · Crowdin · Contribute"
+   ]
+  },
+  {
+   "repo": "hieunc229/mailflare",
+   "description": "Email and Workspace, open-source for Professionals and Teams",
+   "language": "TypeScript",
+   "stars": 8786,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "docker compose up -d --build",
+    "Edit `.env.docker` first to set how mail is received and sent. To skip the build, use the prebuilt image: `docker compose -f docker-compose.image.yml up -d`.",
+    "npm install"
+   ]
+  },
+  {
+   "repo": "colbymchenry/codegraph",
+   "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
+   "language": "TypeScript",
+   "stars": 79669,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "- [Verified releases](#verified-releases)",
+    "curl -fsSL https://raw.githubusercontent.com/colbymchenry/codegraph/main/install.sh | sh",
+    "Already have Node? Use npm instead (works on any version)",
+    "npm i -g @colbymchenry/codegraph"
+   ]
+  },
+  {
+   "repo": "visgl/deck.gl",
+   "description": "WebGL2 powered visualization framework",
+   "language": "TypeScript",
+   "stars": 14867,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "npm install deck.gl",
+    "pip install pydeck"
+   ]
+  },
+  {
+   "repo": "Fission-AI/OpenSpec",
+   "description": "Spec-driven development (SDD) for AI coding assistants.",
+   "language": "TypeScript",
+   "stars": 76540,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "curl -fsSL https://openspec.dev/cli/install.sh | sh",
+    "Prefer a package manager? `npm install -g @fission-ai/openspec@latest` (needs Node.js 22.20.0 or higher) or the official [Homebrew formula](https://formulae.bre",
+    "npm install -g @fission-ai/openspec@latest"
+   ]
+  },
+  {
+   "repo": "solidjs/solid",
+   "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+   "language": "TypeScript",
+   "stars": 37105,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "npx degit solidjs/templates/solid-v2/basic my-app",
+    "npm install",
+    "npm i solid-js @solidjs/web",
+    "npm i -D vite @solidjs/vite-plugin"
+   ]
+  },
+  {
+   "repo": "NYLLON-SOFTWARE/SignuDoc",
+   "description": "Open-source document signature platform. Not affiliated with DocuSign.",
+   "language": "TypeScript",
+   "stars": 4131,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "Each signer gets a link by email, agrees to use electronic records, and signs with a typed or drawn signature on any phone, tablet or computer. Fields from earl",
+    "npm install"
+   ]
+  },
+  {
+   "repo": "croffasia/itsaplan",
+   "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
+   "language": "TypeScript",
+   "stars": 2986,
+   "gained": 0,
+   "since": "daily"
+  },
+  {
+   "repo": "chrisryugj/kordoc",
+   "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
+   "language": "TypeScript",
+   "stars": 3249,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "npm install kordoc",
+    "CLI는 설치 없이 `npx kordoc`으로 실행합니다. PDF 글은 패키지에 든 wasm 엔진으로 읽습니다. OCR·그림 형식 변환·QR 읽기 의존성은 기본으로 설치되며, `--omit=optional`로 빼면 해당 기능이 제한됩니다.",
+    "| Claude Desktop·Claude Code·Cursor·Codex 등 | `npx -y kordoc setup`: 설치된 클라이언트를 찾아 MCP를 등록합니다 |",
+    "| Agent skills 마켓플레이스 | [아래](#agent-skills) — `.agents/plugins` 지원 에이전트, Codex, Claude Code |"
+   ],
+   "readmeVideos": [
+    {
+     "yt": "9kRbwiTRQLs",
+     "title": "[도구 소개] kordoc 공개 벤치마크 결과",
+     "channel": "딴짓하는 류주임"
+    },
+    {
+     "yt": "Q13GmgDcIw0",
+     "title": "[도구 소개] 한글 문서를 AI가 읽게: kordoc (7월판)",
+     "channel": "딴짓하는 류주임"
+    }
+   ]
+  },
+  {
+   "repo": "anomalyco/opencode",
+   "description": "The open source coding agent.",
+   "language": "TypeScript",
+   "stars": 231406,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "curl -fsSL https://opencode.ai/v2/install | bash",
+    "npm i -g @opencode/cli@latest # or bun/pnpm/yarn",
+    "brew install anomalyco/tap/opencode-v2 # macOS and Linux (recommended, always up to date)",
+    "brew install opencode # macOS and Linux (official brew formula, updated less)"
+   ]
+  },
+  {
+   "repo": "earendil-works/pi",
+   "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+   "language": "TypeScript",
+   "stars": 125890,
+   "gained": 0,
+   "since": "daily",
+   "readmeInstall": [
+    "curl -fsSL https://pi.dev/install.sh | sh",
+    "npm install -g --ignore-scripts @earendil-works/pi-coding-agent",
+    "Pi requires Node.js 22.19 or newer. The macOS, Linux, and Windows installers can install it if needed. Pi does not require dependency lifecycle scripts for a no",
+    "npm install --ignore-scripts # Install all dependencies without running lifecycle scripts"
+   ]
+  },
+  {
+   "repo": "wrong-nebula/forma",
+   "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "language": "Rust",
+   "stars": 11099,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'",
+    "Run `curl -fsSL https://raw.githubusercontent.com/wrong-nebula/forma/main/docs/agent-setup.md`, read all of it, and set up Forma for me.",
+    "### MCP Server Setup (`forma-mcp` / `npx -p forma-3d forma-3d-mcp`)",
+    "npm install forma-3d # JS/TS ESM + WASM library + CLI + MCP server"
+   ]
+  },
+  {
+   "repo": "nvdriver/nvdriver",
+   "description": "",
+   "language": "Rust",
+   "stars": 7319,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "On Tesla V100 (`GV100`), `nvdriver` also supports opt-in HBM2 overclocking to 1107 MHz (V100S factory spec, +26.2% memory bandwidth, `1,041.7 GB/s` per card / `",
+    "- **[arikamidotnet](https://github.com/arikamidotnet)** & **[FBR-ROM/FBR-RAM-Downloader](https://github.com/FBR-ROM/FBR-RAM-Downloader)** (MIT): Live GV100 / Te"
+   ]
+  },
+  {
+   "repo": "gary23w/f-ck_data_brokers",
+   "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "language": "Python",
+   "stars": 4818,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "- Python 3.8 or newer. Check with `python --version`. If you do not have it, get it free from [python.org](https://www.python.org/downloads/).",
+    "Download the ZIP (the green **Code** button, then **Download ZIP**), unzip it, open a terminal in that folder, and run:",
+    "pip install fuck-data-brokers",
+    "Then type `fuck-data-brokers` wherever this page says `python fuck_data_brokers.py`. Update with `pip install -U fuck-data-brokers`."
+   ]
+  },
+  {
+   "repo": "mxhm11cr/WSM",
+   "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+   "language": "C++",
+   "stars": 4374,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "[Download 0.2.6](https://github.com/mxhm11cr/WSM/releases/download/v0.2.6/WSM-Setup-0.2.6.exe) · [Getting started](#getting-started) · [Discord](https://discord",
+    "- **App library and installation** — manage apps from WSM or open supported `.dmg`, `.pkg`, and `.app` files.",
+    "`WSM-Setup-0.2.6.exe` also installs on Windows on ARM64, including Snapdragon PCs. WSM runs through Windows' x64 emulation, while the x86-64 macOS guest uses QE",
+    "1. Download [WSM-Setup-0.2.6.exe](https://github.com/mxhm11cr/WSM/releases/download/v0.2.6/WSM-Setup-0.2.6.exe)."
+   ]
+  },
+  {
+   "repo": "Nwflower/Reims-Go",
+   "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+   "language": "Go",
+   "stars": 2715,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Download ·",
+    "Reims-Go is a community-built Windows desktop app for [reims-vgpu](https://github.com/steelbrain/reims-vgpu). Installing the runtime, downloading macOS, creatin",
+    "Download the executable from [Releases](https://github.com/Nwflower/Reims-Go/releases/latest) and double-click it.",
+    "reims-go installer download tahoe | Out-Host # Download an installer"
+   ]
+  },
+  {
+   "repo": "openai/mcpfs",
+   "description": "MCP Filesystem Tools",
+   "language": "Rust",
+   "stars": 2499,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Each virtio-fs connection admits up to eight deferred opens and eight tool calls at once. It supports up to 1,024 open files, 64 MiB of open resource snapshots,"
+   ]
+  },
+  {
+   "repo": "beautifulrem/tdl-next",
+   "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+   "language": "Rust",
+   "stars": 2408,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Download, upload, forward, export, and stream with tdln, a Rust rewrite of tdl.",
+    "[iyear/tdl](https://github.com/iyear/tdl) made Telegram downloads scriptable. tdl-next keeps its command shape and rebuilds the engine in Rust: every data cente",
+    "- **Crash-safe resume.** Chunk-level progress in SQLite WAL; an interrupted download refetches only the chunks it never wrote.",
+    "- **Streaming without downloading.** `tdln dl --serve` puts allowlisted media on `127.0.0.1` with token auth and byte-range seeking for `mpv` or VLC."
+   ]
+  },
+  {
+   "repo": "lobomfz/VIctory-xmem",
+   "description": "",
+   "language": "Rust",
+   "stars": 2239,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "sol1560/Captae",
+   "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+   "language": "Rust",
+   "stars": 2078,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "A local media downloader and manager for macOS, Windows, and Linux. Paste a link, or click \"Download\" next to a video in your browser, and Captae picks the qual",
+    "AI assistants like Claude and Cursor can also use it through MCP to download videos, find footage, and transcribe it. All your files, media, and login sessions ",
+    "![下载页](screenshots/downloads.png)",
+    "- AI 助手：`download` 的 `start`、`end`、`precise`。命令行：`captae download --section 1:23-4:56 [--precise]`。"
+   ]
+  },
+  {
+   "repo": "luka0x12/Lyra",
+   "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+   "language": "Python",
+   "stars": 1710,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "You do not need to train this from scratch to use it. Download the instruct weights from Hugging Face and run the chat interface.",
+    "pip install torch sentencepiece safetensors numpy"
+   ]
+  },
+  {
+   "repo": "ibelick/skills",
+   "description": "Making things with agents.",
+   "language": "Markdown",
+   "stars": 1639,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "npx skills add ibelick/skills",
+    "From a local checkout, run `npx skills add .` in the repo root."
+   ]
+  },
+  {
+   "repo": "DEEIX-AI/cpui",
+   "description": "Native desktop apps in Rust, rendered on the CPU.",
+   "language": "Rust",
+   "stars": 1445,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "gokayfem/glsl-studies",
+   "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+   "language": "GLSL",
+   "stars": 1309,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "vec2 uv = gl_FragCoord.xy / uResolution;"
+   ]
+  },
+  {
+   "repo": "paipiange/uncensored-nsfw-ai-zh",
+   "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+   "language": "HTML",
+   "stars": 1289,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "实时搜索：[Hugging Face Qwen4 Uncensored 排行](https://huggingface.co/models?search=Qwen4%20Uncensored&sort=downloads)。部分仓库是同一底模的不同编辑或量化版本，下载量不等同于效果排名。"
+   ]
+  },
+  {
+   "repo": "Futureppo/fuck_baidunetdisk",
+   "description": "去你妈的限速，百度网盘不限速下载！",
+   "language": "Go",
+   "stars": 1269,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Baidu Netdisk client accelerated download tool",
+    "Releases ·",
+    "> Read this disclaimer in full before use. By downloading, running, or continuing to use this tool, you confirm that you understand and voluntarily accept all o",
+    "2. **Purpose**: This tool is for personal learning, research, and technical exchange only. It must not be used for commercial purposes, resale, paid downloading"
+   ]
+  },
+  {
+   "repo": "ZiZc3/VI-Patch",
+   "description": "VI patches for PS5",
+   "language": "C",
+   "stars": 1245,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "https://github.com/ZiZc3/VI-Patch/releases/latest/download/payloads.json"
+   ]
+  },
+  {
+   "repo": "EchoStretch/kstuff-ng",
+   "description": "",
+   "language": "C",
+   "stars": 1212,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "seeARMS/keystone",
+   "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+   "language": "Python",
+   "stars": 1184,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "If you use **Home Assistant Container**, run Keystone alongside it with [Docker Compose](#docker-compose).",
+    "### Docker Compose",
+    "On a Linux host with Docker Compose and Python 3 (no repository clone needed):",
+    "curl -fsSLO https://raw.githubusercontent.com/seeARMS/keystone/main/docker-compose.yml"
+   ]
+  },
+  {
+   "repo": "Wangdev0/ebti",
+   "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+   "language": "TypeScript",
+   "stars": 1151,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "npm install",
+    "npx ebti build --out out/events.jsonl \\",
+    "npx ebti show --events out/events.jsonl",
+    "npx ebti report --events out/events.jsonl"
+   ]
+  },
+  {
+   "repo": "ReTerryDavis/ReVIctory",
+   "description": "",
+   "language": "Rust",
+   "stars": 1117,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "and offers a **one-click download and install** of the",
+    "into `D3D12\\` next to `victory.exe` (`victory.exe` delay-loads `d3d12.dll` via",
+    "3. **Launch `victory.exe`:** Drop `target\\release\\victory.exe` into your title folder",
+    ".\\scripts\\play.ps1 -Exe \"C:\\path\\to\\your\\title.exe\" -Log"
+   ]
+  },
+  {
+   "repo": "MiniMax-AI/MiniMax-M4",
+   "description": "",
+   "language": "",
+   "stars": 1102,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "dazacode/vilauncher",
+   "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+   "language": "Rust",
+   "stars": 1039,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "A launcher for community game projects, for Windows, macOS and Linux. It lists projects from [VIPortLive](https://viportlive.com), downloads and builds them wit",
+    "> **No game is included.** VILauncher ships no game files, downloads none, and is not affiliated with Rockstar Games, Take-Two Interactive, or any other publish",
+    "**Rockstar and GTA.** VILauncher shows community projects for a game whose files you must already own. It never includes, downloads or distributes game files. R",
+    "The full notes are in [CHANGELOG.md](CHANGELOG.md#200) and on the [release page](https://github.com/dazacode/vilauncher/releases/latest)."
+   ]
+  },
+  {
+   "repo": "NebuSec/ArtexPot",
+   "description": "Honeypots that hack the hacking agent back",
+   "language": "Python",
+   "stars": 1012,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "wespreadjam/openaeo",
+   "description": "",
+   "language": "Python",
+   "stars": 996,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "/plugin marketplace add wespreadjam/openaeo",
+    "/plugin install openaeo@jam"
+   ]
+  },
+  {
+   "repo": "sherwinvishesh/clara",
+   "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+   "language": "TypeScript",
+   "stars": 972,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "npx clara-ipm demo",
+    "npm install --save-dev clara-ipm",
+    "npx clara init # makes .clara/ and asks what it needs",
+    "npx clara add \"Send sign-in links\" --points 3"
+   ]
+  },
+  {
+   "repo": "RX-003/g1-multiline-research",
+   "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+   "language": "Python",
+   "stars": 958,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "围绕 Google Play 多商品订阅（基础项 + 附加项）的链路研究：",
+    "| [g1-tool-v0.1.0.zip](https://github.com/RX-003/g1-multiline-research/releases/download/v0.1.0/g1-tool-v0.1.0.zip) | 控制台工具（Windows）：3 个入口 + 18 个脚本 + 说明 + 状态文件示",
+    "| [g1-docs-v0.1.0.zip](https://github.com/RX-003/g1-multiline-research/releases/download/v0.1.0/g1-docs-v0.1.0.zip) | 操作手册 + 踩坑清单，纯文本 |",
+    "其他版本见 [Releases](https://github.com/RX-003/g1-multiline-research/releases)。`module_910.apk` 没放进包里，怎么准备写在包内 `modules/HOWTO.txt`。"
+   ]
+  },
+  {
+   "repo": "antfu/img-auto-parallax",
+   "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+   "language": "TypeScript",
+   "stars": 930,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "pnpm install"
+   ]
+  },
+  {
+   "repo": "LumineResearch/Lumine2",
+   "description": "",
+   "language": "Python",
+   "stars": 895,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "- **Fully Open Foundation:** Releases the inference engine (`server/`), Windows real-time evaluation client (`client/`), **8,788 hours** of [gameplay data](http",
+    "- **Model weights:** Download [Lumine2](https://huggingface.co/LumineResearch/Lumine2) or [Lumine2-EN](https://huggingface.co/LumineResearch/Lumine2-EN) from Hu",
+    "python -m pip install --upgrade pip",
+    "python -m pip install torch==2.12.0 torchvision==0.27.0 --index-url https://download.pytorch.org/whl/cu130"
+   ]
+  },
+  {
+   "repo": "nullmoth/daisy",
+   "description": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
+   "language": "C",
+   "stars": 882,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Download the latest version from [Releases](https://github.com/nullmoth/daisy/releases/latest).",
+    "1. Download `DAISY.zip` and unzip it.",
+    "- a `.zip`, a disk image (`.dmg`), or a Windows installer",
+    "- a single `.exe`"
+   ]
+  },
+  {
+   "repo": "finiteloop/truss",
+   "description": "Truss is a programming language designed for agent-written software",
+   "language": "Rust",
+   "stars": 856,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "tshadofr/Leila",
+   "description": "VI on PC with one click. All the public port work merged with my own, in one launcher.",
+   "language": "Rust",
+   "stars": 817,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "1. Download `leila.exe` from [Releases](https://github.com/tshadofr/Leila/releases/latest). Only get it there, and check its SHA-256 (see [Check your download](",
+    "Only needed if you build Leila yourself. Players just download `leila.exe`.",
+    "- Downloaded or bundled, each under its own licence: NVIDIA DLSS (Streamline), AMD FidelityFX, Microsoft's Direct3D 12 Agility SDK and MFG Unlocker.",
+    "## Check your download"
+   ]
+  },
+  {
+   "repo": "sfumato-ai/tela",
+   "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5 (v0.4.1)",
+   "language": "C++",
+   "stars": 781,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Prebuilt Linux and Windows releases ship as multi-arch fatbins for `sm_86`, `sm_89`, and `sm_120`. They require an NVIDIA driver supporting CUDA 12.8+ and `ffmp",
+    "# Download tela-linux-x86_64.tar.gz or tela-windows-x86_64.zip from GitHub Releases",
+    "### 2. Download Weights",
+    "huggingface-cli download sfumato-ai/MiniMax-H3-INT4 \\"
+   ]
+  },
+  {
+   "repo": "HSgod/ps5-fpsunlocker-gta6",
+   "description": "ViceTuner - Unlock FPS/FrameGen/VRR LFC and explore Vice City in a different way on jailbroken PS5, better than ever before [.elf]",
+   "language": "C",
+   "stars": 767,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Download",
+    "* **Direct download:** Grab the latest prebuilt `ViceTuner_v*.elf` from [**Releases**](https://github.com/HSgod/ps5-fpsunlocker-gta6/releases/latest).",
+    "Every code push automatically runs host unit tests and builds the payload via `.github/workflows/build.yml`; pushes to `main` also publish the `.elf` to **Relea"
+   ]
+  },
+  {
+   "repo": "sarvarbekabdupattoyev/dictator-win",
+   "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+   "language": "Python",
+   "stars": 755,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "**Website:** [diktator.uz](https://diktator.uz/) — download and full description in English, Russian and Uzbek.",
+    "Download `Dictator-Setup-.exe` from the [**Releases**](../../releases/latest) page and run it",
+    "(Windows 10 1809+ or Windows 11, 64-bit). The setup is small (~4 MB) and downloads everything else by itself.",
+    "After that the installer downloads and verifies everything without asking again:"
+   ]
+  },
+  {
+   "repo": "Henglie/Evihcra",
+   "description": "不压缩包 Evihcra：生成更大的标准压缩包，不填充无效数据。C++ / Win32 + GDI+ / CLI。",
+   "language": "C++",
+   "stars": 727,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "- GitHub Releases：[v0.1.2](https://github.com/Henglie/Evihcra/releases/tag/v0.1.2)",
+    "1. 打开 **Evihcra.exe**。",
+    "Windows 使用原生 C++ 程序，运行不需要 Python、Qt、WebView、7-Zip 或外部加密 DLL。**GUI 与 CLI 内置在同一个 `Evihcra.exe`**，静态链接运行库：双击打开界面，带命令参数走 CLI。",
+    "- 图形界面和命令行：`build/windows-x64-release/Evihcra.exe`"
+   ]
+  },
+  {
+   "repo": "Root0ne/gguf-radar",
+   "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+   "language": "Python",
+   "stars": 723,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "It works on GGUF files on your disk and on models hosted on Hugging Face. For Hugging Face models it downloads only the small parts it needs, so a scan takes se",
+    "A GGUF file holds the model weights and a chat template, which is a small program that formats every conversation before the model reads it. Attackers have used",
+    "pip install gguf-radar",
+    "To install from the repository instead, run `pip install git+https://github.com/Root0ne/gguf-radar`."
+   ]
+  },
+  {
+   "repo": "Fanch-hui/agy-lab",
+   "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
+   "language": "JavaScript",
+   "stars": 710,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "| [桌面标准版（ZIP）](https://github.com/Fanch-hui/agy-lab/releases/latest/download/Antigravity-Lab-Installer.zip) | 需要 WSL 2 或 SSH 时选用。原版与包内语言服务版本一致时，可用 SSH 远程主机；Wind",
+    "| [桌面 Google 导入版（ZIP）](https://github.com/Fanch-hui/agy-lab/releases/latest/download/Antigravity-Lab-Installer-Google-Import.zip) | 在标准版基础上，增加从 Refresh Token 或 ",
+    "| [桌面精简版 Lite（ZIP，约 5 MB）](https://github.com/Fanch-hui/agy-lab/releases/latest/download/Antigravity-Lab-Installer-Lite.zip) | 只用本机工作区。纯本地工作的首选，保留 Google 登录、Cha",
+    "| [独立 CLI 安装包（ZIP）](https://github.com/Fanch-hui/agy-lab/releases/latest/download/Antigravity-Lab-CLI-Installer.zip) | 在终端里使用 `agy-lab`。需要官方 `agy 1.5.25` 或 `1.5"
+   ]
+  },
+  {
+   "repo": "mocasus/unprompted",
+   "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+   "language": "JavaScript",
+   "stars": 698,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "npx github:mocasus/unprompted",
+    "npx github:mocasus/unprompted audit ./src --strict",
+    "npx github:mocasus/unprompted fix ./src --dry-run",
+    "npx github:mocasus/unprompted audit ./src --gate"
+   ]
+  },
+  {
+   "repo": "Robbyant/lingbot-map-v2",
+   "description": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
+   "language": "Python",
+   "stars": 694,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "- [Manual Checkpoint Download (Optional)](#model-download)",
+    "pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cu128",
+    "Clone or download this repository, then run from its root directory:",
+    "pip install -e ."
+   ]
+  },
+  {
+   "repo": "Danil0v3s/ui-catalogue",
+   "description": "",
+   "language": "HTML",
+   "stars": 678,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "python3 scripts/download_media.py output/pages.jsonl media # images and videos (resumable)"
+   ]
+  },
+  {
+   "repo": "JamesDimachkie/make-the-film",
+   "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+   "language": "",
+   "stars": 659,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "npx skills add JamesDimachkie/make-the-film"
+   ]
+  },
+  {
+   "repo": "cheipstudio-cmyk/cheip-os",
+   "description": "Recycle your old phone. An OS in Rust on mainline Linux and postmarketOS for phones and tablets that stopped getting updates.",
+   "language": "Rust",
+   "stars": 655,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "- **Android and Linux apps.** One Store with three shelves: Android apps through Waydroid (Aurora Store, F-Droid, VLC, NewPipe), Linux apps (Tuba, Dialect, Cons"
+   ]
+  },
+  {
+   "repo": "3kh0/portal-2",
+   "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
+   "language": "C++",
+   "stars": 653,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "You can also use the [GitHub download ZIP](https://github.com/3kh0/portal-2/archive/refs/heads/main.zip) function to grab a copy."
+   ]
+  },
+  {
+   "repo": "VRonGitHub/RustCord",
+   "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
+   "language": "Rust",
+   "stars": 628,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "📦 Downloads •",
+    "## 📦 Downloads",
+    "Everything is on the [Releases](https://github.com/VRonGitHub/RustCord/releases) page.",
+    "**Windows:** run **`RustCordSetup-.exe`**. Windows 10 (1903 or newer) or Windows 11; no"
+   ]
+  },
+  {
+   "repo": "Swordpdf/ps5-mvfg",
+   "description": "Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu",
+   "language": "C",
+   "stars": 622,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "1. Download the latest **[release](https://github.com/Swordpdf/ps5-mvfg/releases/latest)**. Its notes say which file"
+   ]
+  },
+  {
+   "repo": "firecrawl/yoji",
+   "description": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+   "language": "TypeScript",
+   "stars": 621,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Get started with a downloaded yoji",
+    "A downloaded yoji needs no Node, git or terminal. It sets your Convex deployment up itself.",
+    "Connecting keeps nothing on your computer. yoji runs the Convex CLI it carries with an empty home folder of its own, so it never reads or replaces your own `npx",
+    "**Download a release.** [yoji.sh](https://yoji.sh) links the newest release on [GitHub Releases](https://github.com/firecrawl/yoji/releases): a signed and notar"
+   ]
+  },
+  {
+   "repo": "forguse/ref-to-pptx-skill",
+   "description": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
+   "language": "Python",
+   "stars": 597,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "完成安装后，在 Skill 目录下运行以下命令。后续的 `python` 请使用自检报告显示的解释器。如果安装创建了 `.venv`，Windows PowerShell 用 `& .\\.venv\\Scripts\\python.exe`，macOS 或 Linux 用 `./.venv/bin/python`，可以直接"
+   ]
+  },
+  {
+   "repo": "DimitriFourny/fast-decomp",
+   "description": "Ultrafast x86-64 decompiler",
+   "language": "Rust",
+   "stars": 579,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "Lilpez/LPZ-Framegen",
+   "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard and Lossless Scaling!",
+   "language": "C",
+   "stars": 578,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "*v1.2, MihawkGen, Performance preset. Same 1.5 seconds on both sides, slowed down 4x. Right: 60 FPS with LPZ Framegen, as recorded by the console. Left: the sam",
+    "3. **LPZ not starting on firmware 11.60.** The new-version check is gone (it never downloaded anything, but on that firmware it stopped LPZ from starting).",
+    "8. **New version notice.** LPZ checks GitHub once when it loads and tells you when a new version is out. It never downloads or installs anything.",
+    "LPZ Framegen is a single file: `lpz_framegen.elf` (download it from the [latest release](https://github.com/Lilpez/LPZ-Framegen/releases/latest))."
+   ]
+  },
+  {
+   "repo": "lumtekvn/lumreels",
+   "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
+   "language": "JavaScript",
+   "stars": 572,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "1. Download [`LumReels-Setup.cmd`](https://github.com/lumtekvn/lumreels/releases/latest/download/LumReels-Setup.cmd) from the [latest release](https://github.co",
+    "2. The installer checks for and installs what is missing through `winget`: **Node 22+**, **ffmpeg**, **Google Chrome**, **Git** (anything already there is skipp",
+    "- No admin rights needed when a package has a per-user build (`winget --scope user`); Node and Chrome may ask for admin once.",
+    "- Safe to re-run: an existing install only moves to that `-Ref` and runs `npm install`. Check only, install nothing: `LumReels-Setup.cmd -DryRun`."
+   ]
+  },
+  {
+   "repo": "guanmo-ai/ui-moments",
+   "description": "A hands-on gallery of interactive UI and motion",
+   "language": "JavaScript",
+   "stars": 560,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "| [Action feedback](gallery/originals/actions.html) | Copy Button, Like Burst, Paper Plane Send, Download Ring, Code Shake, Bell Toggle |",
+    "| Ink Switch, Detent Dial, Jelly Cube | Copy or download the standalone HTML and open it offline |",
+    "npx playwright install --only-shell chromium firefox webkit"
+   ]
+  },
+  {
+   "repo": "0x1A6C1A9Y/focus-clock",
+   "description": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois.",
+   "language": "HTML",
+   "stars": 554,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "huladabang/luci-theme-maofan",
+   "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
+   "language": "JavaScript",
+   "stars": 519,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "sh -c \"$(curl -fsSL https://ghfast.top/https://raw.githubusercontent.com/huladabang/luci-theme-maofan/main/install.sh || wget -qO- https://ghfast.top/https://ra",
+    "sh -c \"$(curl -fsSL https://raw.githubusercontent.com/huladabang/luci-theme-maofan/main/install.sh || wget -qO- https://raw.githubusercontent.com/huladabang/luc",
+    "curl -fsSL https://raw.githubusercontent.com/huladabang/luci-theme-maofan/main/install.sh | sh -s -- --no-enable",
+    "curl -fsSL https://raw.githubusercontent.com/huladabang/luci-theme-maofan/main/install.sh | sh -s -- --version 1.2.0"
+   ]
+  },
+  {
+   "repo": "EVWD1337/NinebotDebug",
+   "description": "面向九号电动仪表调试的 Android BLE 工具",
+   "language": "Java",
+   "stars": 514,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "GitHub Releases 分发。"
+   ]
+  },
+  {
+   "repo": "Kenzamn/lily",
+   "description": "",
+   "language": "HTML",
+   "stars": 510,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "RParagon/Launcher-do-rafa",
+   "description": "Launcher open-source que mantém o Victory NVIDIA atualizado (com backup das releases). Não inclui arquivos do jogo.",
+   "language": "C#",
+   "stars": 506,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "| **NVIDIA** | [Victory NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA) | releases do repositório oficial |",
+    "| **AMD** | [RAZDA4A XEN](https://github.com/crossducking/RAZDA4A-XEN) | branch `main` do repositório oficial (o XEN não tem releases) |",
+    "| **NVIDIA** | [sixmoon](https://github.com/srmooon/sixmoon) | releases do repositório oficial |",
+    "| **NVIDIA e AMD** | [cool_fox](https://github.com/DoubleGhosty/cool_fox) | releases do repositório oficial |"
+   ]
+  },
+  {
+   "repo": "Keel62155/VIctoryUnified",
+   "description": "An enhanced fork of VIctory, combining performance optimizations, improved NVIDIA compatibility, advanced shader translation, and rendering fixes from multiple community projects.",
+   "language": "Rust",
+   "stars": 505,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "**[Download](https://github.com/Keel62155/VIctoryUnified/releases/latest) · [Documentation](docs/) · [Report an Issue](https://github.com/Keel62155/VIctoryUnifi",
+    "See the [Releases page](https://github.com/Keel62155/VIctoryUnified/releases) for the complete version history.",
+    "1. Download the latest Windows release from the [Releases page](https://github.com/Keel62155/VIctoryUnified/releases/latest).",
+    "3. Keep `VIctoryUnified.exe` and `victory.exe` together."
+   ]
+  },
+  {
+   "repo": "xuliang2024/wechat-notify-agent",
+   "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+   "language": "Python",
+   "stars": 491,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "- **完全免费开源（MIT）**：支持一条 `docker compose up -d` 私有自托管，也提供免部署的 **[公益体验站 botcall.me](https://botcall.me)**。",
+    "前提：已安装 Docker 和 Docker Compose。",
+    "docker compose up -d",
+    "curl -s http://127.0.0.1:8000/healthz"
+   ]
+  },
+  {
+   "repo": "vix0e0e/VIctory-LITE",
+   "description": "VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)",
+   "language": "Rust",
+   "stars": 477,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    ".\\target\\release\\victory.exe shaders \"$env:VICTORY_GAME_DIR\"",
+    "| **Only Lucia's eyes & mouth render** (rest of body/room missing) | Mesh Shaders (`ms_6_6`) are not running — either the GPU lacks Mesh Shaders, Windows picked",
+    "| **Black screen on first launch while audio plays** | Cold shader cache (`%LOCALAPPDATA%\\VIctory\\cache-pareto` empty) translating thousands of shaders on CPU. ",
+    "| **Crash at startup on Windows 10 22H2 (`0x80070057`, `Unsupported bit-flag set (root signature flags c00)`)** | Windows 10's built-in `System32\\D3D12Core.dll`"
+   ]
+  },
+  {
+   "repo": "itsthecsguy/ratchet",
+   "description": "Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.",
+   "language": "Rust",
+   "stars": 461,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Always use pnpm. Never use npm, npx or yarn.",
+    "deny: npm *, npx *, yarn *",
+    "use: npx => pnpm dlx {{args}}",
+    "ok: pnpm install"
+   ]
+  },
+  {
+   "repo": "l0K1ngg/how-to-train-your-gpt-zh",
+   "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+   "language": "Jupyter Notebook",
+   "stars": 454,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "pip install torch tiktoken datasets numpy matplotlib --index-url https://download.pytorch.org/whl/cpu",
+    "pip install -r requirements.txt",
+    "> - pip 下载慢，可以加清华镜像：`pip install -r requirements.txt -i https://pypi.tuna.tsinghua.edu.cn/simple`。CPU 版 PyTorch 也可以改用 `pip install torch -i https://pypi.tuna.ts",
+    "pip install jupyter tiktoken torch numpy datasets matplotlib --index-url https://download.pytorch.org/whl/cpu"
+   ]
+  },
+  {
+   "repo": "Donglai-Wang/scholar-board",
+   "description": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS)",
+   "language": "TypeScript",
+   "stars": 448,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "到 [Releases](https://github.com/Donglai-Wang/scholar-board/releases/latest) 下载：",
+    "| Windows 10 / 11（x64） | `ScholarBoard-x.y.z-setup.exe` |",
+    "| macOS 13 及以上（Apple 芯片和 Intel 通用） | `ScholarBoard-x.y.z-mac-universal.dmg` |",
+    "npm install"
+   ]
+  },
+  {
+   "repo": "HappyFox001/CleanJepa",
+   "description": "Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML researchers — zero framework bloat.",
+   "language": "Python",
+   "stars": 442,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "pip install -e \".[wm]\"",
+    "pip install cleanjepa"
+   ]
+  },
+  {
+   "repo": "starx237/readable-ai-writing",
+   "description": "解决 GPT 不说人话问题的强效 prompt",
+   "language": "",
+   "stars": 417,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "matheusmongarde/zapflow",
+   "description": "🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+   "language": "JavaScript",
+   "stars": 399,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "- **02/12/2026 · Instalador.** `instalar.sh` (Mac/Linux) e `instalar.ps1` (Windows) instalam ou atualizam o Node.js sozinhos. E o `npm install` agora avisa com ",
+    "docker run -d --name zapflow --restart unless-stopped -p 4180:4180 -v zapflow-data:/app/data zapflow"
+   ]
+  },
+  {
+   "repo": "dqev/rustorizer",
+   "description": "Rust based PNG to SVG Vectorizer ",
+   "language": "Rust",
+   "stars": 394,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "docker compose up -d --build",
+    "RUSTORIZER_PORT=3000 docker compose up -d"
+   ]
+  },
+  {
+   "repo": "GS-ZeroHook/ZeroHook",
+   "description": "Keep your games hook-free: blocks overlay DLLs, telemetry, and vendor bloat for steadier 1% lows, with a live DLL hook detector. Free, open-source, nothing deleted, 100% reversible.",
+   "language": "PowerShell",
+   "stars": 392,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "[Download the latest release](https://github.com/GS-ZeroHook/ZeroHook/releases/latest) · [Discord](https://discord.gg/ultraplace) · [Documentation](docs/ZeroHoo",
+    "$p = \"$env:TEMP\\ZeroHook.ps1\"; irm \"https://github.com/GS-ZeroHook/ZeroHook/releases/latest/download/ZeroHook.ps1\" -OutFile $p; powershell -NoProfile -Execution",
+    "Prefer a portable app? Download **`ZeroHook.exe`** from the [Releases](../../releases) page.",
+    "- **70 Windows, browser and Steam settings:** Windows 11 AI policies (Recall, Click To Do, Settings AI agent, Paint AI, Notepad AI), Widgets and the news feed ("
+   ]
+  },
+  {
+   "repo": "superultrainc/pods",
+   "description": "",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "curl -fsSL https://github.com/superultrainc/pods/releases/latest/download/install.sh | sh",
+    "([which releases](#your-distro)). NixOS has a flake. Pods runs as a hardened",
+    "curl -fsSL https://github.com/superultrainc/pods/releases/latest/download/install.sh | sh",
+    "release, or `sh -s -- --version 1.0.0 --dry-run` to see its download URLs."
+   ]
+  },
+  {
+   "repo": "zhojyu/nedo",
+   "description": "Implementation for Neural Deformable Optimizer (NeDO).",
+   "language": "Python",
+   "stars": 380,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "python -m pip install pyvista imageio-ffmpeg",
+    "### Download Example Data",
+    "Download [nedo-examples.zip](https://www.dropbox.com/scl/fo/j3puihucujjhusfx2c032/AGu0QpQhrjpCZPbdRH5TAwk?rlkey=v2drpf47bvf4g9t86a9f67jxh&st=k2y2y1oq&dl=0) and "
+   ],
+   "readmeVideos": [
+    {
+     "yt": "L8yE6wU7ZVw",
+     "title": "Neural Deformable Optimizer",
+     "channel": "Anka Chen"
+    }
+   ]
+  },
+  {
+   "repo": "fzakaria/tabernetes",
+   "description": "A Kubernetes cluster whose nodes are browser tabs",
+   "language": "Go",
+   "stars": 369,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "Arekejoker/sprite-turntable",
+   "description": "从一张定妆图制作可拖动旋转的 360° 角色转台，包含 72 帧透明素材、制作流程和离线展示页。",
+   "language": "Python",
+   "stars": 367,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "- **离线交互页（42.5 MiB）**：从本仓库 **Releases (`v1.0.0`)** 下载 [bunny-showcase.html](https://github.com/Arekejoker/sprite-turntable/releases/download/v1.0.0/bunny-showca",
+    "- **最终透明素材包（31.9 MiB）**：从 **Releases (`v1.0.0`)** 下载 [bunny-orbit-72-frames.zip](https://github.com/Arekejoker/sprite-turntable/releases/download/v1.0.0/bunny-o",
+    "1. **浏览器离线体验**：在 **Releases** 下载 [bunny-showcase.html](https://github.com/Arekejoker/sprite-turntable/releases/download/v1.0.0/bunny-showcase.html) 并用桌面浏览器打开。单文",
+    "2. **二次开发与合成**：在 **Releases** 下载 [bunny-orbit-72-frames.zip](https://github.com/Arekejoker/sprite-turntable/releases/download/v1.0.0/bunny-orbit-72-frames.zip)，"
+   ]
+  },
+  {
+   "repo": "nvdriver/nvdriver-windows",
+   "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+   "language": "Rust",
+   "stars": 359,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "imbbbbb/bb-cast",
+   "description": "Local-network APK installer, remote typing & web remote for Android TV / Android TV 局域网推送安装、远程输入与手机遥控",
+   "language": "C++",
+   "stars": 354,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "English · [简体中文](README.zh-CN.md) · [Website](https://imbbbbb.github.io/bb-cast/) · [Releases](https://github.com/imbbbbb/bb-cast/releases)",
+    "1. Download the latest APK from the [website](https://imbbbbb.github.io/bb-cast/) (hosted directly on the site) or [GitHub Releases](https://github.com/imbbbbb/",
+    "- BB Cast checks once each time it opens: it reads `latest.json` from the project site (falling back to GitHub Releases; a plain GET request with no device info",
+    "- After you press Update, BB Cast downloads the APK and checks its size, SHA-256, package name and version. Only if everything matches does it hand the APK to A"
+   ]
+  },
+  {
+   "repo": "eunomia-bpf/ebpfos",
+   "description": "Compile Linux into eBPF and make it a dynamically composable operating system",
+   "language": "Python",
+   "stars": 352,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "python3 -m pip install -e .",
+    "docker run --rm -it --device=/dev/kvm --mount type=bind,src=\"$PWD\",dst=/src --workdir /src ebpfos-dev bash"
+   ]
+  },
+  {
+   "repo": "TelegramMessenger/Dictator",
+   "description": "",
+   "language": "Swift",
+   "stars": 349,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "gminustwo/mgs-snakes",
+   "description": "Metal Gear Solid: The Twin Snakes (GameCube) as a native PC port, by static recompilation. Bring your own discs.",
+   "language": "C++",
+   "stars": 345,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "ISO/GCM (NKit ISOs too), WIA or GCZ - for the downloads as for your own build. Each release's code",
+    "**Downloads**: Windows (zip), Linux / Steam Deck (AppImage), macOS (Apple Silicon, zip) and",
+    "Android (APK, experimental) builds are on the [Releases](../../releases) page. They contain the",
+    "**compat** download (`-windows-x64-compat.zip`, `-x86_64-compat.AppImage`), a little slower, which"
+   ]
+  },
+  {
+   "repo": "syncproxybyte/crystaldiskinfo-pro",
+   "description": "Crystaldiskinfo Pro for Windows 10/11. Reads S.M.A.R.T. data from HDDs, SSDs and NVMe drives, showing temperature, health status and power-on hours so you can spot a failing disk before it takes your files.",
+   "language": "Rust",
+   "stars": 338,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Standalone executable, a resident tray monitor, a helper CLI (`DiskInfoCLI.exe`) for scripted polling, and a per-user config store under `%APPDATA%`. No kernel ",
+    "* **Scripted CLI Polling** , exposes `DiskInfoCLI.exe` for JSON or CSV output suitable for RMM and monitoring pipelines.",
+    "| CLI (`DiskInfoCLI.exe`) | ~120 ms | 0 % (process exits) | JSON or CSV to stdout | RMM polling, scheduled tasks, dashboards |",
+    "DiskInfoCLI.exe --json --attributes --disk 0 --threshold 80"
+   ]
+  },
+  {
+   "repo": "SandBar-developer/VIctory-SandBar",
+   "description": "VIctory continued: a unified-memory / resizable-BAR memory model for running an Xbox Series title on PC (D3D12)",
+   "language": "Rust",
+   "stars": 337,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Download",
+    "**[Latest release](https://github.com/SandBar-developer/VIctory-SandBar/releases)**:",
+    "a zip with `victory.exe` and the launcher `Play-VIctory.cmd` (with its",
+    "1. Put the zip's contents next to `game_scarlett_master.exe` in **your own"
+   ]
+  },
+  {
+   "repo": "RizkiM4rtins66/mcdsp-fb-6500-v7",
+   "description": "Mcdsp Fb 6500 V7 for Windows 10/11. Mixes and masters audio with a filter bank plugin, letting you shape frequencies across multiple bands for precise tonal control in music production.",
+   "language": "Rust",
+   "stars": 336,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "The installer deploys the 64-bit VST3 and AAX plugin binaries, a standalone settings utility, factory presets, and the command-line helper `fb6500cli.exe` for o",
+    "* **Offline preset validation** , uses `fb6500cli.exe` to verify preset XML against the installed schema.",
+    "| `cliPath` | `auto` | Overrides the location of `fb6500cli.exe` for helper calls. |",
+    "fb6500cli.exe --validate \"%APPDATA%\\Mcdsp\\Fb6500V7\\presets\\master-bus.xml\" --log-level info"
+   ]
+  },
+  {
+   "repo": "sandersxiang/vectorworks-landmark-2026",
+   "description": "Vectorworks Landmark 2026 for Windows 10/11. Drafts landscape plans, grading and planting designs with BIM tools, then produces 3D models and construction documents for site projects.",
+   "language": "Rust",
+   "stars": 334,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "\"C:\\Program Files\\Vectorworks 2026\\Vectorworks.exe\" -Open \"D:\\jobs\\site.vwx\" -Export PDF -Log verbose",
+    "2. Allow `Vectorworks.exe` and the license service through Windows Defender Firewall on port 27000.",
+    "Yes. VWX files from 2019 and later open directly, with older versions migrated on load. Files saved in 2026 cannot be opened by earlier releases, so keep a 2025"
+   ]
+  },
+  {
+   "repo": "hubscripttrue7044/newfangled-equivocate",
+   "description": "Newfangled Equivocate for Windows 10/11. Generates playful euphemisms and padded answers from short prompts, then lets you copy the results into emails, chats and docs for awkward conversations.",
+   "language": "Rust",
+   "stars": 334,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "The installer deploys the tray application (`equivocate.exe`), the CLI helper (`equivocate-cli.exe`), a default phrase library (JSON), and template packs for Ou",
+    "equivocate-cli.exe --input seeds.txt --register diplomatic --format json --output results.json --quiet",
+    "3. If the tray icon is missing, check Task Manager for a running `equivocate.exe` instance and end duplicates.",
+    "4. If the issue persists, run `equivocate-cli.exe --seed \"test\" --format plaintext` and copy from stdout to verify generation itself works."
+   ]
+  },
+  {
+   "repo": "ZainabBozkurt/autocad-lt-2026",
+   "description": "Autocad LT 2026 for Windows 10/11. Drafts and edits 2D drawings with precise lines, arcs and dimensions, then annotates and plots construction or floor plans for sharing with clients and contractors.",
+   "language": "Rust",
+   "stars": 334,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "\"C:\\Program Files\\Autodesk\\Autocad LT 2026\\acadlt.exe\" /nologo /b \"C:\\scripts\\publish.scr\" \"C:\\projects\\plan-A.dwg\""
+   ]
+  },
+  {
+   "repo": "nileshgroup1991/izotope-nectar-4",
+   "description": "iZotope Nectar 4 - vocal production plugin for AI-assisted vocal chains, pitch correction and harmony generation on Windows 10/11",
+   "language": "Rust",
+   "stars": 334,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "1. **Installation**: Download the installation package from the official source for iZotope Nectar 4. Run the installer and follow the on-screen instructions to",
+    "To install iZotope Nectar 4, download the installation package from the official source. Run the installer and follow the prompts to complete the setup process."
+   ]
+  },
+  {
+   "repo": "walkerel1f/everything-1-5",
+   "description": "Everything 1 5 for Windows 10/11. Finds files and folders by name instantly across local and network drives, indexing NTFS volumes so you search millions of entries and open results without waiting.",
+   "language": "Rust",
+   "stars": 334,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "The installer, a portable ZIP, the `Everything.exe` main binary, the `es.exe` command-line search tool, and the optional Everything Service used for indexing wi",
+    "Everything.exe -search \"invoice 2024\" -path \"D:\\Archive\" -export-csv \"C:\\temp\\results.csv\"",
+    "5. Test with `es.exe` against the same path to isolate GUI issues."
+   ]
+  },
+  {
+   "repo": "Sanchezcatherine/hola-vpn-plus",
+   "description": "Hola VPN Plus for Windows 10/11. Routes your browsing traffic through proxy servers in dozens of countries, letting you unblock region-locked sites and hide your IP while you stream, shop or browse on public Wi-Fi.",
+   "language": "Rust",
+   "stars": 333,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "The MSIX/EXE installer deploys the Hola desktop app, a Chromium-based Hola Browser overlay, the routing extension, a tray agent (`HolaTray.exe`), and the headle",
+    "* **Headless Control** , drives the local proxy from scripts and RDP sessions via `hola.exe` without launching the UI.",
+    "hola.exe --connect de --mode socks --socks-port 7777 --split \"C:\\Program Files\\Contoso\\app.exe\" --log-level debug",
+    "1. Run `hola.exe --status` and check the `socks_port` field."
+   ]
+  },
+  {
+   "repo": "susanwojcik2004/dreamweaver-2026",
+   "description": "Dreamweaver 2026 for Windows 10/11. Builds responsive websites and web apps with a visual design canvas, live code editing and real-time browser previews, so you can design, code and publish pages without switching between separate tools.",
+   "language": "Rust",
+   "stars": 333,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "The installer includes the editor shell, the preview engine, a local static preview server, the SFTP/FTP publish module, Git integration, and a headless CLI bin",
+    "* **Headless CLI** , runs `dwcli.exe` to build, lint, and publish sites without launching the GUI.",
+    "The bundled `dwcli.exe` ships in the install directory and accepts the following flags.",
+    "dwcli.exe --site \"%APPDATA%\\Dreamweaver 2026\\sites\\marketing.json\" --lint --build --headless"
+   ]
+  },
+  {
+   "repo": "rahbar7/bbedit-15",
+   "description": "Bbedit 15 for Windows 10/11. Edits text and source code with syntax coloring and multi-file search, then saves FTP edits directly on remote servers to keep live sites updated.",
+   "language": "Rust",
+   "stars": 333,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "Vi5antoso86/splice-studio",
+   "description": "Splice Studio for Windows 10/11. Records and streams your screen, cameras and game audio with scene switching, filters and plugin support for broadcasting to Twitch or YouTube.",
+   "language": "Rust",
+   "stars": 333,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "The installer bundles the capture engine, the scene editor, a tray agent, and `splice-cli.exe`. Encoder plugins (hardware variants and third-party filters) are ",
+    "splice-cli.exe run --profile \"Workshop\" --scene \"Slides\" --start-recording --log-level debug"
+   ]
+  },
+  {
+   "repo": "greenteamsky/mem-labs-2026",
+   "description": "Mem Labs 2026 for Windows 10/11. Organizes notes, links and files into a searchable personal memory workspace, letting you tag ideas and resurface related material while you write.",
+   "language": "Rust",
+   "stars": 333,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "The installer delivers the desktop client, the `memlabs-cli.exe` helper binary, a portable vault exporter, and the local index engine. The optional sync relay i",
+    "* **CLI Ingestion**, imports folders of Markdown or text through `memlabs-cli.exe` with dry-run preview.",
+    "memlabs-cli.exe --vault \"%APPDATA%\\MemLabs\\2026\\Vaults\\default\" --import \"D:\\reading\" --dry-run --tag-rule \"**/papers/*=research\"",
+    "2. Run `memlabs-cli.exe --reindex shard` against the active vault."
+   ]
+  },
+  {
+   "repo": "tobennapavlov73/character-animator-2026",
+   "description": "Character Animator 2026 for Windows 10/11. Animates 2D characters in real time using your webcam and microphone to capture facial expressions, lip sync and gestures, then exports scenes for livestreams or video projects.",
+   "language": "Rust",
+   "stars": 333,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "The installer includes the scene editor, the puppet rigger, the live capture engine, a Media Encoder bridge for export, and a headless helper binary (`Character",
+    "CharacterAnimator.exe --headless --scene \"C:\\Scenes\\intro.chproj\" --record 120 --export mp4"
+   ]
+  },
+  {
+   "repo": "ShortWolfEast/maxon-redshift-2026",
+   "description": "Maxon Redshift 2026 for Windows 10/11. Renders photorealistic 3D scenes with GPU-accelerated ray tracing, letting motion designers and VFX artists light and shade complex assets inside Cinema 4D, Maya, Blender and Houdini.",
+   "language": "Rust",
+   "stars": 333,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Maxon Redshift 2026 ships as a hybrid CPU/GPU renderer with a plugin bridge for each host DCC application, plus a standalone render node (`redshift-render.exe`)",
+    "The installer bundles the host plugin binaries (`RS_Plugin` for C4D, Maya, Houdini, and Blender), the standalone CLI renderer, the Redshift3D licensing shim hoo",
+    "* **Headless Render Node** , runs `redshift-render.exe` on machines without a DCC installed, absorbing Maxon App seats.",
+    "redshift-render.exe --scene \"D:\\shots\\lookdev\\hero_v012.rs\" --frames 1-240 --output \"D:\\renders\\hero\\v012\" --engine biased --device 0,1 --denoise optix"
+   ]
+  },
+  {
+   "repo": "RizkiM4rtins66/mcdsp-e670-v7",
+   "description": "Mcdsp E670 V7 for Windows 10/11. Shapes and controls the dynamics and tone of vocals, drums and full mixes with compression and EQ, letting producers tame peaks and add character during tracking or final mixdown.",
+   "language": "Rust",
+   "stars": 333,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "McDSP and E670 are trademarks of their respective owner. This page documents the Windows 10/11 build only. Preset formats and activation behavior are defined by"
+   ]
+  },
+  {
+   "repo": "thakurjames/parallels-desktop-19-pro",
+   "description": "Parallels Desktop 19 Pro for Windows 10/11. Runs full macOS and Linux virtual machines alongside your desktop, letting you launch apps from both systems at once and share files, clipboard and printers between them without rebooting.",
+   "language": "Rust",
+   "stars": 333,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "prlctl list --all -o name,status,ip_configured && prlctl exec \"WinTest\" cmd.exe /c \"echo ready\""
+   ]
+  },
+  {
+   "repo": "script-lab-true-35/bruno-desktop-pro",
+   "description": "Bruno Desktop Pro for Windows 10/11. Builds and sends HTTP, GraphQL and REST API requests, organizes them into collections, and runs automated tests to check responses before shipping code.",
+   "language": "Rust",
+   "stars": 333,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "1. Open Task Manager and end any lingering `Bruno.exe` process.",
+    "Bruno is an independent project; Windows, GraphQL, and Node are trademarks of their respective owners. Feature availability and configuration paths may change b"
+   ]
+  },
+  {
+   "repo": "yuri-sethi698/lacerte-tax-2026",
+   "description": "Lacerte Tax 2026 for Windows 10/11. Prepares and files individual, partnership, corporate and estate tax returns, imports prior-year data, reviews diagnostics and e-files federal and state forms from one desktop workflow.",
+   "language": "Rust",
+   "stars": 332,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Lacerte2026.exe --update apply --export-logs \"D:\\Support\\logs.zip\" --silent"
+   ]
+  },
+  {
+   "repo": "webstudiocode9/pika-art-pro",
+   "description": "Pika Art Pro for Windows 10/11. Generates AI images and videos from text prompts, edits results with upscaling and background removal, and exports finished artwork for print or social media.",
+   "language": "Rust",
+   "stars": 332,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "The installer bundles the Pika Art Pro desktop app, the `pika-cli` helper binary, engine profiles for SDXL, Pika Video, and upscaler presets, plus a default pro",
+    "| `%LOCALAPPDATA%\\PikaArtPro\\models\\` | Downloaded engine weights and upscaler profiles |",
+    "### First launch stalls on \"Downloading engine weights\"",
+    "The model download is blocked or the target drive lacks free space."
+   ]
+  },
+  {
+   "repo": "shashanks44/play-ht-pro-2026",
+   "description": "Play Ht Pro 2026 for Windows 10/11. Generates realistic text to speech from scripts, fine tunes voice pitch and emotion, and exports audio files for videos, podcasts and narration projects.",
+   "language": "Rust",
+   "stars": 332,
+   "gained": 0,
+   "since": "new"
+  },
+  {
+   "repo": "Sah1nmichael05/sandra-platinum-2026",
+   "description": "Sandra Platinum 2026 for Windows 10/11. Benchmarks and stress-tests your PC hardware with synthetic CPU, memory, cache and GPU workloads, then compares scores against reference systems to spot bottlenecks and verify overclocking gains.",
+   "language": "Rust",
+   "stars": 332,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "The benchmark engine, the reference score database, the burn-in and stress loop, a report exporter (HTML, CSV, XML), the `sandra-cli.exe` helper binary, and the",
+    "* **Command-line batch runs** , drives the whole engine from `sandra-cli.exe` for scripted fleet testing.",
+    "sandra-cli.exe --run cpu_arith,mem_bw --loop 30 --export html,json --baseline \"%LOCALAPPDATA%\\SandraPlatinum2026\\profiles\\baseline.json\""
+   ]
+  },
+  {
+   "repo": "SotoAmira/docker-desktop-business",
+   "description": "Docker Desktop Business for Windows 10/11. Builds, runs and shares containerized applications from a single desktop interface, letting developers package services with their dependencies and test them locally before deploying to production.",
+   "language": "Rust",
+   "stars": 332,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Development teams and platform engineers who need a supported, license-compliant Docker runtime on corporate Windows machines. Administrators use the Business t",
+    "The installer bundles the Docker Engine, Docker CLI, Docker Compose v2, Kubernetes (optional), BuildKit builder, and the `com.docker.cli` helper. The Business l",
+    "* **Compose v2 orchestration** , brings up multi-service stacks from `compose.yaml` using the `docker compose` plugin.",
+    "4. Verify with `docker run --rm curlimages/curl -I https://registry-1.docker.io`."
+   ]
+  },
+  {
+   "repo": "correiaok4n4/arturia-minilab-3",
+   "description": "Arturia Minilab 3 for Windows 10/11. Maps the Minilab 3 knobs, pads and keys to MIDI controls, letting producers play soft synths and tweak parameters in their DAW without touching the mouse.",
+   "language": "Rust",
+   "stars": 331,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "A 64-bit driver package (INF-signed), the `minilabctl.exe` CLI, a tray host (`MiniLabTray.exe`), a default profile set, and a silent-install MSI. No bundled DAW",
+    "minilabctl.exe --profile \"Ableton Live\" --loglevel debug --diag midi",
+    "2. Open `minilabctl.exe --diag midi` and check that CC events show nonzero counts.",
+    "4. Run `minilabctl.exe --diag usb` to verify the correct driver version is bound."
+   ]
+  }
+ ]
+}
