@@ -1,0 +1,551 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-07T23:16:32.199Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "homeassistant-ai/ha-mcp",
+     "does": "讓 Claude、ChatGPT 等 AI 助理直接設定與操控你的 Home Assistant 智慧家庭，用說的就能建自動化。",
+     "forWho": "用 Home Assistant 又想用 AI 管家的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要 Home Assistant 2026.12 以上版本",
+     "language": "Python",
+     "stars": 8343,
+     "gained": 28,
+     "since": "daily"
+    },
+    {
+     "repo": "yamadashy/repomix",
+     "does": "把整個程式專案打包成一個 AI 容易讀的檔案，一次丟給 Claude 或 ChatGPT 問問題。",
+     "forWho": "想讓 AI 看懂整個專案的開發者",
+     "tryIt": "終端機輸入 npx repomix@latest，或用 brew install repomix",
+     "language": "TypeScript",
+     "stars": 29717,
+     "gained": 46,
+     "since": "daily"
+    },
+    {
+     "repo": "google-labs-code/design.md",
+     "does": "用一份 DESIGN.md 描述品牌的視覺風格，讓寫程式的 AI 代理記得配色與設計規則。",
+     "forWho": "常叫 AI 做介面、想維持風格一致的人",
+     "tryIt": "終端機輸入 npx @google/design.md lint DESIGN.md",
+     "language": "TypeScript",
+     "stars": 29699,
+     "gained": 66,
+     "since": "daily"
+    },
+    {
+     "repo": "coreyhaines31/marketingskills",
+     "does": "給 Claude Code 等 AI 代理用的行銷技能包，涵蓋文案、SEO、轉換率優化與數據分析。",
+     "forWho": "做產品或網站、想請 AI 幫忙行銷的人",
+     "tryIt": "終端機輸入 npx skills add coreyhaines31/marketingskills",
+     "language": "JavaScript",
+     "stars": 65005,
+     "gained": 241,
+     "since": "daily"
+    },
+    {
+     "repo": "ruvnet/ruflo",
+     "does": "為 Claude Code 與 Codex 加上多代理協作、記憶與工作流程的框架，可自動分工完成任務。",
+     "forWho": "想試多個 AI 代理一起做事的進階開發者",
+     "tryIt": "在專案裡輸入 npx ruflo@latest init",
+     "warn": "設定較複雜，會改動專案設定",
+     "language": "TypeScript",
+     "stars": 83109,
+     "gained": 135,
+     "since": "daily"
+    },
+    {
+     "repo": "openai/mcpfs",
+     "does": "OpenAI 釋出的檔案系統 MCP 工具，讓 AI 代理能在隔離環境中讀寫檔案。",
+     "forWho": "在做 AI 代理與 MCP 的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "新專案，偏開發者實驗性質",
+     "language": "Rust",
+     "stars": 2968,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "microsoft/graphrag",
+     "does": "微軟的 GraphRAG，先把文件整理成知識圖譜再讓 AI 回答，擅長問跨文件的整體問題。",
+     "forWho": "想做文件問答、研究 RAG 的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要語言模型 API 金鑰，可能產生費用",
+     "language": "Python",
+     "stars": 36954,
+     "gained": 86,
+     "since": "daily"
+    },
+    {
+     "repo": "turboderp-org/exllamav3",
+     "does": "在家用顯示卡跑大型語言模型的量化與推論函式庫，省記憶體又快。",
+     "forWho": "想在自己電腦跑本地 AI 的人",
+     "tryIt": "到 GitHub Releases 挑對應顯卡的安裝包再用 pip 安裝",
+     "warn": "需要 NVIDIA 或 AMD 顯示卡",
+     "language": "Python",
+     "stars": 1940,
+     "gained": 9,
+     "since": "daily"
+    },
+    {
+     "repo": "leejet/stable-diffusion.cpp",
+     "does": "用純 C/C++ 跑 Stable Diffusion、Flux 等圖像生成模型，不必裝一堆 Python。",
+     "forWho": "想在本機畫圖又怕環境麻煩的人",
+     "tryIt": "到 GitHub Releases 下載預先編好的程式，再下載模型檔",
+     "language": "C++",
+     "stars": 8241,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "mostlygeek/llama-swap",
+     "does": "在本地 AI 伺服器前面加一層，依請求自動切換不同模型，省顯示卡記憶體。",
+     "forWho": "同時用好幾個本地模型的人",
+     "tryIt": "照 GitHub 頁面 README，可用 WinGet 或 Docker 安裝",
+     "language": "Go",
+     "stars": 6421,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "lemonade-sdk/lemonade",
+     "does": "在你自己的顯示卡或 NPU 上執行優化過的大型語言模型，並附模型管理介面。",
+     "forWho": "想一鍵在 AI PC 跑本地模型的人",
+     "tryIt": "到 GitHub 頁面下載安裝，再用 lemonade pull 下載模型",
+     "warn": "需要較新的顯示卡或 NPU",
+     "language": "C++",
+     "stars": 6375,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "d3xvn/pawn",
+     "does": "只有 0.94M 參數的西洋棋 Transformer，不用搜尋就能下棋，還附網頁示範。",
+     "forWho": "對小模型與棋類 AI 好奇的人",
+     "tryIt": "照 README，用 uv run demo.py 後開啟 localhost:8000",
+     "warn": "需自行準備資料才能訓練",
+     "language": "Python",
+     "stars": 289,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "PramaLLC/BEN3",
+     "does": "替圖片與影片自動去背的模型，可用 Python 程式呼叫。",
+     "forWho": "需要批次去背的設計與開發者",
+     "tryIt": "終端機輸入 pip install git+https://github.com/PramaLLC/BEN3.git",
+     "warn": "需要自行下載模型權重",
+     "language": "Python",
+     "stars": 233,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "TanStack/router",
+     "does": "型別安全的 React 路由與全端框架，路徑與參數寫錯時編輯器會直接提醒。",
+     "forWho": "寫 React 網站的前端開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "TypeScript",
+     "stars": 15493,
+     "gained": 26,
+     "since": "daily"
+    },
+    {
+     "repo": "microsoft/winget-cli",
+     "does": "Windows 內建的套件管理員 WinGet，用一行指令安裝或更新軟體。",
+     "forWho": "常重灌或設定 Windows 電腦的人",
+     "tryIt": "在 Windows 的終端機輸入 winget install 軟體名稱",
+     "language": "C++",
+     "stars": 26683,
+     "gained": 8,
+     "since": "daily"
+    },
+    {
+     "repo": "simdjson/simdjson",
+     "does": "每秒能解析數 GB JSON 的超快函式庫，Node.js 與多個資料庫都在用。",
+     "forWho": "處理大量 JSON 資料的 C++ 開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要會寫 C++",
+     "language": "C++",
+     "stars": 24765,
+     "gained": 21,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "laurent22/joplin",
+     "does": "重視隱私的開源筆記軟體，支援 Markdown、加密同步，電腦與手機都能用。",
+     "forWho": "想擺脫雲端筆記綁定的人",
+     "tryIt": "到 joplinapp.org 或 GitHub 頁面下載對應系統版本",
+     "language": "TypeScript",
+     "stars": 57517,
+     "gained": 20,
+     "since": "daily"
+    },
+    {
+     "repo": "upscayl/upscayl",
+     "does": "免費開源的 AI 圖片放大工具，讓模糊小圖變清晰，在自己電腦上處理不用上傳。",
+     "forWho": "想放大老照片或 AI 生成圖的人",
+     "tryIt": "到 GitHub Releases 下載對應系統的安裝檔",
+     "warn": "處理大圖時較吃顯示卡與時間",
+     "language": "TypeScript",
+     "stars": 53974,
+     "gained": 157,
+     "since": "daily"
+    },
+    {
+     "repo": "rxhanson/Rectangle",
+     "does": "用快捷鍵或拖曳把 macOS 視窗貼齊到半邊、四分之一或最大化。",
+     "forWho": "用 Mac 想快速排視窗的人",
+     "tryIt": "終端機輸入 brew install --cask rectangle，或到 Releases 下載 dmg",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 30468,
+     "gained": 39,
+     "since": "daily"
+    },
+    {
+     "repo": "momenbasel/PureMac",
+     "does": "免費開源的 Mac 清理工具，可清快取、Xcode 與 Homebrew 殘留，並排程自動清理。",
+     "forWho": "想替 Mac 釋出空間又不想付費的人",
+     "tryIt": "終端機輸入 brew install --cask puremac",
+     "warn": "只支援 macOS，刪檔前請確認清單",
+     "language": "Swift",
+     "stars": 8303,
+     "gained": 171,
+     "since": "daily"
+    },
+    {
+     "repo": "LewisOrton/tailremote",
+     "does": "只有 0.5 MB 的遠端桌面主機程式，用 Tailscale 或區網，瀏覽器就能連回你的電腦。",
+     "forWho": "想從手機或平板遠端操作自己電腦的人",
+     "tryIt": "到 GitHub Releases 下載 macOS 或 Windows 安裝檔",
+     "warn": "新專案；macOS 需 Apple 晶片",
+     "language": "C++",
+     "stars": 335,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "myominnoo/pelican-down",
+     "does": "把檔案拆成多段平行下載的下載管理員，支援續傳、排程與瀏覽器外掛。",
+     "forWho": "常下載大檔案的人",
+     "tryIt": "到 GitHub Releases 下載 Windows、macOS 或 Linux 版",
+     "language": "Rust",
+     "stars": 231,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "OpenAEC-Foundation/open-pdf-studio",
+     "does": "免費開源的 PDF 編輯器，擅長圖面標註、按比例量測與樓層平面圖審閱。",
+     "forWho": "要看工程圖或建築圖 PDF 的人",
+     "tryIt": "直接到瀏覽器開網頁版，或到 GitHub Releases 下載",
+     "language": "JavaScript",
+     "stars": 1478,
+     "gained": 21,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "3b1b/manim",
+     "does": "3Blue1Brown 做數學動畫用的程式引擎，寫程式就能產生漂亮的解說影片。",
+     "forWho": "想做數學或科普動畫的人",
+     "tryIt": "終端機輸入 pip install manimgl",
+     "warn": "需要安裝 ffmpeg 與一點 Python 基礎",
+     "language": "Python",
+     "stars": 97454,
+     "gained": 72,
+     "since": "daily",
+     "demo": "rbu7Zu5X1zI"
+    },
+    {
+     "repo": "storytold/photocraft",
+     "does": "用純 Rust 從零寫成的開源修圖軟體，提供桌面版與網頁版。",
+     "forWho": "想找免費修圖工具的人",
+     "tryIt": "到 GitHub Releases 下載安裝檔，或開網頁版",
+     "language": "Rust",
+     "stars": 83543,
+     "gained": 207,
+     "since": "daily"
+    },
+    {
+     "repo": "wrong-nebula/sculta",
+     "does": "只有 1.2 MB 的 Rust 3D 建模引擎，讓 AI 代理用指令與 MCP 做出零件並輸出 glb 與圖片。",
+     "forWho": "想讓 AI 幫忙做 3D 零件的人",
+     "tryIt": "終端機輸入 npx -y sculta-3d，並照 README 設定 MCP",
+     "warn": "新專案，功能仍在早期",
+     "language": "Rust",
+     "stars": 12662,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "HKUDS/Game-Anything",
+     "does": "在 Claude Code 等工具裡說一句想做的遊戲，就用技能包產生可玩的互動遊戲。",
+     "forWho": "想用 AI 快速做小遊戲的人",
+     "tryIt": "在工作區輸入 npm install，再對 AI 說 Use ga-start to make a game about …",
+     "warn": "需要 AI 寫程式工具",
+     "language": "JavaScript",
+     "stars": 2307,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "awesomeguy2323/keep-warm",
+     "does": "一支 20 秒動畫短片，模型、動畫、燈光到配樂全由程式碼生成，由 Claude 寫成。",
+     "forWho": "對程式生成藝術好奇的人",
+     "tryIt": "照 README，用 pip 裝需求後執行",
+     "warn": "配樂素材需下載約 500 MB",
+     "language": "Python",
+     "stars": 246,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "PimpinPumpkin/Vela",
+     "does": "不依賴 Google Play 服務的 Android 地圖與導航，可下載區域離線使用。",
+     "forWho": "想用開源地圖或去 Google 化手機的人",
+     "tryIt": "到 GitHub Releases 下載，或用 Obtainium、F-Droid 安裝",
+     "warn": "只支援 Android",
+     "language": "Kotlin",
+     "stars": 2954,
+     "gained": 19,
+     "since": "daily"
+    },
+    {
+     "repo": "yairm210/Unciv",
+     "does": "開源的 Android 與電腦版《文明帝國 5》風格回合制策略遊戲，免費無廣告。",
+     "forWho": "喜歡「再一回合」策略遊戲的人",
+     "tryIt": "到 Google Play 或 F-Droid 搜尋 Unciv",
+     "language": "Kotlin",
+     "stars": 11712,
+     "gained": 9,
+     "since": "daily"
+    },
+    {
+     "repo": "realidkroo/Mochy-Music",
+     "does": "外型簡潔的現代音樂播放器 Android App。",
+     "forWho": "想換個音樂播放器的人",
+     "tryIt": "到 GitHub 最新 release 下載對應手機的 apk",
+     "warn": "只能從官方 GitHub 下載，網路上有冒名網站",
+     "language": "Kotlin",
+     "stars": 4602,
+     "gained": 225,
+     "since": "daily"
+    },
+    {
+     "repo": "MM2-0/Kvaesitso",
+     "does": "以搜尋為核心的 Android 桌面啟動器，從主畫面直接找 App、聯絡人與檔案。",
+     "forWho": "想讓手機主畫面更簡潔的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "只支援 Android",
+     "language": "Kotlin",
+     "stars": 5469,
+     "gained": 8,
+     "since": "daily"
+    },
+    {
+     "repo": "termux/termux-app",
+     "does": "在 Android 上的終端機，可裝 Linux 套件與指令列工具，不需要 root。",
+     "forWho": "想在手機上寫腳本或學 Linux 的人",
+     "tryIt": "從 F-Droid 或 GitHub 下載安裝",
+     "warn": "建議更新到 v0.118.0 以上版本",
+     "language": "Java",
+     "stars": 66529,
+     "gained": 74,
+     "since": "daily"
+    },
+    {
+     "repo": "emanuele-f/PCAPdroid",
+     "does": "免 root 的 Android 網路監看與防火牆，看出哪個 App 偷偷連去哪裡。",
+     "forWho": "在意手機隱私與流量的人",
+     "tryIt": "到 F-Droid 或 Google Play 搜尋 PCAPdroid",
+     "warn": "只支援 Android",
+     "language": "Java",
+     "stars": 5381,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "appdevforall/CodeOnTheGo",
+     "does": "直接在 Android 手機上寫並打包 Android App 的 IDE，不需要電腦也不用網路。",
+     "forWho": "想用手機學寫 App 的人",
+     "tryIt": "到 App Dev for All 網站下載 APK",
+     "language": "Java",
+     "stars": 718,
+     "gained": 3,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "trufflesecurity/trufflehog",
+     "does": "掃描程式碼與 Git 紀錄，找出外洩的密碼與金鑰並驗證是否仍有效。",
+     "forWho": "想檢查自己專案有沒有漏金鑰的人",
+     "tryIt": "終端機輸入 brew install trufflehog，或用 Docker 執行",
+     "warn": "只用來檢查自己有權限的專案",
+     "language": "Go",
+     "stars": 29919,
+     "gained": 25,
+     "since": "daily"
+    },
+    {
+     "repo": "TecharoHQ/anubis",
+     "does": "放在網站前面的擋板，用小運算挑戰擋掉 AI 爬蟲，保護自架網站。",
+     "forWho": "自架網站被爬蟲狂刷的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Go",
+     "stars": 24677,
+     "gained": 34,
+     "since": "daily"
+    },
+    {
+     "repo": "google/osv.dev",
+     "does": "Google 的開源漏洞資料庫與查詢服務，可查套件有沒有已知安全問題。",
+     "forWho": "想檢查專案相依套件安全的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Go",
+     "stars": 3122,
+     "gained": 9,
+     "since": "daily"
+    },
+    {
+     "repo": "rancher/rancher",
+     "does": "管理多個 Kubernetes 叢集的完整容器平台，有網頁介面。",
+     "forWho": "自架或維運容器叢集的人",
+     "tryIt": "照 README，用 sudo docker run 啟動 rancher/rancher 映像檔",
+     "warn": "門檻高，需熟悉 Docker 與 Kubernetes",
+     "language": "Go",
+     "stars": 26120,
+     "gained": 8,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "techschool/simplebank",
+     "does": "用 Go 一步步做出銀行後端的完整課程，附 YouTube 影片與程式碼。",
+     "forWho": "想學後端開發的人",
+     "tryIt": "照 README 依序看課程影片，需要先裝 Go 與 Docker",
+     "language": "Go",
+     "stars": 6859,
+     "gained": 44,
+     "since": "daily"
+    },
+    {
+     "repo": "frank890417/taiwan-md",
+     "does": "開源的台灣知識庫，有 iOS App、指令列工具與 Claude Code 外掛，可離線閱讀。",
+     "forWho": "想用中文與多語言認識台灣的人",
+     "tryIt": "到 App Store 搜尋 Taiwan.md，或終端機輸入 npx taiwanmd",
+     "language": "HTML",
+     "stars": 1293,
+     "gained": 9,
+     "since": "daily"
+    },
+    {
+     "repo": "aporiafox/AI-Xue",
+     "does": "高中人工智能通識課程實驗教科書，上下兩冊，內容為簡體中文。",
+     "forWho": "想系統學 AI 基礎的人",
+     "tryIt": "到 GitHub Releases 下載 PDF",
+     "warn": "內容為簡體中文",
+     "language": "Typst",
+     "stars": 383,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "avelino/awesome-go",
+     "does": "Go 語言框架、函式庫與軟體的精選清單，依類別整理。",
+     "forWho": "學 Go 或找 Go 套件的人",
+     "tryIt": "直接在 GitHub 頁面依類別瀏覽",
+     "language": "Go",
+     "stars": 198182,
+     "gained": 210,
+     "since": "daily"
+    },
+    {
+     "repo": "ripienaar/free-for-dev",
+     "does": "列出有免費額度的 SaaS、雲端與開發服務，做側專案省錢用。",
+     "forWho": "做側專案、想省雲端費用的人",
+     "tryIt": "直接在 GitHub 頁面瀏覽清單",
+     "warn": "免費額度條件可能變動",
+     "language": "HTML",
+     "stars": 145048,
+     "gained": 94,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "upscayl/upscayl",
+   "title": "免費開源 AI 放大圖片，多種模式一次看懂 Windows、Linux、macOS 通用",
+   "source": "The walking fish 步行魚",
+   "yt": "uoC9fcFmViY"
+  },
+  {
+   "repo": "laurent22/joplin",
+   "title": "COSCUP 講者教你用 Joplin 跨平台筆記打造個人知識系統",
+   "source": "COSCUP 開源人年會",
+   "yt": "gLINYmK-g7k"
+  },
+  {
+   "repo": "yamadashy/repomix",
+   "title": "一個指令把整包程式碼丟給 Claude，Repomix 實際操作（英文）",
+   "source": "Alex To Go Eng",
+   "yt": "qTw4yGhejsI"
+  },
+  {
+   "repo": "rxhanson/Rectangle",
+   "title": "Mac 免費視窗管理神器 Rectangle，快捷鍵與貼齊怎麼用（英文）",
+   "source": "Anson Alexander",
+   "yt": "6gANKlnuVA8"
+  },
+  {
+   "repo": "trufflesecurity/trufflehog",
+   "title": "十分鐘學會 TruffleHog，掃出專案裡外洩的金鑰（英文）",
+   "source": "Journey Cybersecurity",
+   "yt": "Tma0bKnlOlw"
+  },
+  {
+   "repo": "yairm210/Unciv",
+   "title": "Unciv 手機版開局實玩，看開源文明帝國怎麼玩（英文）",
+   "source": "KruGames",
+   "yt": "D4ydmmt9Thc"
+  }
+ ]
+}
