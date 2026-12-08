@@ -1,0 +1,706 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-08T23:18:07.473Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "langbot-app/LangBot",
+     "does": "架一個接上 ChatGPT、Claude、DeepSeek 等模型的聊天機器人，同時放到 Discord、Telegram、LINE、Slack 等通訊軟體，還能接知識庫與外掛",
+     "forWho": "想在群組或社群裡放 AI 客服或小幫手的人",
+     "tryIt": "終端機輸入 curl -fsSL https://langbot.app/install.sh | bash，或用 Docker Compose 啟動",
+     "warn": "需要自備 AI 模型的 API 金鑰，以及各通訊平台的機器人帳號",
+     "language": "Python",
+     "stars": 20075,
+     "gained": 301,
+     "since": "daily"
+    },
+    {
+     "repo": "expo/skills",
+     "does": "Expo 官方整理的 AI 代理技能包，讓 Claude Code、Codex 更懂怎麼建立、建置與發佈 Expo 的 React Native App",
+     "forWho": "用 Expo 寫手機 App、想讓 AI 幫忙的人",
+     "tryIt": "終端機輸入 npx skills@latest add expo/skills --skill '*'",
+     "language": "Python",
+     "stars": 4357,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "MengTo/Skills",
+     "does": "為設計師與做產品的人準備的 AI 代理技能集，讓 Codex、Claude、Cursor 做介面與設計時更有章法",
+     "forWho": "用 AI 寫程式、在意畫面設計品質的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "HTML",
+     "stars": 9803,
+     "gained": 177,
+     "since": "daily"
+    },
+    {
+     "repo": "cathrynlavery/diagram-design",
+     "does": "讓 AI 寫程式工具畫出雜誌風格的圖表，內建 54 種圖形類型，輸出成不需外部套件的 HTML 加 SVG 檔",
+     "forWho": "常要做流程圖、架構圖又嫌 Mermaid 醜的人",
+     "tryIt": "終端機輸入 npx skills add cathrynlavery/diagram-design",
+     "language": "HTML",
+     "stars": 80788,
+     "gained": 4403,
+     "since": "weekly"
+    },
+    {
+     "repo": "backnotprop/plannotator",
+     "does": "把 AI 代理寫的計畫和程式改動攤開在畫面上，讓你逐段標註、決定、審查，再一鍵把意見回傳給代理",
+     "forWho": "用 Claude Code 等工具、想把關 AI 計畫的人",
+     "tryIt": "終端機輸入 curl -fsSL https://plannotator.ai/install.sh | bash",
+     "language": "TypeScript",
+     "stars": 16966,
+     "gained": 7015,
+     "since": "monthly"
+    },
+    {
+     "repo": "pingdotgg/t3code",
+     "does": "一個桌面 App，從任何電腦或手機操控 Claude Code、Codex 等 AI 寫程式工具，集中管理多個工作階段",
+     "forWho": "同時開好幾個 AI 寫程式工作的人",
+     "tryIt": "到 t3.codes/download 下載，或 macOS 輸入 brew install --cask t3-code",
+     "warn": "需要另外安裝並登入 Claude Code 或 Codex",
+     "language": "TypeScript",
+     "stars": 93510,
+     "gained": 42034,
+     "since": "monthly"
+    },
+    {
+     "repo": "obsidianmd/obsidian-skills",
+     "does": "Obsidian 官方的 AI 技能包，教 AI 代理正確讀寫 Obsidian 筆記、Bases 資料表與 JSON Canvas 白板",
+     "forWho": "用 Obsidian 做筆記、想讓 AI 幫忙整理的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add obsidianmd/obsidian-skills 後安裝 obsidian",
+     "language": "Shell",
+     "stars": 57394,
+     "gained": 6218,
+     "since": "monthly"
+    },
+    {
+     "repo": "obra/superpowers",
+     "does": "一整套讓 AI 寫程式更有紀律的技能與流程：先腦力激盪、寫計畫、測試先行，再一步步實作與檢查",
+     "forWho": "覺得 AI 寫程式常亂衝、想讓它照步驟來的人",
+     "tryIt": "在 Claude Code 輸入 /plugin install superpowers@claude-plugins-official",
+     "language": "Shell",
+     "stars": 335014,
+     "gained": 24541,
+     "since": "monthly"
+    },
+    {
+     "repo": "anthropics/skills",
+     "does": "Anthropic 官方的 Agent Skills 範例庫，包含處理 Word、Excel、PowerPoint、PDF 文件等現成技能",
+     "forWho": "想了解或自己寫 Claude 技能的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add anthropics/skills，再挑要裝的技能",
+     "language": "Python",
+     "stars": 205901,
+     "gained": 17676,
+     "since": "monthly"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "jamiepine/voicebox",
+     "does": "開源的 AI 語音工作室，在自己電腦上做聲音複製、語音聽寫和配音製作，不用把聲音上傳到雲端",
+     "forWho": "做影片配音、Podcast 或想玩語音 AI 的人",
+     "tryIt": "到 GitHub 頁面 README 的 Download 區下載對應系統的版本",
+     "warn": "只能複製自己或已取得同意的聲音；有獨立顯示卡會快很多",
+     "language": "Python",
+     "stars": 62088,
+     "gained": 88,
+     "since": "daily"
+    },
+    {
+     "repo": "cactus-compute/cactus",
+     "does": "不到 50MB 的小型 AI 引擎，讓手機、筆電等裝置在本機跑語音、影像和代理功能，不必連網",
+     "forWho": "想把 AI 功能塞進 App 或裝置裡的開發者",
+     "tryIt": "終端機輸入 pip install -U cactus-compute（需要 Python 3.9 以上），模型會在第一次使用時自動下載",
+     "language": "Python",
+     "stars": 15271,
+     "gained": 65,
+     "since": "daily"
+    },
+    {
+     "repo": "jaredpalmer/kev",
+     "does": "一組建立在 Qwen 之上、專門做「下決定」的小型模型，可以自己重新訓練並在本機執行，附評測與服務程式",
+     "forWho": "研究小模型推理或想自己微調模型的人",
+     "tryIt": "需要 Python 3.12 或 3.13 與 uv，照 GitHub 頁面 README 的安裝說明用 uv sync 建好環境",
+     "warn": "pip install kev 會裝到另一個同名套件，別裝錯；訓練需要顯示卡",
+     "language": "Python",
+     "stars": 10544,
+     "gained": 95,
+     "since": "daily"
+    },
+    {
+     "repo": "ggml-org/whisper.cpp",
+     "does": "把 OpenAI 的 Whisper 語音辨識改寫成 C/C++，在一般電腦甚至手機上就能把錄音轉成文字或字幕",
+     "forWho": "想離線把會議錄音、影片轉逐字稿的人",
+     "tryIt": "下載後執行 sh ./models/download-ggml-model.sh base.en 取得模型，再照 README 跑範例音檔",
+     "language": "C++",
+     "stars": 56033,
+     "gained": 312,
+     "since": "weekly"
+    },
+    {
+     "repo": "facebookresearch/loopmap",
+     "does": "Meta 研究團隊的新模型，從一組照片推算出拍攝位置與場景的 3D 結構（Structure-from-Motion）",
+     "forWho": "做 3D 重建、電腦視覺研究的人",
+     "tryIt": "終端機輸入 python -m pip install -e \".[demo]\" 後照 README 跑示範",
+     "warn": "研究用程式，需要 Python 環境，建議有獨立顯示卡",
+     "language": "Python",
+     "stars": 354,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "suyash-singh101/fast-dpdfnet",
+     "does": "把 DPDFNet 即時語音降噪模型最佳化，CPU 用量少八成、模型小三分之二，適合放進通話或錄音程式",
+     "forWho": "做視訊通話、錄音 App 需要去雜音的開發者",
+     "tryIt": "終端機輸入 pip install \".[convert]\"，程式會自動下載原始模型並轉出最佳化的 ONNX 版本",
+     "language": "Python",
+     "stars": 434,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Unstructured-IO/unstructured",
+     "does": "把 PDF、Word、簡報、網頁等雜亂文件拆解成乾淨的結構化文字，方便餵給 AI 做問答或搜尋",
+     "forWho": "要做公司文件 AI 問答（RAG）的工程師",
+     "tryIt": "終端機輸入 pip install \"unstructured[all-docs]\"，或用 docker pull 下載官方映像檔",
+     "language": "HTML",
+     "stars": 15833,
+     "gained": 6,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "BurntSushi/ripgrep",
+     "does": "超快的命令列搜尋工具 rg，在整個資料夾裡找文字，自動略過 .gitignore 裡的檔案",
+     "forWho": "常要在大專案裡找程式碼的人",
+     "tryIt": "到 GitHub Releases 下載對應系統的執行檔，或用系統的套件管理器安裝",
+     "language": "Rust",
+     "stars": 70968,
+     "gained": 54,
+     "since": "daily"
+    },
+    {
+     "repo": "mikefarah/yq",
+     "does": "命令列處理 YAML、JSON、XML、CSV、TOML 的萬用工具，一行指令就能查詢或修改設定檔",
+     "forWho": "常改 Kubernetes、CI 等設定檔的人",
+     "tryIt": "到 GitHub Releases 下載免安裝的執行檔，下載後就能直接用",
+     "language": "Go",
+     "stars": 16500,
+     "gained": 16,
+     "since": "daily"
+    },
+    {
+     "repo": "charmbracelet/glow",
+     "does": "在終端機裡漂亮地顯示 Markdown 文件，有排版、顏色，也能瀏覽資料夾裡的所有說明檔",
+     "forWho": "常在終端機看 README 的人",
+     "tryIt": "macOS 輸入 brew install glow，Windows 輸入 winget install charmbracelet.glow",
+     "language": "Go",
+     "stars": 28434,
+     "gained": 175,
+     "since": "weekly"
+    },
+    {
+     "repo": "matthart1983/netwatch",
+     "does": "在終端機看網路狀況：即時流量、連線清單和網路行為，一眼看出哪個程式在吃頻寬",
+     "forWho": "想排查網路慢或怪連線的人",
+     "tryIt": "macOS 或 Linux 輸入 brew install netwatch，有 Rust 的話輸入 cargo install netwatch-tui",
+     "language": "Rust",
+     "stars": 4130,
+     "gained": 19,
+     "since": "daily"
+    },
+    {
+     "repo": "prettier/prettier",
+     "does": "自動把 JavaScript、TypeScript、CSS、Markdown 等程式碼排成一致格式，團隊不用再吵縮排",
+     "forWho": "寫網頁前端、想統一程式碼風格的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "JavaScript",
+     "stars": 52648,
+     "gained": 17,
+     "since": "daily"
+    },
+    {
+     "repo": "nrwl/nx",
+     "does": "管理大型多專案程式庫（monorepo）的工具，快取建置結果、只重跑有改動的部分，加速 CI",
+     "forWho": "維護多個前端或 Node 專案的團隊",
+     "tryIt": "在現有的 npm、pnpm 或 yarn 專案裡輸入 npx nx init",
+     "language": "TypeScript",
+     "stars": 29521,
+     "gained": 8,
+     "since": "daily"
+    },
+    {
+     "repo": "boracomet/go-anything",
+     "does": "把用 TypeScript、Python、Java 等語言寫的程式一段段改寫成 Go，每一步都和原版比對結果是否一致",
+     "forWho": "想把舊專案搬到 Go 的開發者",
+     "tryIt": "macOS 或 Linux 輸入 brew install boracomet/tap/go-anything，再執行 go-anything setup",
+     "warn": "新專案，會搭配 AI 代理改寫程式，請在版本控制下使用",
+     "language": "Go",
+     "stars": 313,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "googleapis/mcp-toolbox",
+     "does": "Google 的開源 MCP 伺服器，讓 AI 代理用設定好的安全工具查詢 PostgreSQL、MySQL、BigQuery 等資料庫",
+     "forWho": "想讓 AI 幫忙查資料庫的開發者",
+     "tryIt": "寫好 tools.yaml 後，終端機輸入 npx @toolbox-sdk/server --config tools.yaml",
+     "warn": "會連到你的資料庫，建議先用唯讀帳號",
+     "language": "Go",
+     "stars": 17168,
+     "gained": 147,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "flectar/mail",
+     "does": "從頭打造的輕量郵件軟體，啟動快、閒置時只佔約 20MB 記憶體，有 Windows 與 Android 版",
+     "forWho": "嫌 Outlook 太肥、想要快速收信的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 安裝檔或 Android APK",
+     "warn": "目前多為預覽版，Windows 版未簽章",
+     "language": "Rust",
+     "stars": 3548,
+     "gained": 932,
+     "since": "daily"
+    },
+    {
+     "repo": "vorssaint/vorssaint-utils",
+     "does": "免費的 macOS 選單列工具箱，包含模擬動態島、安裝映像檔後自動退出、整理通訊軟體下載檔等功能",
+     "forWho": "想讓 Mac 更順手的人",
+     "tryIt": "終端機輸入 brew install --cask vorssaint",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 38144,
+     "gained": 161,
+     "since": "daily"
+    },
+    {
+     "repo": "ronitsingh10/FineTune",
+     "does": "Mac 選單列的音量控制 App，可以每個程式分開調音量、同時輸出到多個裝置，還有 10 段等化器",
+     "forWho": "開會時想讓音樂小聲、通話大聲的 Mac 用戶",
+     "tryIt": "終端機輸入 brew install --cask finetune，或到 GitHub Releases 下載",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 10406,
+     "gained": 16,
+     "since": "daily"
+    },
+    {
+     "repo": "exelban/stats",
+     "does": "在 Mac 選單列顯示 CPU、記憶體、硬碟、網路、電池與溫度等即時狀態",
+     "forWho": "想隨時看電腦有沒有過熱或卡頓的 Mac 用戶",
+     "tryIt": "到 GitHub Releases 下載 Stats.dmg，打開後把 App 拖進應用程式資料夾",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 43916,
+     "gained": 24,
+     "since": "daily"
+    },
+    {
+     "repo": "koala73/worldmonitor",
+     "does": "即時的全球情勢儀表板，把地緣政治、衝突、航運咽喉點、市場和國家風險整理在同一張地圖上",
+     "forWho": "關心國際新聞與供應鏈動態的人",
+     "tryIt": "終端機輸入 npx worldmonitor 開終端機版，或下載桌面版 App",
+     "language": "TypeScript",
+     "stars": 91682,
+     "gained": 93,
+     "since": "daily"
+    },
+    {
+     "repo": "jizizr/uulan",
+     "does": "區域網路內的低延遲遠端桌面，在同一個 Wi-Fi 下用一台電腦流暢操控另一台 Windows 或 Mac",
+     "forWho": "想在家裡用筆電遙控桌機的人",
+     "tryIt": "到 GitHub Releases 下載 uulan-windows-x64-setup.exe 等安裝檔",
+     "warn": "新專案，只能在同一個區域網路內使用",
+     "language": "Rust",
+     "stars": 255,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "mrnote-ai/MRNote",
+     "does": "結合寫作、白板、規劃，以及真正的 Word、Excel、PowerPoint、PDF 編輯的 AI 工作空間",
+     "forWho": "想把筆記和辦公文件放在同一處的人",
+     "tryIt": "到官網 mr-note.com 線上試用或下載；開發者可用 claude mcp add mroffice -- npx -y mroffice-mcp 接到 Claude",
+     "warn": "新專案，AI 功能可能需要模型金鑰",
+     "language": "TypeScript",
+     "stars": 362,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "SethRobinson/Patchy",
+     "does": "免費開源的影像編輯器，能開啟和存回 PSD 檔，操作方式接近 Photoshop",
+     "forWho": "想找免費 Photoshop 替代品的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 或 macOS 版，也可以直接到官網 patchyimageeditor.com 在瀏覽器試用",
+     "language": "C++",
+     "stars": 1246,
+     "gained": 223,
+     "since": "weekly",
+     "demo": "xhM6RvmcjGU"
+    },
+    {
+     "repo": "DominikScholz/walzer",
+     "does": "用幾行 JavaScript 寫出一首歌，在即時編輯器裡邊改邊聽，再用小型 Rust/WASM 引擎放進任何 App",
+     "forWho": "想用程式寫音樂或幫遊戲配樂的人",
+     "tryIt": "終端機輸入 npm install walzerjs",
+     "language": "TypeScript",
+     "stars": 429,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "EL4CTEO/rust-blender-mcp",
+     "does": "用 Rust 重寫的 Blender MCP，讓 Claude 等 AI 直接在 Blender 裡建模型，還能看多角度截圖檢查成果",
+     "forWho": "想用 AI 協助做 3D 模型的人",
+     "tryIt": "終端機輸入 npm install -g @el4cteo/rust-blender-mcp，再用 claude mcp add 加入",
+     "warn": "需要先安裝 Blender 與 Claude Code 等 AI 工具",
+     "language": "Rust",
+     "stars": 1000,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "kajisho5/ffmpeg-skill",
+     "does": "給 AI 寫程式工具用的本機剪片工具，41 種 FFmpeg 功能：剪輯、上字幕、改比例、調音量、輸出各平台格式",
+     "forWho": "想叫 AI 幫忙剪短影音的人",
+     "tryIt": "終端機輸入 npx ffmpeg-skill，不需要帳號或 API 金鑰",
+     "language": "Python",
+     "stars": 15216,
+     "gained": 10248,
+     "since": "monthly"
+    },
+    {
+     "repo": "Vincentwei1021/video-talkcraft",
+     "does": "讓 Claude Code 或 Codex 變成動態設計工作室，依旁白逐字對齊做出有鏡頭運動的解說影片",
+     "forWho": "想做知識型解說影片的創作者",
+     "tryIt": "終端機輸入 npx skills add Vincentwei1021/video-talkcraft，需要 Node 18 以上",
+     "warn": "說明以簡體中文為主，算圖需要一點電腦效能",
+     "language": "HTML",
+     "stars": 2737,
+     "gained": 11,
+     "since": "daily"
+    },
+    {
+     "repo": "greensock/GSAP",
+     "does": "老牌的 JavaScript 動畫函式庫，網頁捲動、文字拆字、變形等特效都能做，現在所有外掛都免費",
+     "forWho": "想讓網頁動起來的前端與設計師",
+     "tryIt": "終端機輸入 npm install gsap",
+     "language": "JavaScript",
+     "stars": 32039,
+     "gained": 426,
+     "since": "weekly"
+    },
+    {
+     "repo": "lucasmarkes/hairline",
+     "does": "會跟著滑鼠游標轉動的等角線條人物插圖元件，可放進 React 或任何網頁",
+     "forWho": "想讓網站多一點互動小細節的設計師",
+     "tryIt": "終端機輸入 npm i @lucasmarkes/hairline",
+     "language": "TypeScript",
+     "stars": 4690,
+     "gained": 430,
+     "since": "weekly"
+    },
+    {
+     "repo": "jrouwe/JoltPhysics",
+     "does": "多核心最佳化的 C++ 物理引擎，處理剛體碰撞，曾用在《地平線：西域禁地》《死亡擱淺 2》",
+     "forWho": "自己做遊戲或 VR、需要物理效果的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "C++",
+     "stars": 12908,
+     "gained": 256,
+     "since": "weekly",
+     "demo": "pwyCW0yNKMA"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "DuarteSantos8/openGym",
+     "does": "開源的健身與體重紀錄 App，排課表、記錄訓練、看練到哪些肌群，可匯入 Strong、Hevy 的紀錄",
+     "forWho": "上健身房想記錄進度的人",
+     "tryIt": "在 App Store 安裝（iPhone 與 Apple Watch），Android 下載 APK；想自架就用 docker compose up -d",
+     "language": "JavaScript",
+     "stars": 26054,
+     "gained": 140,
+     "since": "daily"
+    },
+    {
+     "repo": "AbrahamPaulJ/nightmare-mobile",
+     "does": "在 Android 手機上離線跑 AI 生圖與生影片，用類似 ComfyUI 的節點圖組合流程",
+     "forWho": "想不連網就在手機上玩 AI 繪圖的人",
+     "tryIt": "到 GitHub Releases 下載 APK，或加入 Google Play 封閉測試安裝",
+     "warn": "需要 Qualcomm 晶片的高階 Android 手機，模型檔很大",
+     "language": "Kotlin",
+     "stars": 401,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "termux/termux-api",
+     "does": "Termux 的外掛 App，讓 Android 手機上的命令列程式能讀取電池、拍照、發通知、用感應器等手機功能",
+     "forWho": "在手機上寫腳本自動化的人",
+     "tryIt": "從 F-Droid 安裝 Termux:API",
+     "warn": "需要搭配同來源安裝的 Termux",
+     "language": "Java",
+     "stars": 4800,
+     "gained": 52,
+     "since": "weekly"
+    },
+    {
+     "repo": "SimonSchubert/omalauncher",
+     "does": "Android 桌面啟動器，讓 AI 代理幫你做自己的小 App 和小工具，還能在不 Root 的情況下跑 Arch Linux",
+     "forWho": "喜歡把手機桌面改造成自己風格的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要 AI 模型金鑰，權限較大",
+     "language": "Kotlin",
+     "stars": 1116,
+     "gained": 318,
+     "since": "weekly"
+    },
+    {
+     "repo": "exteraSquad/exteraGram",
+     "does": "以官方 Android 原始碼為基礎的 Telegram 第三方用戶端，加了更多介面調整與外掛功能",
+     "forWho": "重度使用 Telegram 的 Android 用戶",
+     "tryIt": "到 Telegram 頻道 @exteraReleases 下載最新版",
+     "warn": "非官方 App，會登入你的 Telegram 帳號",
+     "language": "Java",
+     "stars": 1988,
+     "gained": 85,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "zulip/zulip",
+     "does": "開源的團隊聊天軟體，用「主題串」整理對話，訊息再多也不會淹沒，可以自己架在主機上",
+     "forWho": "想要自架 Slack 替代品的團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Python",
+     "stars": 26396,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "mattermost/mattermost",
+     "does": "可自架的團隊協作平台，聊天、頻道、工作流程都在自己的主機上，有網頁、手機與桌面 App",
+     "forWho": "重視資料留在自己手上的公司或社群",
+     "tryIt": "照官方文件 docs.mattermost.com 的部署指南用 Docker 安裝",
+     "language": "TypeScript",
+     "stars": 39830,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "halo-dev/halo",
+     "does": "中文圈熱門的開源建站工具，可架個人部落格、知識庫、公司官網或線上商店",
+     "forWho": "想擁有自己部落格的人",
+     "tryIt": "終端機輸入 docker run -d --name halo -p 8090:8090 -v ~/.halo2:/root/.halo2 halohub/halo:2.27",
+     "language": "Java",
+     "stars": 40564,
+     "gained": 30,
+     "since": "daily"
+    },
+    {
+     "repo": "logto-io/logto",
+     "does": "開源的登入與權限系統，幫你的網站或 App 加上帳號登入、單一登入（SSO）和角色權限",
+     "forWho": "做 SaaS 或 App、不想自己刻登入功能的開發者",
+     "tryIt": "安裝 Docker Desktop 後，照 README 用 curl 下載 docker-compose.yml 並執行 docker compose up",
+     "language": "TypeScript",
+     "stars": 15038,
+     "gained": 3,
+     "since": "daily"
+    },
+    {
+     "repo": "DefectDojo/django-DefectDojo",
+     "does": "集中管理各種資安掃描結果的平台，把漏洞去重、排優先順序並追蹤修補進度",
+     "forWho": "負責公司系統資安的工程師",
+     "tryIt": "git clone 這個專案後，在資料夾裡輸入 docker compose up",
+     "language": "Python",
+     "stars": 5372,
+     "gained": 6,
+     "since": "daily"
+    },
+    {
+     "repo": "maxgoedjen/secretive",
+     "does": "把 SSH 金鑰存在 Mac 的 Secure Enclave 晶片裡，金鑰無法被複製帶走，每次使用可要求指紋確認",
+     "forWho": "用 Mac 連伺服器或 GitHub 的開發者",
+     "tryIt": "終端機輸入 brew install secretive，或到 GitHub Releases 下載",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 9670,
+     "gained": 10,
+     "since": "daily"
+    },
+    {
+     "repo": "netdata/netdata",
+     "does": "即時監控伺服器的工具，CPU、記憶體、網路、容器等上千種指標每秒更新，裝好就有儀表板",
+     "forWho": "有自己主機或 NAS、想看健康狀況的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Go",
+     "stars": 81832,
+     "gained": 132,
+     "since": "weekly"
+    },
+    {
+     "repo": "hashicorp/vault",
+     "does": "集中保管密碼、API 金鑰和憑證的系統，控管誰能取用並留下紀錄",
+     "forWho": "管理多套系統密鑰的維運團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "企業級工具，設定較複雜",
+     "language": "Go",
+     "stars": 36618,
+     "gained": 14,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "rohitg00/ai-engineering-from-scratch",
+     "does": "從零學 AI 工程的完整課程，一路從基礎做到訓練模型與上線的期末專題，每章都有實作",
+     "forWho": "想系統性學會做 AI 應用的工程師",
+     "tryIt": "直接在 GitHub 頁面依章節閱讀，或輸入 npx skills add rohitg00/ai-engineering-from-scratch 讓 AI 代理陪你學",
+     "language": "Python",
+     "stars": 82359,
+     "gained": 219,
+     "since": "daily"
+    },
+    {
+     "repo": "vinta/awesome-python",
+     "does": "超大型 Python 工具精選清單，依用途分類回答「我想用 Python 做某件事，該用哪個套件」",
+     "forWho": "學 Python、找套件的人",
+     "tryIt": "直接在 GitHub 頁面依分類瀏覽",
+     "language": "Python",
+     "stars": 338855,
+     "gained": 231,
+     "since": "daily"
+    },
+    {
+     "repo": "datawhalechina/Agent-Learning-Hub",
+     "does": "Datawhale 整理的 AI 代理學習路線與資料庫，從概念、框架到實作專案一路排好",
+     "forWho": "想入門 AI Agent 開發的人",
+     "tryIt": "直接在 GitHub 頁面閱讀",
+     "warn": "內容為簡體中文",
+     "language": "HTML",
+     "stars": 9907,
+     "gained": 83,
+     "since": "daily"
+    },
+    {
+     "repo": "eternity4719/HowToLiveBetter",
+     "does": "一本講究證據的生活指南，涵蓋防病、急救、理財、法律、育兒等主題，每條寫明成本、效益與原始出處",
+     "forWho": "想用可靠資料做生活決定的人",
+     "tryIt": "到 GitHub Releases 下載 PDF、EPUB 或離線單檔 HTML 版",
+     "warn": "簡體中文，法規與社保內容以中國為主",
+     "language": "HTML",
+     "stars": 78799,
+     "gained": 98,
+     "since": "daily"
+    },
+    {
+     "repo": "NotHarshhaa/DevOps-Projects",
+     "does": "從入門到進階的 DevOps 實戰專案集，涵蓋 AWS、Kubernetes、Docker、Terraform、CI/CD，每個都有步驟說明",
+     "forWho": "想累積 DevOps 作品集的人",
+     "tryIt": "直接在 GitHub 頁面挑一個專案照步驟做",
+     "warn": "部分專案會用到雲端服務，可能產生費用",
+     "language": "Java",
+     "stars": 5726,
+     "gained": 28,
+     "since": "daily"
+    },
+    {
+     "repo": "ossu/computer-science",
+     "does": "用免費線上課程自學資訊工程的完整課表，依大學學程順序排好每一門課",
+     "forWho": "想自學電腦科學、補基礎的人",
+     "tryIt": "直接在 GitHub 頁面依課表順序上課",
+     "language": "HTML",
+     "stars": 212399,
+     "gained": 707,
+     "since": "weekly"
+    },
+    {
+     "repo": "OWASP/Top10",
+     "does": "OWASP 官方的網站十大資安風險文件，說明每種常見漏洞的成因、案例與防護方式",
+     "forWho": "寫網站、想避開常見漏洞的開發者",
+     "tryIt": "直接在 GitHub 頁面閱讀文件",
+     "language": "HTML",
+     "stars": 6696,
+     "gained": 11,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "obra/superpowers",
+   "title": "Superpowers 怎麼讓 AI 先想清楚再寫程式：完整工作流解說",
+   "source": "思思主播",
+   "yt": "WqZkpl4Oefk"
+  },
+  {
+   "repo": "jamiepine/voicebox",
+   "title": "在自己電腦離線複製聲音、生成語音：Voicebox 實測（英文）",
+   "source": "TryTestAI",
+   "yt": "o-IIYnckSF0"
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "title": "一個 App 管所有 AI 寫程式代理：T3 Code 快速評測（英文）",
+   "source": "Your Average Tech Bro",
+   "yt": "atyZsZ4W9ag"
+  },
+  {
+   "repo": "ggml-org/whisper.cpp",
+   "title": "不連網也能語音轉文字：用 whisper.cpp 在本機跑 Whisper（英文）",
+   "source": "Null Type",
+   "yt": "U87ywEWc1_c"
+  },
+  {
+   "repo": "BurntSushi/ripgrep",
+   "title": "比 grep 快好幾倍的搜尋指令 ripgrep 入門（英文）",
+   "source": "John McBride",
+   "yt": "ZcZEH-k9J28"
+  },
+  {
+   "repo": "charmbracelet/glow",
+   "title": "讓終端機裡的 Markdown 變漂亮：Glow 使用示範（英文）",
+   "source": "Awesome Open Source",
+   "yt": "waXQDSHEWBQ"
+  },
+  {
+   "repo": "halo-dev/halo",
+   "title": "用 Docker 一步步架起 Halo 個人部落格（簡體中文）",
+   "source": "莱卡云",
+   "yt": "Puk9Ewm1xL4"
+  }
+ ]
+}
