@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-10T23:17:34.579Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "anthropics/claude-code",
+     "does": "Anthropic 官方的 AI 寫程式工具，在終端機裡讀懂整個專案，幫你改程式、解釋程式碼、處理 git 流程",
+     "forWho": "想讓 AI 直接動手改專案的開發者",
+     "tryIt": "終端機輸入 curl -fsSL https://claude.ai/install.sh | bash，或用 brew install --cask claude-code",
+     "warn": "需要 Claude 付費方案或 API 金鑰，會在你的電腦上執行指令",
+     "language": "TypeScript",
+     "stars": 158859,
+     "gained": 181,
+     "since": "daily"
+    },
+    {
+     "repo": "NousResearch/hermes-agent",
+     "does": "會越用越懂你的 AI 代理：自己累積記憶與技能，可接 Telegram 等聊天軟體當私人助理",
+     "forWho": "想養一個長期 AI 私人助理的人",
+     "tryIt": "終端機輸入 curl -fsSL https://hermes-agent.nousresearch.com/install.sh | bash",
+     "warn": "需自備模型 API 金鑰；防毒軟體可能誤報內附的 uv.exe",
+     "language": "Python",
+     "stars": 270196,
+     "gained": 376,
+     "since": "daily"
+    },
+    {
+     "repo": "Graphify-Labs/graphify",
+     "does": "把整個程式庫連同文件、SQL、PDF 轉成可查詢的知識圖譜，讓 Claude Code、Cursor 等用 /graphify 直接查關係",
+     "forWho": "專案太大、AI 常找不到程式碼的開發者",
+     "tryIt": "需要 Python 3.11 以上，終端機輸入 uv tool install graphifyy（或 pipx install graphifyy）",
+     "language": "Python",
+     "stars": 159519,
+     "gained": 464,
+     "since": "daily"
+    },
+    {
+     "repo": "MiniMax-AI/minimax-code",
+     "does": "MiniMax 推出的 AI 寫程式工具 MCode，強調在成本有限下完成任務，支援外掛、Hooks 與沙盒",
+     "forWho": "想找 Claude Code 替代品、在意花費的開發者",
+     "tryIt": "到 GitHub 頁面點 Download MCode 下載；寫程式整合可 npm install @minimax-ai/code-sdk",
+     "warn": "需要 MiniMax 帳號或 API 金鑰",
+     "language": "TypeScript",
+     "stars": 2966,
+     "gained": 200,
+     "since": "daily"
+    },
+    {
+     "repo": "google/artemis",
+     "does": "Google 出的工具，用一句話描述就能自動操作 Android 手機完成整段流程，還會留下紀錄與重播，可接 Claude Code",
+     "forWho": "要測試 App 或自動化手機操作的開發者",
+     "tryIt": "照 README 用 uv 安裝後執行 uv run artemis init 設定，瀏覽器會開啟裝置連線精靈",
+     "warn": "會實際操作連接的手機，建議用測試機",
+     "language": "Python",
+     "stars": 18897,
+     "gained": 119,
+     "since": "daily"
+    },
+    {
+     "repo": "elie222/inbox-zero",
+     "does": "開源的 AI 信箱助理，自動分類、回覆草稿、整理電子報與冷郵件，幫你把收件匣清到零",
+     "forWho": "每天被大量 email 淹沒的人",
+     "tryIt": "終端機輸入 npx @inbox-zero/cli setup 再 npx @inbox-zero/cli start（需 Docker 與 Node.js 24）",
+     "warn": "會讀取並操作你的信箱；需 AI 服務金鑰",
+     "language": "TypeScript",
+     "stars": 13299,
+     "gained": 15,
+     "since": "daily"
+    },
+    {
+     "repo": "openclaw/Peekaboo",
+     "does": "macOS 命令列工具與 MCP，讓 AI 代理能截取任一 App 或全螢幕畫面，並用 AI 回答畫面上的問題",
+     "forWho": "想讓 AI 看得到 Mac 螢幕的人",
+     "tryIt": "終端機輸入 brew install openclaw/tap/peekaboo，或到 GitHub Releases 下載簽章過的 DMG",
+     "warn": "只支援 macOS，需要開啟螢幕錄製權限",
+     "language": "Swift",
+     "stars": 5598,
+     "gained": 38,
+     "since": "weekly"
+    },
+    {
+     "repo": "majidmanzarpour/threejs-game-skills",
+     "does": "一組 AI 技能，教 Claude Code、Codex 做出可玩的 Three.js 網頁遊戲，涵蓋玩法、畫面、介面與測試",
+     "forWho": "想用 AI 做 3D 網頁小遊戲的人",
+     "tryIt": "終端機輸入 npx skills add majidmanzarpour/threejs-game-skills --skill '*' -a claude-code -g -y",
+     "warn": "產生 3D 模型等素材的功能需要額外付費 API",
+     "language": "Python",
+     "stars": 3633,
+     "gained": 77,
+     "since": "daily"
+    },
+    {
+     "repo": "ethanplusai/designtaste",
+     "does": "給 AI 代理的設計品味技能，附網站設計靈感圖庫與免登入 MCP，讓 AI 做出的網頁比較好看",
+     "forWho": "用 AI 做網站卻嫌畫面太陽春的人",
+     "tryIt": "終端機輸入 npx skills add ethanplusai/designtaste，或在 Claude Code 用 /plugin 安裝 design-taste",
+     "language": "JavaScript",
+     "stars": 324,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Ar9av/obsidian-wiki",
+     "does": "讓 AI 代理在 Obsidian 筆記庫裡自己建立、維護一套知識 wiki，當作 AI 的長期記憶",
+     "forWho": "用 Obsidian 又想讓 AI 幫忙整理筆記的人",
+     "tryIt": "終端機輸入 pip install obsidian-wiki；Claude Code 可用 /plugin marketplace add Ar9av/obsidian-wiki",
+     "language": "Python",
+     "stars": 3920,
+     "gained": 20,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "amazon-science/chronos-forecasting",
+     "does": "Amazon 的預訓練時間序列模型，丟進銷售、流量等歷史數字就能預測未來走勢，新版還能用文字描述即將發生的事件",
+     "forWho": "要做銷售或流量預測的資料分析人",
+     "tryIt": "終端機輸入 pip install chronos-forecasting（需 3.0 以上），再照 README 範例用 pandas 讀資料預測",
+     "language": "Python",
+     "stars": 6509,
+     "gained": 115,
+     "since": "weekly"
+    },
+    {
+     "repo": "FluidInference/FluidAudio",
+     "does": "在 Apple 裝置本機跑的語音模型套件，提供語音轉文字、文字轉語音、偵測說話與分辨講者",
+     "forWho": "想做離線語音功能的 iOS／Mac 開發者",
+     "tryIt": "在 Xcode 用 Swift Package 加入；React Native 可裝 @fluidinference/react-native-fluidaudio",
+     "warn": "需要 Apple Silicon 或較新的 iPhone",
+     "language": "Swift",
+     "stars": 3391,
+     "gained": 9,
+     "since": "daily"
+    },
+    {
+     "repo": "JakeATX/llamAmpere",
+     "does": "針對 RTX 3090 等 Ampere 顯示卡最佳化的 llama.cpp 分支，本機跑大模型速度明顯更快、可吃超長上下文",
+     "forWho": "有 RTX 30 系列顯卡、想本機跑模型的人",
+     "tryIt": "到 GitHub Releases 下載 Linux tar 或 Windows zip，再依顯卡記憶體下載對應的模型檔",
+     "warn": "需要 NVIDIA RTX 30 系列顯示卡",
+     "language": "C++",
+     "stars": 541,
+     "gained": 11,
+     "since": "daily"
+    },
+    {
+     "repo": "borealisalastor-byte/ai-vision-lab",
+     "does": "Vestra：在瀏覽器裡直接辨識照片中 191 種日常物品，用 YOLO-World 模型，照片不用上傳",
+     "forWho": "想體驗或研究物件辨識的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，pip install -r requirements.txt 後下載模型",
+     "warn": "剛建立的新專案，還在早期階段",
+     "language": "Python",
+     "stars": 270,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "d2lang/d2",
+     "does": "用簡單文字寫出流程圖、架構圖的圖表語言，自動排版，改文字就改圖",
+     "forWho": "常畫系統架構圖、討厭拖拉框框的人",
+     "tryIt": "終端機輸入 curl -fsSL https://d2lang.com/install.sh | sh -s --；Windows 到 Releases 下載 MSI",
+     "language": "Go",
+     "stars": 26096,
+     "gained": 91,
+     "since": "weekly"
+    },
+    {
+     "repo": "anomalyco/tear",
+     "does": "確定性模擬與模型測試工具，自動找出程式在各種操作順序下的錯誤，並縮成最短重現步驟",
+     "forWho": "想抓出難以重現 bug 的 JavaScript 開發者",
+     "tryIt": "終端機輸入 npx tear init shop 建立範例，再 npx tear test shop/shop.tear.ts --plant-bug 看它抓錯",
+     "language": "TypeScript",
+     "stars": 668,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "mobile-dev-inc/Maestro",
+     "does": "用簡單的 YAML 寫手機與網頁的端到端自動測試，也有圖形介面 Maestro Studio 可錄製",
+     "forWho": "要測 iOS／Android App 的開發者與 QA",
+     "tryIt": "終端機輸入 curl -fsSL \"https://get.maestro.mobile.dev\" | bash，或下載 Maestro Studio",
+     "language": "Kotlin",
+     "stars": 16682,
+     "gained": 94,
+     "since": "weekly"
+    },
+    {
+     "repo": "man-group/ArcticDB",
+     "does": "為 Python 資料科學打造的高速 DataFrame 資料庫，可直接存在 S3 等儲存空間，不用架伺服器",
+     "forWho": "處理大量時間序列或表格資料的分析師",
+     "tryIt": "終端機輸入 pip install arcticdb",
+     "language": "C++",
+     "stars": 2893,
+     "gained": 91,
+     "since": "daily"
+    },
+    {
+     "repo": "slint-ui/slint",
+     "does": "宣告式 GUI 工具包，用 Rust、C++、JavaScript 或 Python 寫原生桌面與嵌入式介面，可從 Figma 匯入",
+     "forWho": "想做桌面或嵌入式裝置介面的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，可搭配 Figma to Slint 外掛",
+     "language": "Rust",
+     "stars": 24937,
+     "gained": 39,
+     "since": "daily",
+     "demo": "WBcv4V-whHk"
+    },
+    {
+     "repo": "honojs/hono",
+     "does": "輕量又快的網頁後端框架，同一份程式能跑在 Cloudflare Workers、Deno、Bun、Node.js 等環境",
+     "forWho": "要寫 API 或部署到邊緣運算的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "TypeScript",
+     "stars": 33500,
+     "gained": 20,
+     "since": "daily"
+    },
+    {
+     "repo": "zed-industries/gpui",
+     "does": "Zed 編輯器背後的 GPU 加速 Rust 介面框架，獨立出來讓大家做高效能桌面 App",
+     "forWho": "想用 Rust 寫流暢桌面程式的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "仍是 1.0 前版本，API 可能大改",
+     "language": "Rust",
+     "stars": 4472,
+     "gained": 918,
+     "since": "daily"
+    },
+    {
+     "repo": "microsoft/agent-framework",
+     "does": "微軟的 AI 代理開發框架，支援 Python 與 .NET，可建立多個代理協作的工作流程",
+     "forWho": "要在公司系統裡開發 AI 代理的工程師",
+     "tryIt": "終端機輸入 pip install agent-framework",
+     "language": "Python",
+     "stars": 281,
+     "gained": 145,
+     "since": "weekly",
+     "demo": "AAgdMhftj8w"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "Homebrew/BrewUI",
+     "does": "Homebrew 官方的 macOS 圖形介面，不用打指令就能搜尋、安裝、更新軟體",
+     "forWho": "用 Mac 但不想碰終端機的人",
+     "tryIt": "終端機輸入 brew install --cask homebrew-app",
+     "warn": "只支援 macOS，需先裝好 Homebrew",
+     "language": "Swift",
+     "stars": 2957,
+     "gained": 21,
+     "since": "daily"
+    },
+    {
+     "repo": "alejandrobujan/tendedero",
+     "does": "小巧的 Mac App，把每張截圖和複製的內容像曬衣繩一樣掛在螢幕上方，還能搜尋裡面的文字",
+     "forWho": "常截圖、複製貼上的 Mac 使用者",
+     "tryIt": "到 GitHub Releases 下載 DMG，或終端機輸入 brew install tendedero",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 3561,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "LingCore/WinShun",
+     "does": "免費 Windows 搜尋啟動器：雙擊 Ctrl 秒搜檔案、全文搜 Word／Excel／PDF、剪貼簿歷史",
+     "forWho": "覺得 Windows 內建搜尋太慢的人",
+     "tryIt": "到 GitHub Releases 或官網下載頁下載安裝檔，也可用 Scoop、WinGet 安裝",
+     "warn": "介面以簡體中文為主，只支援 Windows",
+     "language": "C++",
+     "stars": 1767,
+     "gained": 75,
+     "since": "daily"
+    },
+    {
+     "repo": "syncthing/syncthing",
+     "does": "不經雲端的檔案同步工具，電腦、手機之間直接點對點同步資料夾，免費又不限容量",
+     "forWho": "想在多台裝置同步檔案又不想放雲端的人",
+     "tryIt": "到 GitHub Releases 下載對應系統的版本，安裝後在瀏覽器介面加入裝置與資料夾",
+     "language": "Go",
+     "stars": 91619,
+     "gained": 464,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "aseprite/aseprite",
+     "does": "專業的像素畫與動畫編輯器，逐格畫角色動畫、做遊戲圖塊都方便",
+     "forWho": "畫像素畫或做獨立遊戲美術的人",
+     "tryIt": "照 GitHub 頁面 README 的說明自行編譯，或購買官方版、Steam 版",
+     "warn": "原始碼免費但官方安裝檔要付費",
+     "language": "C++",
+     "stars": 41485,
+     "gained": 27,
+     "since": "daily",
+     "demo": "G_JeWBaxQIg"
+    },
+    {
+     "repo": "f3d-app/f3d",
+     "does": "快速又極簡的 3D 檔案檢視器，開啟 glTF、STL、OBJ 等格式直接看模型",
+     "forWho": "常要預覽 3D 模型檔的人",
+     "tryIt": "到官網下載頁 f3d.app/download 下載對應系統的安裝檔",
+     "language": "C++",
+     "stars": 5175,
+     "gained": 49,
+     "since": "weekly"
+    },
+    {
+     "repo": "TokisanGames/Terrain3D",
+     "does": "Godot 4 的高效能地形系統，可直接在編輯器裡雕塑、上色大面積遊戲地形",
+     "forWho": "用 Godot 做開放場景遊戲的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "C++",
+     "stars": 5178,
+     "gained": 160,
+     "since": "weekly"
+    },
+    {
+     "repo": "lemomo-ai/lemo-opuscar",
+     "does": "給 Claude Code 的影片風格工具箱，99 種風格，每種都附完全用程式碼做出的示範短片",
+     "forWho": "想用 AI 寫程式做動態影片的人",
+     "tryIt": "照 GitHub 頁面 README 在 Claude Code 用 /plugin 安裝",
+     "warn": "需要 Claude Code 付費方案",
+     "language": "JavaScript",
+     "stars": 27910,
+     "gained": 13551,
+     "since": "monthly"
+    },
+    {
+     "repo": "arjun988/blender-skills",
+     "does": "94 個 Blender 專門技能，讓 Cursor、Claude Code 透過 MCP 從草模一路做到匯出遊戲引擎",
+     "forWho": "想讓 AI 幫忙做 3D 建模的人",
+     "tryIt": "先在 Blender 安裝 BlenderMCP 外掛，再照 README 讓 AI 工具連上 Blender",
+     "warn": "AI 會直接操作你的 Blender 專案",
+     "language": "TypeScript",
+     "stars": 6660,
+     "gained": 4221,
+     "since": "monthly"
+    },
+    {
+     "repo": "Jaciezyt/bot-avatar",
+     "does": "做一個會跟著游標轉頭、轉眼睛的 2.5D 平面角色頭像，可放在網站上",
+     "forWho": "想讓個人網站更生動的人",
+     "tryIt": "打開線上 Maker 複製提示詞給圖像 AI 產生素材，或 pnpm install 後在本機執行",
+     "language": "JavaScript",
+     "stars": 272,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "Ylianst/MeshCentral",
+     "does": "自架的網頁版遠端管理平台，裝好代理程式就能從瀏覽器遠端桌面、管理家裡或公司的電腦",
+     "forWho": "要幫家人或公司遠端維修電腦的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "權限很大，伺服器務必設好密碼與 HTTPS",
+     "language": "JavaScript",
+     "stars": 7868,
+     "gained": 8,
+     "since": "daily"
+    },
+    {
+     "repo": "zitadel/zitadel",
+     "does": "開源的身分驗證平台，幫你的 App 加上登入、單一登入、多因素驗證與權限管理",
+     "forWho": "要自己管使用者登入系統的開發團隊",
+     "tryIt": "下載官方 docker-compose.yml 與 .env.example，執行 docker compose up -d --wait",
+     "language": "Go",
+     "stars": 15770,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "bookorbit/bookorbit",
+     "does": "自架的閱讀空間，集中管理電子書、PDF、漫畫和有聲書，還有 iPhone、Android 原生 App 同步進度",
+     "forWho": "收藏很多電子書與有聲書的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明架好伺服器，再用官方 App 連線",
+     "language": "TypeScript",
+     "stars": 7476,
+     "gained": 155,
+     "since": "daily"
+    },
+    {
+     "repo": "matheusmongarde/pulse",
+     "does": "免費開源的診所管理系統，包含預約、櫃檯收款、病歷、財務與客戶管理，可跑在自己電腦或主機",
+     "forWho": "想自架管理系統的小型診所或工作室",
+     "tryIt": "照 README 用 Docker 執行 docker run -d --name pulso -p 4320:4320 pulso",
+     "warn": "介面為葡萄牙文，部分功能針對巴西",
+     "language": "TypeScript",
+     "stars": 277,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "bex-co/bex",
+     "does": "開源版的 Render 部署平台，git push 就自動建置、部署到你自己的主機，AI 代理也能操作",
+     "forWho": "想自架部署平台、擺脫雲端帳單的團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要 Kubernetes 環境，初次建置要數分鐘",
+     "language": "Go",
+     "stars": 1949,
+     "gained": 90,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "anthropics/claude-quickstarts",
+     "does": "Anthropic 官方的範例專案合集，包含客服機器人、資料分析、電腦操作代理等可直接改的起手專案",
+     "forWho": "想用 Claude API 做出第一個應用的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，挑一個範例資料夾開始",
+     "warn": "需要 Claude API 金鑰",
+     "language": "Python",
+     "stars": 22329,
+     "gained": 80,
+     "since": "daily"
+    },
+    {
+     "repo": "twbs/examples",
+     "does": "Bootstrap 官方範例，示範如何在 Webpack、Vite、Parcel 等工具裡正確使用 Bootstrap",
+     "forWho": "剛學前端、想照範例做網頁的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "HTML",
+     "stars": 766,
+     "gained": 2,
+     "since": "daily"
+    },
+    {
+     "repo": "XiaomingX/ai-money-maker-handbook",
+     "does": "整理各種用 AI 做副業的點子與案例，從內容創作到小工具開發都有",
+     "forWho": "想找 AI 副業靈感的人",
+     "tryIt": "直接在 GitHub 頁面閱讀，也有英文版",
+     "warn": "內容為簡體中文，賺錢案例請自行判斷可行性",
+     "language": "CSS",
+     "stars": 10930,
+     "gained": 1193,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "anthropics/claude-code",
+   "title": "非工程師也能上手：從零設定 Claude Code 打造 AI 助理",
+   "source": "柚智夫妻 X 雷蒙三十",
+   "yt": "xo7dE80ktu4"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "title": "Hermes Agent 保姆級安裝教學，看它為何讓人棄用龍蝦",
+   "source": "PAPAYA 電腦教室",
+   "yt": "-EivK7vpOXY"
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "title": "Graphify MCP 實作：讓每個 AI 代理共用一張程式知識圖（英文）",
+   "source": "Data Science Basics | AI",
+   "yt": "2r5KgB7cUEo"
+  },
+  {
+   "repo": "syncthing/syncthing",
+   "title": "Syncthing 新手教學：多台電腦資料夾同步一步步設定（英文）",
+   "source": "Vladimir Campos [EN]",
+   "yt": "wSG48XBZfxY"
+  },
+  {
+   "repo": "aseprite/aseprite",
+   "title": "Aseprite 像素教學：改顏色與抗鋸齒的實用訣竅",
+   "source": "Los-muteki 像素美術實驗室",
+   "yt": "RC0Xma5924E"
+  },
+  {
+   "repo": "d2lang/d2",
+   "title": "D2 新手速成：用幾行文字畫出漂亮架構圖（英文）",
+   "source": "Steve's teacher",
+   "yt": "9f25WKg3SQI"
+  },
+  {
+   "repo": "Ylianst/MeshCentral",
+   "title": "MeshCentral 官方基礎教學：從網頁遠端管理電腦（英文）",
+   "source": "MeshCentral",
+   "yt": "D9Q7M7PdTg0"
+  }
+ ]
+}
