@@ -1,0 +1,575 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-11T23:18:22.954Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "cloudflare/security-audit-skill",
+     "does": "給 AI 寫程式代理用的資安稽核技能，分好幾階段檢查程式碼與套件漏洞，每個發現都另外驗證，並輸出機器可讀的報告",
+     "forWho": "想讓 AI 幫忙做程式碼資安檢查的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，把技能加進你的 coding agent",
+     "warn": "只用在自己的程式碼；會查詢 OSV 等外部漏洞資料庫",
+     "language": "JavaScript",
+     "stars": 85147,
+     "gained": 453,
+     "since": "daily"
+    },
+    {
+     "repo": "KKKKhazix/khazix-skills",
+     "does": "中國 AI 創作者「數位生命卡茲克」公開的技能合集，含多模型協作 agent-cast、定目標 leader、磁碟分析與寫作技能",
+     "forWho": "想直接套用現成 AI 技能、懂中文的 Claude Code 使用者",
+     "tryIt": "Claude Code 輸入 /plugin marketplace add KKKKhazix/khazix-skills 後，再 /plugin install 安裝",
+     "warn": "說明以簡體中文為主",
+     "language": "Python",
+     "stars": 23445,
+     "gained": 175,
+     "since": "daily"
+    },
+    {
+     "repo": "garrytan/gstack",
+     "does": "YC 執行長 Garry Tan 的 AI 寫程式工作流程：程式碼審查、QA 測試、擋下危險指令，讓 AI 送出的 PR 附上自己的驗證證據",
+     "forWho": "用 Claude Code 等 AI 代理大量寫程式、想把關品質的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add garrytan/gstack，再 /plugin install gstack@gstack",
+     "language": "TypeScript",
+     "stars": 143621,
+     "gained": 290,
+     "since": "daily"
+    },
+    {
+     "repo": "can1357/oh-my-pi",
+     "does": "把 IDE 功能直接接進來的終端機 AI 寫程式代理，能理解專案結構並修改程式碼",
+     "forWho": "習慣在終端機工作、想換個 AI 寫程式工具的人",
+     "tryIt": "macOS 終端機輸入 brew install can1357/tap/omp，或用 README 的 curl 安裝指令",
+     "warn": "需要自備 AI 模型的 API 金鑰或訂閱",
+     "language": "TypeScript",
+     "stars": 40996,
+     "gained": 88,
+     "since": "daily"
+    },
+    {
+     "repo": "netease-youdao/LobsterAI",
+     "does": "網易有道開源的桌面 AI 代理：能編輯 Office 文件、操作瀏覽器與電腦、排程任務，還能用手機或 Telegram 遠端指揮",
+     "forWho": "想讓 AI 幫忙處理電腦上重複雜事的人",
+     "tryIt": "到 GitHub 頁面的 Download 區下載桌面版安裝",
+     "warn": "會操作你的電腦與瀏覽器，權限很大；介面以簡體中文為主",
+     "language": "TypeScript",
+     "stars": 6550,
+     "gained": 124,
+     "since": "daily"
+    },
+    {
+     "repo": "Gentleman-Programming/engram",
+     "does": "給 AI 寫程式代理的長期記憶，用單一 Go 程式加 SQLite 記住專案決策，提供 MCP、CLI 與終端機介面",
+     "forWho": "嫌 AI 代理每次開新對話就忘光的開發者",
+     "tryIt": "終端機輸入 brew install gentleman-programming/tap/engram，或到 GitHub Releases 下載",
+     "language": "Go",
+     "stars": 8528,
+     "gained": 17,
+     "since": "daily"
+    },
+    {
+     "repo": "papapitufo/atlas",
+     "does": "Claude Code 外掛，把整個程式碼庫畫成一層層的方框圖，並標出這次改了哪些地方",
+     "forWho": "接手陌生專案、想先看懂架構的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add papapitufo/atlas，再 /plugin install atlas@atlas",
+     "language": "JavaScript",
+     "stars": 566,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Jaksenc/icon-design",
+     "does": "讓 Claude Code、Codex、Cursor 畫圖示的技能，可以照你 App 現有風格補圖示，或從頭畫一整套",
+     "forWho": "做 App 或網站、缺圖示又不會設計的人",
+     "tryIt": "終端機輸入 npx skills add Jaksenc/icon-design -g",
+     "language": "Python",
+     "stars": 423,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "BytePioneer-AI/codex-host",
+     "does": "多個 AI 寫程式代理的圖形介面，可以互相委派工作、開群聊，還能跨不同電腦協作",
+     "forWho": "同時用好幾個 AI 寫程式工具的人",
+     "tryIt": "到 GitHub Releases 下載 macOS、Windows 或 Linux 版",
+     "warn": "需要自備各 AI 工具的帳號或 API 金鑰",
+     "language": "TypeScript",
+     "stars": 4029,
+     "gained": 252,
+     "since": "weekly"
+    },
+    {
+     "repo": "MervinPraison/PraisonAI",
+     "does": "可以完全離線、在自己電腦上跑的 AI 代理框架，用 Python 寫幾行就能組出多個合作的 AI 代理",
+     "forWho": "想自己動手組 AI 代理又在意資料隱私的人",
+     "tryIt": "終端機輸入 pip install praisonaiagents",
+     "language": "Python",
+     "stars": 10035,
+     "gained": 24,
+     "since": "daily",
+     "demo": "vLXobEN2Vc8"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "usemoss/moss",
+     "does": "低延遲的 AI 推論服務，內建資料檢索，適合語音助理、網頁與長時間執行的代理，提供相容 OpenAI 的 API",
+     "forWho": "在做語音或即時 AI 應用、在意反應速度的開發者",
+     "tryIt": "終端機輸入 pip install moss，或 npm install @moss-js/moss",
+     "warn": "範例呼叫 moss.dev 的雲端服務，可能需要帳號金鑰",
+     "language": "Python",
+     "stars": 4560,
+     "gained": 516,
+     "since": "daily"
+    },
+    {
+     "repo": "vllm-project/vllm-omni",
+     "does": "vLLM 團隊的推論框架，能有效率地跑同時處理文字、圖片、語音的全模態 AI 模型",
+     "forWho": "要自己架設多模態模型服務的工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要獨立顯示卡（GPU）",
+     "language": "Python",
+     "stars": 8301,
+     "gained": 29,
+     "since": "daily"
+    },
+    {
+     "repo": "OpenWhispr/openwhispr",
+     "does": "按快捷鍵說話就打出文字的語音輸入 App，可用本機的 Whisper、Parakeet 模型，聲音不必上傳",
+     "forWho": "打字慢、想用講的寫文件，又在意隱私的人",
+     "tryIt": "到 GitHub Releases 下載 macOS、Windows 或 Linux 版安裝",
+     "language": "JavaScript",
+     "stars": 13109,
+     "gained": 89,
+     "since": "daily"
+    },
+    {
+     "repo": "Osmantic/ODS",
+     "does": "在自己的電腦上一次裝好本地 AI：下載模型、聊天、代理與自動化工作流程，支援 Linux、Apple Silicon Mac、Windows",
+     "forWho": "想在家用電腦跑 AI、不想把資料丟上雲的人",
+     "tryIt": "Linux 或 Mac 終端機輸入 curl -fsSL https://install.osmantic.com/ods.sh | bash",
+     "warn": "Windows 版會要求啟用 WSL2 並安裝 Docker",
+     "language": "Python",
+     "stars": 8246,
+     "gained": 221,
+     "since": "weekly"
+    },
+    {
+     "repo": "vovanphuc/HarmoChrono",
+     "does": "即時把人聲從背景噪音中分離出來的模型，用一般 CPU 延遲不到 9 毫秒，也能在瀏覽器跑",
+     "forWho": "做語音通話、錄音或語音助理的開發者",
+     "tryIt": "終端機輸入 pip install harmochrono",
+     "language": "Python",
+     "stars": 418,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "psf/black",
+     "does": "Python 官方社群的程式碼自動排版工具，一個指令把格式統一，團隊不用再爭論縮排和換行",
+     "forWho": "寫 Python、想讓程式碼風格一致的人",
+     "tryIt": "終端機輸入 pip install black，再對檔案執行 black",
+     "language": "Python",
+     "stars": 42284,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "ShayanAbbas1/dbdelve",
+     "does": "用 Rust 寫的輕量資料庫用戶端，開啟快、佔資源少，可瀏覽與查詢資料庫",
+     "forWho": "常查資料庫、嫌現有工具太笨重的開發者",
+     "tryIt": "Mac 輸入 brew install --cask ShayanAbbas1/dbdelve/dbdelve；Windows 到 GitHub Releases 下載",
+     "language": "Rust",
+     "stars": 2447,
+     "gained": 45,
+     "since": "daily"
+    },
+    {
+     "repo": "tradingview/lightweight-charts",
+     "does": "TradingView 出的網頁圖表函式庫，用 canvas 畫出流暢的 K 線與走勢圖，檔案很小",
+     "forWho": "要在網頁上顯示價格或時間序列圖表的開發者",
+     "tryIt": "終端機輸入 npm install lightweight-charts",
+     "language": "TypeScript",
+     "stars": 18257,
+     "gained": 30,
+     "since": "daily"
+    },
+    {
+     "repo": "vercel-labs/json-render",
+     "does": "Vercel 的生成式介面框架，讓 AI 輸出 JSON，再安全地渲染成你預先定義好的 React 元件",
+     "forWho": "想讓 AI 直接產生介面畫面的前端工程師",
+     "tryIt": "終端機輸入 npm install @json-render/core @json-render/react",
+     "language": "TypeScript",
+     "stars": 20089,
+     "gained": 54,
+     "since": "daily"
+    },
+    {
+     "repo": "dequelabs/axe-core",
+     "does": "自動檢查網頁無障礙問題的引擎，例如圖片缺替代文字、顏色對比不足，可接進自動化測試",
+     "forWho": "想讓網站讓視障者也能使用的前端工程師",
+     "tryIt": "終端機輸入 npm install axe-core --save-dev",
+     "language": "HTML",
+     "stars": 8008,
+     "gained": 3,
+     "since": "daily"
+    },
+    {
+     "repo": "eslint/eslint",
+     "does": "JavaScript 最常用的程式碼檢查工具，找出錯誤與壞習慣，很多問題還能自動修好",
+     "forWho": "寫 JavaScript 或 TypeScript 的人",
+     "tryIt": "在專案資料夾輸入 npm init @eslint/config@latest，再 npx eslint yourfile.js",
+     "language": "JavaScript",
+     "stars": 27717,
+     "gained": 67,
+     "since": "weekly"
+    },
+    {
+     "repo": "arduino/arduino-ide",
+     "does": "Arduino 官方的 2.x 開發環境，寫程式、上傳到開發板、看序列埠輸出都在同一個視窗",
+     "forWho": "玩 Arduino 電子專題的學生與創客",
+     "tryIt": "到 Arduino 官網的軟體下載頁下載安裝",
+     "language": "TypeScript",
+     "stars": 3508,
+     "gained": 20,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "nikitabobko/AeroSpace",
+     "does": "macOS 的自動排列視窗工具，開新視窗就自動切成不重疊的格子，用鍵盤就能切換與移動",
+     "forWho": "Mac 上常開一堆視窗、想用鍵盤操作的人",
+     "tryIt": "終端機輸入 brew install --cask nikitabobko/tap/aerospace",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 24106,
+     "gained": 18,
+     "since": "daily",
+     "demo": "UOl7ErqWbrk"
+    },
+    {
+     "repo": "coteditor/CotEditor",
+     "does": "Mac 上輕巧的純文字編輯器，開檔快，支援語法上色、正規表示式搜尋取代",
+     "forWho": "想要比「文字編輯」好用又不笨重編輯器的 Mac 使用者",
+     "tryIt": "到 Mac App Store 搜尋 CotEditor 下載",
+     "warn": "只支援最新兩版 macOS",
+     "language": "Swift",
+     "stars": 8776,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "Ebullioscopic/Atoll",
+     "does": "把 iPhone 的「動態島」搬到 Mac 螢幕上方，顯示音樂播放、通知等資訊",
+     "forWho": "喜歡動態島、想讓 Mac 瀏海更有用的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 5466,
+     "gained": 10,
+     "since": "daily"
+    },
+    {
+     "repo": "macro-inc/macro",
+     "does": "團隊用的整合工作區，把信件、聊天、文件、待辦、通話與客戶管理放在一起，並共用 AI 記憶",
+     "forWho": "受不了在一堆工具間切來切去的小團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "部分功能使用官方雲端服務",
+     "language": "Rust",
+     "stars": 6965,
+     "gained": 204,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "jub0t/Concat",
+     "does": "開源的剪映（CapCut）替代品，在自己電腦上剪片，內建自動字幕、人聲分離、去背等 AI 功能，不加浮水印",
+     "forWho": "想找免費剪片軟體、不想註冊帳號的人",
+     "tryIt": "到 GitHub Releases 或官網 concatapp.com 下載安裝",
+     "language": "Rust",
+     "stars": 26502,
+     "gained": 419,
+     "since": "daily"
+    },
+    {
+     "repo": "browser-use/video-use",
+     "does": "讓 AI 寫程式代理幫你剪影片：用文字描述要怎麼剪，它會呼叫 ffmpeg 完成",
+     "forWho": "想用講的方式批次剪片、會用終端機的人",
+     "tryIt": "先 brew install ffmpeg，再在專案資料夾執行 pip install -e .",
+     "warn": "需要 AI 代理與 API 金鑰",
+     "language": "Python",
+     "stars": 32239,
+     "gained": 57,
+     "since": "daily"
+    },
+    {
+     "repo": "charmbracelet/vhs",
+     "does": "用一個腳本檔描述打字與指令，自動錄成終端機操作的 GIF 或影片，做教學示範很方便",
+     "forWho": "要做 CLI 工具教學、README 示範動畫的人",
+     "tryIt": "終端機輸入 brew install vhs",
+     "language": "Go",
+     "stars": 21655,
+     "gained": 131,
+     "since": "weekly"
+    },
+    {
+     "repo": "antfu/sketch-svg-match",
+     "does": "隨手畫個草圖，就能從一堆 SVG 圖示裡找出長得最像的那個",
+     "forWho": "在大圖示庫裡找不到想要圖示的設計師與前端",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明（npm 套件 sketch-svg-match）",
+     "language": "TypeScript",
+     "stars": 321,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "maobao-ai/banana3-25d-parallax",
+     "does": "把一張平面照片拆成多個圖層，做成有立體景深、60fps 的 2.5D 視差動畫短片",
+     "forWho": "想讓照片動起來做短影音的創作者",
+     "tryIt": "下載專案後終端機輸入 pip install -r requirements.txt",
+     "warn": "需要 Google Gemini（Nano Banana 3）的 API 金鑰",
+     "language": "Python",
+     "stars": 880,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "Cyletix/CyIME",
+     "does": "以 Rime 為核心的 Android 中文輸入法，支援 26 鍵、九鍵、雙拼、五筆、手寫與離線語音",
+     "forWho": "想要高度自訂中文輸入法的 Android 使用者",
+     "tryIt": "到 GitHub Releases 下載 APK 安裝",
+     "warn": "預設以簡體與大陸輸入習慣為主",
+     "language": "Kotlin",
+     "stars": 2939,
+     "gained": 87,
+     "since": "daily"
+    },
+    {
+     "repo": "d4rken-org/sdmaid-se",
+     "does": "Android 清理工具，找出移除 App 後留下的殘檔、重複檔案與佔空間的快取",
+     "forWho": "Android 手機空間老是不夠的人",
+     "tryIt": "在 Google Play 搜尋 SD Maid SE 安裝，或到 GitHub 下載 APK",
+     "language": "Kotlin",
+     "stars": 8467,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "eddyizm/tempus",
+     "does": "Android 上輕巧的音樂播放 App，連到自己架的 Subsonic 音樂伺服器串流聽歌，也能存下來離線聽",
+     "forWho": "自己架音樂庫、想在手機上聽的人",
+     "tryIt": "在 F-Droid 搜尋 Tempus，或到 GitHub Releases 下載",
+     "warn": "需要先有 Subsonic 相容的音樂伺服器",
+     "language": "Java",
+     "stars": 1479,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "uzairansaruzi/hermex",
+     "does": "原生 iPhone App，讓你在手機上和自己的 Hermes AI 代理聊天、派工作",
+     "forWho": "已經在用 Hermes 代理、想用手機操作的人",
+     "tryIt": "到 App Store 搜尋 Hermex 下載",
+     "warn": "需要先自己架好 Hermes 代理",
+     "language": "Swift",
+     "stars": 2180,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "mozilla-mobile/firefox-ios",
+     "does": "Firefox 瀏覽器 iPhone 版的原始碼，可以和電腦版同步書籤、密碼與分頁",
+     "forWho": "電腦用 Firefox、想在 iPhone 同步的人",
+     "tryIt": "到 App Store 下載 Firefox",
+     "language": "Swift",
+     "stars": 13084,
+     "gained": 7,
+     "since": "weekly"
+    },
+    {
+     "repo": "hrydgard/ppsspp",
+     "does": "PSP 遊戲模擬器，支援 Android、iOS、Windows、Mac，畫質可放大到比原機清晰",
+     "forWho": "想重溫自己 PSP 遊戲的玩家",
+     "tryIt": "到官網 ppsspp.org 下載，或照 GitHub 頁面 README 的說明",
+     "warn": "只能玩自己合法擁有的遊戲",
+     "language": "C++",
+     "stars": 15180,
+     "gained": 125,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "tiagozip/cap",
+     "does": "可以自己架的開源驗證碼服務，用運算證明擋掉機器人，不必讓使用者點紅綠燈圖片，也不追蹤使用者",
+     "forWho": "經營網站、想擋垃圾註冊又重視隱私的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "JavaScript",
+     "stars": 8694,
+     "gained": 10,
+     "since": "daily"
+    },
+    {
+     "repo": "safing/portmaster",
+     "does": "免費的電腦隱私防火牆，看每個程式連去哪裡，一鍵擋下廣告追蹤與可疑連線",
+     "forWho": "想知道電腦在偷偷連哪裡的人",
+     "tryIt": "到官網 safing.io 的下載頁免費下載",
+     "warn": "會接管系統網路連線，安裝需要管理員權限",
+     "language": "Go",
+     "stars": 14286,
+     "gained": 26,
+     "since": "daily"
+    },
+    {
+     "repo": "betterleaks/betterleaks",
+     "does": "掃描程式碼與 Git 紀錄，找出不小心寫進去的密碼、API 金鑰等機密",
+     "forWho": "擔心把金鑰推上 GitHub 的開發者",
+     "tryIt": "終端機輸入 brew install betterleaks",
+     "language": "Go",
+     "stars": 3305,
+     "gained": 17,
+     "since": "daily"
+    },
+    {
+     "repo": "GitHubSecurityLab/gh-secure",
+     "does": "GitHub 資安實驗室的 GitHub CLI 擴充，照最佳實務一次開啟儲存庫的各項安全功能",
+     "forWho": "管理很多 GitHub 儲存庫、想快速補強安全設定的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明（需先裝 GitHub CLI）",
+     "language": "Go",
+     "stars": 797,
+     "gained": 5,
+     "since": "daily"
+    },
+    {
+     "repo": "DependencyTrack/dependency-track",
+     "does": "追蹤軟體用了哪些套件，持續比對已知漏洞，幫組織降低供應鏈風險",
+     "forWho": "負責公司軟體安全的工程師",
+     "tryIt": "照 README 用 Docker Compose 幾分鐘架起本機版",
+     "language": "Java",
+     "stars": 4612,
+     "gained": 3,
+     "since": "daily"
+    },
+    {
+     "repo": "marselnenaj/tachyon",
+     "does": "把地址轉成經緯度的全球地理編碼服務，單一 Rust 程式，比 Photon 小很多、2GB 記憶體也能跑",
+     "forWho": "做地圖應用、不想付費用 Google 地理編碼的開發者",
+     "tryIt": "下載 README 的 compose.yml 後執行 docker compose up",
+     "language": "Rust",
+     "stars": 355,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "grafana/loki",
+     "does": "Grafana 的日誌收集系統，像 Prometheus 但存的是日誌，可在 Grafana 上搜尋與看圖",
+     "forWho": "要集中管理伺服器日誌的維運工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Go",
+     "stars": 29646,
+     "gained": 332,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "serhii-londar/open-source-mac-os-apps",
+     "does": "按類別整理的開源 Mac 軟體大清單，從聽寫、下載到筆記工具都有，每個都附 GitHub 連結",
+     "forWho": "想找免費、開源 Mac 軟體的人",
+     "tryIt": "直接在 GitHub 頁面瀏覽，或開 README 裡的網站版",
+     "language": "JavaScript",
+     "stars": 52257,
+     "gained": 498,
+     "since": "daily"
+    },
+    {
+     "repo": "ComposioHQ/awesome-claude-skills",
+     "does": "Claude 技能（Skills）的精選清單，收集各種現成技能、資源與工具，按用途分類",
+     "forWho": "想找現成 Claude 技能來用的人",
+     "tryIt": "直接在 GitHub 頁面瀏覽，點連結到各技能的頁面",
+     "language": "Python",
+     "stars": 81467,
+     "gained": 82,
+     "since": "daily"
+    },
+    {
+     "repo": "shanraisshan/claude-code-best-practice",
+     "does": "整理 Claude Code 從隨興寫到工程化的最佳實務，附技能、外掛、子代理等功能說明與參考影片",
+     "forWho": "想把 Claude Code 用得更有系統的人",
+     "tryIt": "直接在 GitHub 頁面閱讀 README 表格",
+     "language": "HTML",
+     "stars": 69830,
+     "gained": 29,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "netease-youdao/LobsterAI",
+   "title": "有道龍蝦上手實錄：3 分鐘裝好，用手機遠端叫電腦做事",
+   "source": "鲲鹏Talk",
+   "yt": "a52a3eIi_o0"
+  },
+  {
+   "repo": "garrytan/gstack",
+   "title": "不會寫程式的人實測 Garry Tan 的 gstack 心得（英文）",
+   "source": "Tella",
+   "yt": "GKHzW-oX9oY"
+  },
+  {
+   "repo": "jub0t/Concat",
+   "title": "開源剪片軟體 Concat 實測：真的能取代 CapCut 嗎（英文）",
+   "source": "AwesomeCast",
+   "yt": "rjsRchvg19Q"
+  },
+  {
+   "repo": "OpenWhispr/openwhispr",
+   "title": "作者親自示範 OpenWhispr：講話就打字的開源語音輸入（英文）",
+   "source": "Gabe Stein",
+   "yt": "KQi5BTjNGDU"
+  },
+  {
+   "repo": "safing/portmaster",
+   "title": "Portmaster 評測：看清電腦連線、擋下追蹤的免費防火牆（英文）",
+   "source": "Techlore",
+   "yt": "E8cTRhGtmcM"
+  },
+  {
+   "repo": "nikitabobko/AeroSpace",
+   "title": "Mac 視窗自動排列神器 AeroSpace 使用心得與設定（英文）",
+   "source": "Josean Martinez",
+   "yt": "-FoWClVHG5g"
+  }
+ ]
+}
