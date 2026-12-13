@@ -1,0 +1,510 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-13T23:16:52.438Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "openai/codex",
+     "does": "OpenAI 官方的終端機寫程式代理 Codex CLI，能讀你的專案、改程式、跑指令，用對話方式完成開發工作。",
+     "forWho": "想在終端機裡用 AI 幫忙寫程式的人",
+     "tryIt": "終端機輸入 curl -fsSL https://chatgpt.com/codex/install.sh | sh 安裝，再輸入 codex 啟動。",
+     "warn": "需要 ChatGPT 帳號或 OpenAI API 金鑰，會在你的電腦執行指令。",
+     "language": "Rust",
+     "stars": 138265,
+     "gained": 153,
+     "since": "daily"
+    },
+    {
+     "repo": "MaryCache/imozuru",
+     "does": "日本開發者做的 Claude Code 技能，遇到陌生領域時會像拔地瓜一樣一路往下挖，直到找到原始論文或官方原文為止。",
+     "forWho": "常要快速入門新領域、又想看第一手資料的人",
+     "tryIt": "Claude Code 輸入 /plugin marketplace add MaryCache/imozuru，再 /plugin install imozuru@imozuru",
+     "warn": "說明文件以日文為主。",
+     "language": "Python",
+     "stars": 2010,
+     "gained": 219,
+     "since": "weekly"
+    },
+    {
+     "repo": "jasonku09/grill-with-ui",
+     "does": "讓 AI 代理用本機網頁介面對你做「設計拷問」，一題題逼問需求細節，比在終端機裡一問一答更好讀好填。",
+     "forWho": "動工前想先把需求想清楚的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "HTML",
+     "stars": 695,
+     "gained": 114,
+     "since": "weekly"
+    },
+    {
+     "repo": "jfarcand/mirroir-mcp",
+     "does": "透過 macOS 的 iPhone 鏡像輸出功能，讓 AI 代理直接操作你的真實 iPhone 跑 App、做自動化，手機上不用裝任何東西。",
+     "forWho": "想讓 AI 幫忙操作手機 App 的 Mac 使用者",
+     "tryIt": "終端機輸入 npx -y mirroir-mcp install，再用 npx -y mirroir-mcp doctor 檢查還缺什麼設定。",
+     "warn": "AI 會操作你手機上的真實帳號與 App，需 Mac 與 iPhone 鏡像輸出。",
+     "language": "Swift",
+     "stars": 541,
+     "gained": 62,
+     "since": "weekly"
+    },
+    {
+     "repo": "KnockOutEZ/wigolo",
+     "does": "給 AI 寫程式代理用的本機搜尋與網頁抓取工具，透過 MCP 提供搜尋、爬取與研究功能，不用 API 金鑰也不花錢。",
+     "forWho": "想讓 Claude Code 或 Cursor 自己查網路資料的人",
+     "tryIt": "終端機輸入 npx wigolo init，或 npx wigolo init --agents=claude-code,cursor 一次接好代理。",
+     "warn": "需要 Node 22 以上和約 1.5 GB 硬碟空間，目前是公開測試版。",
+     "language": "TypeScript",
+     "stars": 5618,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "vshulcz/deja-vu",
+     "does": "把各種 AI 寫程式代理的對話紀錄在本機建立索引，讓代理能搜尋自己以前做過什麼，資料不上雲。",
+     "forWho": "常用多個 AI 代理、想讓它們記得前情的人",
+     "tryIt": "終端機輸入 npx @vshulcz/deja-vu install --auto，會自動接上偵測到的代理。",
+     "language": "Go",
+     "stars": 1834,
+     "gained": 24,
+     "since": "daily"
+    },
+    {
+     "repo": "google-gemini/gemini-skills",
+     "does": "Google 官方整理的 Gemini API 技能包，讓 AI 代理寫 Gemini 相關程式時照最新官方用法，少寫錯。",
+     "forWho": "用 AI 代理開發 Gemini 應用的工程師",
+     "tryIt": "終端機輸入 npx skills add google-gemini/gemini-skills --list 看清單，再加 --skill gemini-api-dev 安裝。",
+     "language": "Python",
+     "stars": 5314,
+     "gained": 192,
+     "since": "weekly"
+    },
+    {
+     "repo": "github/CopilotForXcode",
+     "does": "GitHub 官方的 Xcode 版 Copilot，寫 iOS 或 Mac App 時能自動補程式、對話問問題。",
+     "forWho": "用 Xcode 開發蘋果平台 App 的人",
+     "tryIt": "終端機輸入 brew install --cask github-copilot-for-xcode，或到 GitHub Releases 下載 dmg。",
+     "warn": "需要 GitHub Copilot 帳號，只支援 macOS。",
+     "language": "Swift",
+     "stars": 6441,
+     "gained": 2,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "AlexsJones/llmfit",
+     "does": "一個指令偵測你電腦的 CPU、記憶體與顯示卡，替上百個 AI 模型評分，告訴你哪些跑得動、大概多快。",
+     "forWho": "想在自己電腦跑本地 AI 卻不知道選哪個模型的人",
+     "tryIt": "Windows 在終端機輸入 winget install --exact --id AlexsJones.llmfit，其他系統照 README。",
+     "language": "Rust",
+     "stars": 40163,
+     "gained": 193,
+     "since": "daily"
+    },
+    {
+     "repo": "VectifyAI/PageIndex",
+     "does": "不用向量資料庫，改用像目錄樹的方式讓 AI 推理長文件該看哪一頁，適合財報、合約這類長 PDF 問答。",
+     "forWho": "要讓 AI 讀懂長篇專業文件的開發者",
+     "tryIt": "終端機輸入 pip install -U pageindex，有 Claude 訂閱可改裝 pageindex[anthropic]。",
+     "warn": "需要 AI 模型的 API 金鑰或 Claude 訂閱。",
+     "language": "Python",
+     "stars": 41229,
+     "gained": 204,
+     "since": "daily"
+    },
+    {
+     "repo": "google-research/timesfm",
+     "does": "Google Research 的時間序列預測基礎模型，丟進銷售量、流量等歷史數據，不用自己訓練就能預測未來走勢。",
+     "forWho": "需要做數據預測的分析師與工程師",
+     "tryIt": "終端機輸入 pip install timesfm[torch]，Apple 晶片可改用 pip install timesfm[mlx]。",
+     "warn": "新版模型權重的授權條款與舊版不同，商用前先看 README。",
+     "language": "Python",
+     "stars": 36310,
+     "gained": 73,
+     "since": "daily"
+    },
+    {
+     "repo": "ikawrakow/ik_llama.cpp",
+     "does": "llama.cpp 的強化分支，加入更多新的量化格式與效能優化，讓同一台電腦跑本地模型更快、更省記憶體。",
+     "forWho": "已經在玩 llama.cpp、想榨出更多效能的人",
+     "tryIt": "先下載 .gguf 模型檔，再照 GitHub 頁面 README 編譯與執行。",
+     "language": "C++",
+     "stars": 3561,
+     "gained": 24,
+     "since": "daily"
+    },
+    {
+     "repo": "huggingface/trl",
+     "does": "Hugging Face 的語言模型強化學習訓練函式庫，內建 GRPO、DPO 等訓練器，用來微調出更會推理或更聽話的模型。",
+     "forWho": "想自己微調語言模型的研究者與工程師",
+     "tryIt": "終端機輸入 pip install trl，再照文件挑 GRPOTrainer 等訓練器範例。",
+     "warn": "訓練模型通常需要獨立顯示卡。",
+     "language": "Python",
+     "stars": 19997,
+     "gained": 15,
+     "since": "daily"
+    },
+    {
+     "repo": "google-ai-edge/mediapipe",
+     "does": "Google 的跨平台機器學習工具組，提供手勢、臉部、姿勢偵測等現成功能，可放進手機、網頁或桌面程式。",
+     "forWho": "想在 App 或網頁加入即時影像辨識的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "C++",
+     "stars": 38142,
+     "gained": 17,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "comet-ml/opik",
+     "does": "追蹤、評測與監控 LLM 應用的平台，能看到每次 AI 呼叫的過程、自動打分，找出 RAG 或代理哪裡出錯。",
+     "forWho": "在做 AI 應用、要除錯和評估品質的開發者",
+     "tryIt": "終端機輸入 pip install opik，也可用 Docker Compose 在本機自架。",
+     "language": "Java",
+     "stars": 23614,
+     "gained": 53,
+     "since": "weekly"
+    },
+    {
+     "repo": "DouyinFE/semi-design",
+     "does": "抖音前端團隊的 React 元件庫與設計系統，提供大量元件和設計 Token，還有 Figma 設計稿一鍵轉程式的外掛。",
+     "forWho": "要快速做出後台或網頁介面的前端工程師",
+     "tryIt": "終端機輸入 npm install @douyinfe/semi-ui，或安裝 Figma 上的 Semi Figma Plugin。",
+     "language": "TypeScript",
+     "stars": 10728,
+     "gained": 60,
+     "since": "daily"
+    },
+    {
+     "repo": "open-meteo/open-meteo",
+     "does": "免費、免註冊的天氣預報 API，整合各國氣象單位的模型資料，自己寫天氣小工具或 App 時直接拿來用。",
+     "forWho": "想在作品裡加入天氣資料的開發者",
+     "tryIt": "照 GitHub 頁面 README 的說明呼叫 API，也能自架伺服器。",
+     "warn": "免費版僅限非商業用途。",
+     "language": "Swift",
+     "stars": 6811,
+     "gained": 7,
+     "since": "daily"
+    },
+    {
+     "repo": "hatchet-dev/hatchet",
+     "does": "處理背景工作、AI 代理與長時間流程的排程引擎，任務失敗會自動重試、可看進度，不怕中途當掉。",
+     "forWho": "後端要跑大量背景任務或 AI 流程的工程師",
+     "tryIt": "終端機輸入 curl -fsSL https://install.hatchet.run/install.sh | bash 安裝。",
+     "language": "Go",
+     "stars": 8456,
+     "gained": 5,
+     "since": "daily"
+    },
+    {
+     "repo": "SeleniumHQ/selenium",
+     "does": "老牌的瀏覽器自動化框架，能用程式控制 Chrome、Firefox 等瀏覽器，常用於網頁自動測試。",
+     "forWho": "要做網頁自動化測試的工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，一般使用可從各語言的套件管理器安裝。",
+     "language": "Java",
+     "stars": 34657,
+     "gained": 51,
+     "since": "weekly"
+    },
+    {
+     "repo": "is-a-dev/register",
+     "does": "免費申請一個 你的名字.is-a.dev 的子網域，拿來放個人作品集或部落格，透過送 Pull Request 申請。",
+     "forWho": "想要好看網址放個人網站的開發者",
+     "tryIt": "照 GitHub 頁面 README 的申請說明。",
+     "language": "JavaScript",
+     "stars": 12125,
+     "gained": 15,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "HD838A/remote-mic-app",
+     "does": "SayAll 無線麥：把小米藍牙遙控器 2 變成 Mac 的語音輸入裝置，按著說話就能打字，也有 Windows 預覽版。",
+     "forWho": "常用語音輸入、想離開鍵盤也能打字的人",
+     "tryIt": "Apple 晶片 Mac 到官網 download.sayall.app/mac 下載，Intel 或預覽版到 GitHub Releases 下載。",
+     "warn": "需要小米藍牙遙控器 2 或 2 Pro，介面以簡體中文為主。",
+     "language": "Swift",
+     "stars": 3314,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "Anuken/Mindustry",
+     "does": "免費開源的自動化塔防策略遊戲，蓋輸送帶和工廠生產資源、同時抵擋敵人進攻，可單機也能多人連線。",
+     "forWho": "喜歡工廠建造與塔防遊戲的人",
+     "tryIt": "到 GitHub Releases 下載電腦版，最新測試版在 MindustryBuilds 的 Releases。",
+     "language": "Java",
+     "stars": 30126,
+     "gained": 11,
+     "since": "daily"
+    },
+    {
+     "repo": "noctalia-dev/umbriel",
+     "does": "給 Linux 用的 Wayland 視窗管理器，支援捲動式、分割、堆疊等多種視窗排列，還有模糊、陰影與流暢動畫。",
+     "forWho": "愛折騰 Linux 桌面外觀與操作的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "只支援 Linux，適合有經驗的使用者。",
+     "language": "C++",
+     "stars": 2369,
+     "gained": 251,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "heygen-com/hyperframes",
+     "does": "HeyGen 開源的 AI 影片編輯器，用 HTML 寫影片再輸出 MP4，可以剪自己的素材，也能叫 Claude Code 或 Codex 幫你做片。",
+     "forWho": "想用 AI 自動做教學或宣傳短片的人",
+     "tryIt": "下載免費的 HyperFrames Studio App，或在終端機輸入 npx skills add heygen-com/hyperframes 接上 AI 代理。",
+     "language": "TypeScript",
+     "stars": 101980,
+     "gained": 2142,
+     "since": "daily"
+    },
+    {
+     "repo": "Anjok07/ultimatevocalremovergui",
+     "does": "知名的 AI 人聲分離軟體 UVR，新版 UVR6 重寫介面，能把歌曲拆成人聲、伴奏或各樂器，內建模型下載中心。",
+     "forWho": "想做伴奏、翻唱或混音練習的人",
+     "tryIt": "到 GitHub 頁面的 Download for Windows 段落下載安裝檔。",
+     "warn": "處理速度依電腦而定，有獨立顯示卡會快很多。",
+     "language": "Python",
+     "stars": 27750,
+     "gained": 49,
+     "since": "daily"
+    },
+    {
+     "repo": "lovisdotio/cloud-lab",
+     "does": "用 WebGL 2 在瀏覽器即時算出的立體雲朵，可產生不同雲型、模擬氣流與光照，適合拿來研究圖學效果。",
+     "forWho": "對網頁 3D 繪圖與視覺特效有興趣的人",
+     "tryIt": "照 GitHub 頁面 README 的說明。",
+     "language": "JavaScript",
+     "stars": 492,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "anomalyco/baku",
+     "does": "給 AI 代理用的無頭 Blender，常駐在背景接受指令，用 JavaScript 操作 Blender 的 API，讓代理自動建 3D 模型。",
+     "forWho": "想讓 AI 自動做 3D 場景的開發者",
+     "tryIt": "終端機輸入 curl -fsSL https://anoma.ly/release/baku/cli/stable/install | sh 安裝。",
+     "warn": "需要電腦上已有 Blender，專案剛建立不久。",
+     "language": "Rust",
+     "stars": 448,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "moonlight-stream/moonlight-android",
+     "does": "Moonlight 串流 App，把家裡電腦的遊戲畫面串到 Android 手機或平板玩，延遲低、畫質可調。",
+     "forWho": "想躺在床上用手機玩電腦遊戲的人",
+     "tryIt": "到 Google Play、Amazon App Store 或 F-Droid 搜尋 Moonlight 安裝。",
+     "warn": "電腦端要另外裝串流伺服器軟體（例如 Sunshine）。",
+     "language": "Java",
+     "stars": 7790,
+     "gained": 9,
+     "since": "daily"
+    },
+    {
+     "repo": "LawnchairLauncher/lawnchair",
+     "does": "開源的 Android 桌面啟動器，外觀接近 Pixel 原生桌面，又能自訂圖示、格線、手勢等細節。",
+     "forWho": "想要乾淨 Pixel 風格桌面的 Android 使用者",
+     "tryIt": "到 Google Play 搜尋 Lawnchair，或從 GitHub、Obtainium 下載。",
+     "warn": "Google Play 版功能可能較少，且與其他來源是不同 App。",
+     "language": "Java",
+     "stars": 14169,
+     "gained": 17,
+     "since": "daily"
+    },
+    {
+     "repo": "TGX-Android/Telegram-X",
+     "does": "Telegram 官方推出的另一款 Android 用戶端，介面動畫更流暢、操作邏輯不同，帳號和原版共用。",
+     "forWho": "想換個操作手感用 Telegram 的 Android 使用者",
+     "tryIt": "到 Google Play 搜尋 Telegram X，或到 GitHub Releases 下載。",
+     "language": "Java",
+     "stars": 6339,
+     "gained": 7,
+     "since": "daily"
+    },
+    {
+     "repo": "RikkaApps/Shizuku",
+     "does": "讓一般 App 透過 adb 權限呼叫系統功能，不用 Root 就能用很多進階 App 的功能，例如凍結內建 App。",
+     "forWho": "想進一步管理 Android 手機的進階使用者",
+     "tryIt": "照 GitHub 頁面 README 的使用說明與下載連結。",
+     "warn": "給 App 的權限很大，只授權給信任的 App。",
+     "language": "Kotlin",
+     "stars": 36511,
+     "gained": 158,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "Crosstalk-Solutions/project-nomad",
+     "does": "完全離線也能用的知識伺服器，把維基百科、電子書、課程、地圖和本地 AI 裝在自己的電腦裡，斷網照樣查。",
+     "forWho": "想準備防災離線資料庫或在偏鄉教學的人",
+     "tryIt": "照 GitHub 頁面 README 執行安裝腳本，或用 README 附的 Docker Compose 範本。",
+     "warn": "需要 x86 電腦與大量硬碟空間。",
+     "language": "TypeScript",
+     "stars": 45488,
+     "gained": 83,
+     "since": "daily"
+    },
+    {
+     "repo": "OpenListTeam/OpenList",
+     "does": "AList 的社群分支，把多個雲端硬碟統一成一個檔案列表網站，可線上預覽、下載，也能用 WebDAV 掛到電腦。",
+     "forWho": "雲端硬碟很多、想集中管理的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "Go",
+     "stars": 26187,
+     "gained": 29,
+     "since": "daily"
+    },
+    {
+     "repo": "evcc-io/evcc",
+     "does": "電動車智慧充電系統，搭配家裡太陽能板，等有多餘綠電時才幫車充電，支援各種充電樁與電表。",
+     "forWho": "家裡有電動車和太陽能的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，可裝在樹莓派上。",
+     "warn": "需要相容的充電樁或智慧插座。",
+     "language": "Go",
+     "stars": 7727,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "esphome/esphome",
+     "does": "寫幾行設定檔就能做出 ESP32 智慧家庭裝置（感測器、開關、燈），再接到 Home Assistant 遠端控制。",
+     "forWho": "想自己動手做智慧家電的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需要 ESP32 等開發板與基本接線能力。",
+     "language": "C++",
+     "stars": 12280,
+     "gained": 8,
+     "since": "daily"
+    },
+    {
+     "repo": "grafana/grafana",
+     "does": "資料視覺化與監控儀表板平台，能把伺服器、資料庫、感測器的數據畫成即時圖表並設定警報。",
+     "forWho": "要監控主機或做數據儀表板的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "Go",
+     "stars": 78530,
+     "gained": 199,
+     "since": "weekly"
+    },
+    {
+     "repo": "prometheus/prometheus",
+     "does": "老牌的監控系統與時間序列資料庫，定時收集主機和服務的指標，異常時發出警報，常搭配 Grafana 看圖。",
+     "forWho": "管理伺服器、想知道系統健不健康的人",
+     "tryIt": "終端機輸入 docker run --name prometheus -d -p 127.0.0.1:9090:9090 prom/prometheus 啟動。",
+     "language": "Go",
+     "stars": 68437,
+     "gained": 407,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "docker/awesome-compose",
+     "does": "Docker 官方整理的 Docker Compose 範例集，涵蓋各種前後端與資料庫組合，可直接拿來當自架服務的起點。",
+     "forWho": "正在學 Docker、想看實際範例的人",
+     "tryIt": "照 GitHub 頁面 README 挑一個範例資料夾，執行 docker compose up。",
+     "language": "HTML",
+     "stars": 46845,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "O2eg/prompt-and-agent-engineering",
+     "does": "提示工程與 AI 代理開發的實戰指南，從寫提示、評估效果，到用規格書、專案指示和程式審查帶 AI 寫程式。",
+     "forWho": "想系統化學會跟 AI 協作寫程式的人",
+     "tryIt": "直接在 GitHub 頁面閱讀內容。",
+     "warn": "內容為英文。",
+     "language": "Python",
+     "stars": 467,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "home-assistant/home-assistant.io",
+     "does": "智慧家庭平台 Home Assistant 的官方使用文件原始碼，涵蓋安裝、各品牌裝置整合與自動化寫法。",
+     "forWho": "想入門 Home Assistant 智慧家庭的人",
+     "tryIt": "到 Home Assistant 官網文件閱讀，或在 GitHub 頁面直接看原始檔。",
+     "language": "HTML",
+     "stars": 10369,
+     "gained": 9,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "heygen-com/hyperframes",
+   "title": "不會剪片也能做：HyperFrames 搭 AI 一段提示生出教學影片",
+   "source": "許顯隆 Hank 漢克的頻道",
+   "yt": "QIg5mBcev7Y"
+  },
+  {
+   "repo": "moonlight-stream/moonlight-android",
+   "title": "Moonlight 實測：免費用手機平板流暢玩電腦遊戲",
+   "source": "esor huang",
+   "yt": "YrJyvMhXhqA"
+  },
+  {
+   "repo": "AlexsJones/llmfit",
+   "title": "別亂下載模型！llmfit 一個指令算出你電腦跑得動哪個",
+   "source": "YAHA学堂",
+   "yt": "6d9s_hmXQX0"
+  },
+  {
+   "repo": "Anjok07/ultimatevocalremovergui",
+   "title": "UVR5 人聲分離哪個模型最好？實用模型推薦",
+   "source": "AI白爷爷",
+   "yt": "53nXoBsetGM"
+  },
+  {
+   "repo": "OpenListTeam/OpenList",
+   "title": "OpenList 完整部署教學：一次掛載所有雲端硬碟",
+   "source": "我是阿皮啊",
+   "yt": "1-f2Z5gVgfo"
+  },
+  {
+   "repo": "Crosstalk-Solutions/project-nomad",
+   "title": "作者親自介紹：不需要網路也能用的離線 AI 伺服器（英文）",
+   "source": "Crosstalk Solutions",
+   "yt": "P_wt-2P-WBk"
+  },
+  {
+   "repo": "evcc-io/evcc",
+   "title": "樹莓派裝 evcc，用太陽能多餘電力幫電動車充電（德文）",
+   "source": "heise & c't",
+   "yt": "MoBpEXHMNjI"
+  }
+ ]
+}
