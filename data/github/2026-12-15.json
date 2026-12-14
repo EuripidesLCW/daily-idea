@@ -1,0 +1,524 @@
+{
+ "date": "2026-12-15",
+ "generated": "2026-12-14T23:16:55.044Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "paperclipai/paperclip",
+     "does": "把一群 AI 代理當成員工來管理的開源後台：替代理設職位、分派任務、設預算和工作頻率，像經營一家小公司。",
+     "forWho": "想同時指揮好幾個 AI 代理做事的人",
+     "tryIt": "終端機輸入 npx paperclipai@latest onboard --yes 完成設定後開啟介面。",
+     "warn": "需要 Anthropic 或 OpenAI 的 API 金鑰，代理跑越多花費越高。",
+     "language": "TypeScript",
+     "stars": 121922,
+     "gained": 352,
+     "since": "daily"
+    },
+    {
+     "repo": "Jakeschincariol/youtube-agent-skill",
+     "does": "11 個經營 YouTube 頻道用的 Claude 技能：寫腳本開場、一起檢查標題與縮圖、從逐字稿列剪輯清單、找出觀眾在哪裡離開。",
+     "forWho": "自己經營 YouTube 頻道、想省下企劃時間的人",
+     "tryIt": "Claude Code 輸入 /plugin marketplace add Jakeschincariol/youtube-agent-skill 後安裝",
+     "language": "Python",
+     "stars": 10076,
+     "gained": 179,
+     "since": "daily"
+    },
+    {
+     "repo": "Marker-Inc-Korea/AutoRAG",
+     "does": "電腦裡的私人圖書館員：用問的就能找出硬碟和雲端同步資料夾裡的文件，還會幫你整理檔案、記住重要資訊。官方桌面版叫 Dazzi。",
+     "forWho": "檔案太多、常常找不到文件的人",
+     "tryIt": "到 dazziapp.com 下載 Mac 或 Windows 版的 Dazzi 桌面 App。",
+     "warn": "會讀取你電腦裡的文件內容，先確認要開放哪些資料夾。",
+     "language": "TypeScript",
+     "stars": 7017,
+     "gained": 177,
+     "since": "daily"
+    },
+    {
+     "repo": "microsoft/TokenEconomizer",
+     "does": "微軟做的寫程式代理省錢外掛，會從過去的執行經驗學習，自動控制 Claude Code、Cursor 等代理的 token 花費。",
+     "forWho": "AI 寫程式帳單越來越高的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，依你用的代理（Claude Code、Cursor、opencode）安裝對應外掛。",
+     "warn": "研究性質的專案，安裝步驟偏技術。",
+     "language": "Python",
+     "stars": 9150,
+     "gained": 93,
+     "since": "daily"
+    },
+    {
+     "repo": "lobehub/lobehub",
+     "does": "把 AI 超級代理加進團隊已經在用的聊天工具裡，讓它們自己接工作、每週越做越好；也能當自架的 AI 聊天介面。",
+     "forWho": "想讓團隊共用 AI 助理的人",
+     "tryIt": "照 README 用 Docker Compose 部署（官方推薦的方式）。",
+     "warn": "需要自備模型的 API 金鑰。",
+     "language": "TypeScript",
+     "stars": 86675,
+     "gained": 45,
+     "since": "daily"
+    },
+    {
+     "repo": "callstack/agent-device",
+     "does": "讓 AI 寫程式代理能操作手機、網頁、電視和桌面 App 的工具組，提供 CLI 和 MCP，可在模擬器或實機上自動點擊測試。",
+     "forWho": "想讓 AI 幫忙測試 App 的開發者",
+     "tryIt": "終端機輸入 npm install -g agent-device@latest 安裝。",
+     "warn": "需要已設定好的 iOS 模擬器或 Android 裝置。",
+     "language": "TypeScript",
+     "stars": 5729,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "ANDRETRIPOL/OpenGhost",
+     "does": "從零寫成的桌面 AI 代理，有自己的瀏覽器工具和繪圖引擎，解釋事情時會邊講邊畫圖給你看。",
+     "forWho": "想試試另一種桌面 AI 助理的人",
+     "tryIt": "到 GitHub Releases 下載 Windows、macOS 或 Linux 1.6.1 版安裝檔。",
+     "warn": "會操作你的瀏覽器與電腦，新專案請先觀望穩定度。",
+     "language": "JavaScript",
+     "stars": 506,
+     "gained": 33,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "k2-fsa/OmniVoice",
+     "does": "支援超過 600 種語言的高品質語音合成，給一小段參考錄音就能用同樣的聲音唸出新文字。",
+     "forWho": "做配音、有聲書或語音研究的人",
+     "tryIt": "終端機先依顯示卡裝好 torch 與 torchaudio，再輸入 pip install omnivoice。",
+     "warn": "複製別人的聲音前務必取得本人同意；有顯示卡跑起來較快。",
+     "language": "Python",
+     "stars": 18415,
+     "gained": 229,
+     "since": "daily"
+    },
+    {
+     "repo": "mudler/LocalAI",
+     "does": "在自己電腦上跑聊天、看圖、語音、生圖等各種 AI 模型的開源引擎，介面相容 OpenAI API，沒有顯示卡也能跑。",
+     "forWho": "想離線使用 AI、不想把資料送上雲端的人",
+     "tryIt": "官網下載桌面版，或終端機輸入 curl -sSL https://localai.io/install.sh | sh，再用 local-ai 啟動。",
+     "language": "Go",
+     "stars": 50882,
+     "gained": 24,
+     "since": "daily"
+    },
+    {
+     "repo": "nyosegawa/speech.cpp",
+     "does": "用 C++ 寫的本機語音工具包，同時有語音辨識、語音合成和偵測人聲，支援 Qwen3-TTS 等模型，還能即時聽寫。",
+     "forWho": "想做本機語音對話或聽寫功能的開發者",
+     "tryIt": "終端機用 curl 執行 README 裡的 speech.cpp install.sh 一行安裝指令。",
+     "language": "C++",
+     "stars": 771,
+     "gained": 17,
+     "since": "daily"
+    },
+    {
+     "repo": "baidu/Unlimited-OCR",
+     "does": "百度開源的長文件文字辨識模型，一次就能把很長的 PDF 或掃描檔完整解析成文字與版面結構。",
+     "forWho": "要把大量掃描文件轉成文字的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，用 uv 建立 Python 3.10 環境並安裝套件。",
+     "warn": "需要獨立顯示卡，安裝步驟較多。",
+     "language": "Python",
+     "stars": 33601,
+     "gained": 54,
+     "since": "daily"
+    },
+    {
+     "repo": "mw00/project-maya",
+     "does": "讓你在自己的顯示卡上跑數百 B 參數的大型開源模型（GLM、DeepSeek 等），最低 8GB 顯示記憶體，有管理面板與相容 API。",
+     "forWho": "有遊戲顯示卡、想在家跑大模型的人",
+     "tryIt": "照 GitHub 頁面 README 的一鍵安裝，設定時選好模型，它會自動下載並啟動。",
+     "warn": "需要 NVIDIA、AMD 或 Intel Arc 顯示卡，模型檔案非常大。",
+     "language": "C++",
+     "stars": 3999,
+     "gained": 62,
+     "since": "daily"
+    },
+    {
+     "repo": "mikutyan4/P-Accept",
+     "does": "估算 AI 論文被 ICLR、NeurIPS、ICML 等頂尖會議接受的機率，拿同領域已接受的論文比對定位，有本機網頁介面。",
+     "forWho": "準備投稿 AI 會議的研究生與研究者",
+     "tryIt": "終端機輸入 uv venv && uv pip install -e \".[dev]\" 安裝後照 README 啟動。",
+     "warn": "結果只是參考估計，不代表審稿結果。",
+     "language": "Python",
+     "stars": 1078,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "sqlc-dev/sqlc",
+     "does": "你寫 SQL，它自動產生型別安全的程式碼（Go、Python、TypeScript 等），查詢寫錯在編譯時就會發現。",
+     "forWho": "後端常寫 SQL 查詢的工程師",
+     "tryIt": "到 downloads.sqlc.dev 下載對應系統的版本。",
+     "language": "Go",
+     "stars": 18606,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "google/or-tools",
+     "does": "Google 的最佳化工具箱，能解排班、配送路線、裝箱、排程等「在限制下找最佳解」的問題。",
+     "forWho": "要做排班或路線規劃系統的工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "C++",
+     "stars": 14661,
+     "gained": 54,
+     "since": "daily"
+    },
+    {
+     "repo": "ClickHouse/ClickHouse",
+     "does": "速度極快的即時分析資料庫，適合在幾十億筆紀錄、日誌或事件資料上秒級跑統計查詢。",
+     "forWho": "要分析大量日誌或使用者事件資料的團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "C++",
+     "stars": 51512,
+     "gained": 35,
+     "since": "daily"
+    },
+    {
+     "repo": "x64dbg/x64dbg",
+     "does": "Windows 上的開源除錯器，能一步步追蹤沒有原始碼的程式在做什麼，常用於惡意程式分析。",
+     "forWho": "學逆向工程或做惡意程式分析的人",
+     "tryIt": "到 GitHub Releases 下載快照版解壓縮，執行 x64dbg.exe（64 位元程式）或 x32dbg.exe。",
+     "warn": "只支援 Windows，分析可疑程式請在虛擬機裡進行。",
+     "language": "C++",
+     "stars": 50594,
+     "gained": 23,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "Genymobile/scrcpy",
+     "does": "把 Android 手機畫面投到電腦上，直接用滑鼠鍵盤操作手機，延遲很低，還能錄影、傳聲音，手機不用裝 App。",
+     "forWho": "想在電腦上操作 Android 手機的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，只從官方頁面下載。",
+     "warn": "手機要先開啟開發人員選項裡的 USB 偵錯。",
+     "language": "C",
+     "stars": 157758,
+     "gained": 310,
+     "since": "daily"
+    },
+    {
+     "repo": "iina/iina",
+     "does": "Mac 上好看又好用的免費影片播放器，幾乎什麼格式都能播，字幕、畫中畫、觸控板手勢都支援。",
+     "forWho": "覺得 Mac 內建播放器不夠用的人",
+     "tryIt": "到 GitHub Releases 或官網 iina.io 下載安裝。",
+     "warn": "只支援 macOS。",
+     "language": "Swift",
+     "stars": 47534,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "franciscoBSalgueiro/en-croissant",
+     "does": "功能完整的免費西洋棋桌面工具：整理棋譜、用引擎分析對局、建立開局庫、練習與準備對手。",
+     "forWho": "認真練西洋棋的棋友",
+     "tryIt": "到 GitHub 頁面的 Download 區或 Releases 下載安裝檔。",
+     "language": "TypeScript",
+     "stars": 2130,
+     "gained": 7,
+     "since": "daily"
+    },
+    {
+     "repo": "OpenRefine/OpenRefine",
+     "does": "免費的資料清理工具，能一次整理亂七八糟的表格：合併拼法不同的名稱、拆欄位、批次轉換格式。",
+     "forWho": "常要整理 Excel 或 CSV 爛資料的人",
+     "tryIt": "到 GitHub Releases 下載 OpenRefine 安裝檔，用瀏覽器開啟介面操作。",
+     "language": "Java",
+     "stars": 12218,
+     "gained": 11,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "AaronFeng753/Waifu2x-Extension-GUI",
+     "does": "把影片、圖片和 GIF 放大變清晰，還能補幀讓影片更順，整合 Real-ESRGAN、RIFE 等多種 AI 演算法在一個介面。",
+     "forWho": "想把舊照片或低畫質影片變清楚的人",
+     "tryIt": "到 GitHub Releases 下載最新的 Windows x64 免安裝包。",
+     "warn": "只支援 Windows，影片處理需要不錯的顯示卡。",
+     "language": "C++",
+     "stars": 17359,
+     "gained": 20,
+     "since": "daily"
+    },
+    {
+     "repo": "earthtojake/text-to-cad",
+     "does": "用文字描述就讓 AI 設計出實體產品的 3D 模型，可以拿去 3D 列印或繼續修改。",
+     "forWho": "想做 3D 列印小物又不會畫 CAD 的人",
+     "tryIt": "終端機輸入 curl -fsSL https://texttocad.dev/install.sh | sh 安裝 cad 指令。",
+     "warn": "需要搭配 AI 模型服務使用。",
+     "language": "Python",
+     "stars": 28767,
+     "gained": 89,
+     "since": "daily"
+    },
+    {
+     "repo": "godotengine/godot",
+     "does": "完全免費開源的 2D／3D 遊戲引擎，做好的遊戲能輸出到電腦、手機和網頁，沒有授權費。",
+     "forWho": "想自己做遊戲的人",
+     "tryIt": "到 Godot 官網 godotengine.org 的下載頁下載。",
+     "language": "C++",
+     "stars": 122135,
+     "gained": 540,
+     "since": "weekly"
+    },
+    {
+     "repo": "cayden970207/nb3-pixel-character-craft",
+     "does": "用 Nano Banana 3 生成 2D 遊戲像素角色的代理技能，附 8 方向與 4 方向人偶範本，能自動切格、鏡像並組成角色圖集。",
+     "forWho": "做獨立遊戲、需要像素角色素材的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，工具腳本用 uv run --with pillow --with numpy 執行。",
+     "warn": "需要 Gemini 相關的圖像生成服務。",
+     "language": "Python",
+     "stars": 621,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "samolego/Canta",
+     "does": "不用 Root 就能移除 Android 手機的預裝 App，靠 Shizuku 取得權限，也可以直接在電腦瀏覽器上操作。",
+     "forWho": "受不了手機內建一堆用不到 App 的人",
+     "tryIt": "到 GitHub 頁面的 Download 區下載 APK，或用 Chrome 類瀏覽器打開網頁版接 USB 線使用。",
+     "warn": "誤刪系統 App 可能造成手機異常，刪之前先查清楚。",
+     "language": "Kotlin",
+     "stars": 8479,
+     "gained": 60,
+     "since": "daily"
+    },
+    {
+     "repo": "agupta07505/SmartIsland",
+     "does": "把 iPhone 動態島的效果帶到 Android：通知、音樂播放、來電、計時和充電狀態都變成上方的浮動小島。",
+     "forWho": "喜歡動態島設計的 Android 使用者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需要開啟通知存取等較大權限。",
+     "language": "Kotlin",
+     "stars": 672,
+     "gained": 7,
+     "since": "daily"
+    },
+    {
+     "repo": "tanujnotes/Supernova",
+     "does": "Nova 桌面啟動器的開源替代品，可自訂圖示、手勢和桌面排版，乾淨沒有廣告。",
+     "forWho": "想換掉手機原廠桌面的 Android 使用者",
+     "tryIt": "從 F-Droid 搜尋 Supernova 安裝，或到 GitHub Releases 下載 APK。",
+     "language": "Kotlin",
+     "stars": 680,
+     "gained": 223,
+     "since": "weekly"
+    },
+    {
+     "repo": "FCL-Team/FoldCraftLauncher",
+     "does": "在 Android 手機或平板上玩 Minecraft Java 版的啟動器，可以裝模組。",
+     "forWho": "想在平板上玩 Minecraft Java 版的玩家",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需要正版 Minecraft Java 帳號，手機效能要夠好。",
+     "language": "Java",
+     "stars": 5394,
+     "gained": 6,
+     "since": "daily"
+    },
+    {
+     "repo": "rushiranpise/Shizuku-Next",
+     "does": "Shizuku 的加強版，讓 App 不用 Root 也能取得進階系統權限，設定流程更簡單、斷線重連更穩定。",
+     "forWho": "有在用 Canta 等需要 Shizuku 的 App 的人",
+     "tryIt": "到 GitHub Releases 下載最新版 APK。",
+     "warn": "給 App 的權限很大，只授權給你信任的 App。",
+     "language": "Kotlin",
+     "stars": 3725,
+     "gained": 747,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "immich-app/immich",
+     "does": "自己架的 Google 相簿：手機照片自動備份到家裡主機，有人臉辨識、地圖和用文字搜尋照片。",
+     "forWho": "想把照片留在自己手上的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，通常用 Docker 架在 NAS 或電腦上。",
+     "warn": "需要一台長時間開機的主機，記得另外備份。",
+     "language": "TypeScript",
+     "stars": 121453,
+     "gained": 100,
+     "since": "daily"
+    },
+    {
+     "repo": "simulot/immich-go",
+     "does": "把照片匯入 Immich 的指令工具，不用裝 Node.js，特別擅長整理 Google 相簿匯出的 Takeout 檔。",
+     "forWho": "想從 Google 相簿搬家到 Immich 的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "Go",
+     "stars": 7318,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "koush/scrypted",
+     "does": "把各家廠牌的監視攝影機整合在一起的家用平台，能接進 HomeKit、Google Home，畫面延遲很低。",
+     "forWho": "家裡有多支攝影機、想統一管理的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "TypeScript",
+     "stars": 6235,
+     "gained": 111,
+     "since": "daily"
+    },
+    {
+     "repo": "go-gitea/gitea",
+     "does": "輕巧的自架程式碼平台，像自己的 GitHub：有 Git 主機、程式碼審查、套件庫和 CI/CD，小主機也跑得動。",
+     "forWho": "想把程式碼放在自己主機的團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，到 Releases 下載對應系統的版本。",
+     "language": "Go",
+     "stars": 59634,
+     "gained": 26,
+     "since": "daily"
+    },
+    {
+     "repo": "maillab/cloud-mail",
+     "does": "架在 Cloudflare 上的全功能電子郵件服務，用自己的網域收發信、建多個信箱，不用租主機。",
+     "forWho": "有自己網域、想自建信箱的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需要 Cloudflare 帳號與自己的網域，說明以簡體中文為主。",
+     "language": "JavaScript",
+     "stars": 16955,
+     "gained": 22,
+     "since": "daily"
+    },
+    {
+     "repo": "HuskerMinion/techo5",
+     "does": "替第 1、2 代 Echo Show 5 換上 Linux 開放韌體，拿掉 Alexa，變成 Home Assistant 的本機語音助理和觸控螢幕。",
+     "forWho": "家裡有舊 Echo Show 5、又用 Home Assistant 的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "刷韌體有讓裝置變磚的風險，且會失去原廠功能。",
+     "language": "Go",
+     "stars": 1123,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "openwrt/luci",
+     "does": "OpenWrt 路由器系統的網頁管理介面，用瀏覽器就能設定 Wi-Fi、防火牆、流量和各種網路服務。",
+     "forWho": "自己刷 OpenWrt 路由器的玩家",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，多數 OpenWrt 版本已內建。",
+     "language": "JavaScript",
+     "stars": 8071,
+     "gained": 22,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "openai/openai-cookbook",
+     "does": "OpenAI 官方的範例大全，用一個個 Notebook 示範怎麼用 API 做聊天、搜尋、代理、語音等功能。",
+     "forWho": "想學怎麼把 AI 接進自己程式的人",
+     "tryIt": "照 GitHub 頁面 README 的說明，直接在網頁上瀏覽各個範例。",
+     "language": "Jupyter Notebook",
+     "stars": 78096,
+     "gained": 70,
+     "since": "daily"
+    },
+    {
+     "repo": "lxe/inference-optimization",
+     "does": "整理 AI 模型推論加速技巧的知識庫，每種技巧都用 Markdown 寫成，可以排序搜尋，也提供唯讀 API。",
+     "forWho": "想讓模型跑得更快更省的工程師",
+     "tryIt": "用 curl 呼叫 https://inference-optimization.lxe.co/api/techniques 查詢，或直接看 GitHub 上的文件。",
+     "language": "JavaScript",
+     "stars": 281,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "flowith-ai/awesome-gpt-6.3-astra",
+     "does": "收集近 3000 個大家在 X 上用 GPT-6.3 Astra 做出的作品，附封面、影片和做法，持續更新。",
+     "forWho": "想找 AI 創作靈感與做法的人",
+     "tryIt": "直接看 GitHub 頁面，或輸入 npx skills add flowith-ai/awesome-gpt-6.3-astra 讓代理幫你搜。",
+     "language": "JavaScript",
+     "stars": 293,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "UnderleveledBuilder/awesome-short-drama-skills",
+     "does": "AI 短劇與漫劇的技能包精選清單：劇本、改編、分鏡，還有 Seedance、可靈等影片模型的提示詞技能。",
+     "forWho": "想用 AI 做短劇或動態漫畫的創作者",
+     "tryIt": "輸入 npx skills add UnderleveledBuilder/awesome-short-drama-skills，再請代理幫你挑適合的技能。",
+     "warn": "內容以簡體中文為主。",
+     "language": "HTML",
+     "stars": 3462,
+     "gained": 106,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "immich-app/immich",
+   "title": "Immich 手機 App 設定與初始設定快速上手",
+   "source": "泛次方 (豪客幫) PanXPower",
+   "yt": "qIJ9w0vVsyw"
+  },
+  {
+   "repo": "simulot/immich-go",
+   "title": "用 immich-go 把 Google 相簿整批搬進 Immich",
+   "source": "泛次方 (豪客幫) PanXPower",
+   "yt": "u_eFunvIwVQ"
+  },
+  {
+   "repo": "OpenRefine/OpenRefine",
+   "title": "中研院 TaiBIF 課程：OpenRefine 資料清理實作",
+   "source": "TaiBIF",
+   "yt": "zR1B2xJFrBI"
+  },
+  {
+   "repo": "iina/iina",
+   "title": "MacBook 必裝免費軟體，第一個就是 IINA 播放器",
+   "source": "這個程 ThisCheng",
+   "yt": "vGdyJTshMQM"
+  },
+  {
+   "repo": "Genymobile/scrcpy",
+   "title": "scrcpy 免費投屏：電腦直接操作手機、延遲超低",
+   "source": "乾离笔记",
+   "yt": "3l2pHmpVu90"
+  },
+  {
+   "repo": "paperclipai/paperclip",
+   "title": "Paperclip 教學：建立 AI 代理團隊並分派任務（英文）",
+   "source": "Metics Media+",
+   "yt": "JLnGSWK4bJY"
+  },
+  {
+   "repo": "mudler/LocalAI",
+   "title": "用 Docker 架 LocalAI，沒顯示卡也能跑本機 AI",
+   "source": "cpolar内网穿透",
+   "yt": "hx19lXVqEV4"
+  }
+ ]
+}
