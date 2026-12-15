@@ -1,0 +1,583 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-15T23:17:28.833Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "anthropics/claude-plugins-official",
+     "does": "Anthropic 官方維護的 Claude Code 外掛目錄，收錄官方自己做的外掛，可直接在 Claude Code 裡瀏覽、安裝。",
+     "forWho": "已經在用 Claude Code、想找可靠外掛的人",
+     "tryIt": "Claude Code 輸入 /plugin install {plugin-name}@claude-plugins-official 或從 /plugin 瀏覽。",
+     "warn": "需要先安裝並登入 Claude Code。",
+     "language": "Python",
+     "stars": 49950,
+     "gained": 76,
+     "since": "daily"
+    },
+    {
+     "repo": "oraios/serena",
+     "does": "給 AI 寫程式代理用的 MCP 工具組，讓它像 IDE 一樣按符號找函式、跳定義、精準修改，而不是整檔亂讀。",
+     "forWho": "專案很大、想讓 AI 代理改得更準的開發者",
+     "tryIt": "終端機輸入 uv tool install -p 3.13 serena-agent 安裝，再接到你的 AI 代理。",
+     "language": "Python",
+     "stars": 32275,
+     "gained": 40,
+     "since": "daily",
+     "demo": "5QN7gN1KYLA"
+    },
+    {
+     "repo": "amElnagdy/delegate-skills",
+     "does": "一組技能，讓主 AI 把寫程式的工作派給另一個 AI 代理 CLI 去做，自己只負責看差異、決定要不要提交。",
+     "forWho": "同時用好幾種 AI 寫程式工具的人",
+     "tryIt": "終端機輸入 npx skills add amElnagdy/delegate-skills。",
+     "warn": "要先裝好被委派的那個 AI 代理 CLI。",
+     "language": "JavaScript",
+     "stars": 2807,
+     "gained": 37,
+     "since": "daily"
+    },
+    {
+     "repo": "walidboulanouar/freefall",
+     "does": "Mac 上的語音加螢幕代理：用講的下指令，它看著畫面幫你點按鈕、操作 App，可接各家 AI 模型。",
+     "forWho": "想用嘴巴操作電腦的 Mac 使用者",
+     "tryIt": "終端機輸入 brew install --cask walidboulanouar/freefall/freefall，或到 GitHub Releases 下載。",
+     "warn": "會控制你的滑鼠和畫面，權限很大；需要 macOS 14 以上，Windows／Linux 仍是預覽版。",
+     "language": "Python",
+     "stars": 6198,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "saadkamal/opensky",
+     "does": "用語音或文字控制桌面的實驗性工具，例如說「指出靜音按鈕在哪」，它就在畫面上幫你找、幫你點。",
+     "forWho": "想試試 AI 操作電腦的人",
+     "tryIt": "到 GitHub Releases 下載 Opensky 0.7.0 安裝檔。",
+     "warn": "實驗性專案，會操作你的電腦畫面，先在不重要的環境試。",
+     "language": "JavaScript",
+     "stars": 826,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "HyunSeob/droidpod",
+     "does": "把一支閒置 Android 手機變成遠端 MCP 伺服器，讓 AI 代理可以操作一支真的手機，不用電腦也不用 Root。",
+     "forWho": "想讓 AI 幫忙測 App 或跑手機任務的人",
+     "tryIt": "到 GitHub Releases 下載 APK 安裝在閒置的 Android 手機上。",
+     "warn": "AI 能操作整支手機，別用放了個人帳號的主力機。",
+     "language": "Java",
+     "stars": 367,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "cjpais/Handy",
+     "does": "完全離線的語音轉文字 App：按快捷鍵說話，文字就直接打進任何程式，語音不上傳雲端。",
+     "forWho": "想用講的打字、又在意隱私的人",
+     "tryIt": "到 GitHub Releases 下載；Mac 可 brew install --cask handy，Windows 可 winget install cjpais.Handy",
+     "language": "Rust",
+     "stars": 42733,
+     "gained": 162,
+     "since": "daily"
+    },
+    {
+     "repo": "future-agi/future-agi",
+     "does": "評估與監看 AI 應用的開源平台：記錄每次呼叫、跑評分、模擬對話、設防護規則，找出代理哪裡出錯。",
+     "forWho": "正在做 AI 代理或聊天機器人產品的工程師",
+     "tryIt": "Python 專案輸入 pip install -U fi-instrumentation-otel traceai-openai openai 接上追蹤。",
+     "warn": "偏企業用途，完整功能需自架或用他們的雲端服務。",
+     "language": "Python",
+     "stars": 2860,
+     "gained": 324,
+     "since": "weekly"
+    },
+    {
+     "repo": "MassLab-SII/WorldAAKit",
+     "does": "給「世界模型」用的統一評測工具包，一次評比畫面理解、影片生成、互動反應與機器人控制等能力。",
+     "forWho": "在做世界模型或影片生成研究的人",
+     "tryIt": "下載原始碼後在資料夾輸入 python -m pip install -e .",
+     "warn": "研究用工具，跑評測需要模型與 GPU 資源。",
+     "language": "Python",
+     "stars": 271,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "kvcache-ai/Mooncake",
+     "does": "月之暗面 Kimi 背後的大模型服務架構，把 KV 快取分散存放共用，讓推論更快、更省 GPU。",
+     "forWho": "自己部署大型語言模型服務的工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，已可透過 vLLM、LMDeploy 等整合使用。",
+     "warn": "資料中心等級基礎設施，需要多台 GPU 伺服器。",
+     "language": "C++",
+     "stars": 7286,
+     "gained": 68,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "dbeaver/dbeaver",
+     "does": "免費的萬用資料庫管理工具，MySQL、PostgreSQL、SQLite 等幾十種資料庫都能用同一個介面查詢與編輯。",
+     "forWho": "常要看資料表、寫 SQL 的人",
+     "tryIt": "到官網或 GitHub Releases 下載安裝檔。",
+     "language": "Java",
+     "stars": 52712,
+     "gained": 15,
+     "since": "daily"
+    },
+    {
+     "repo": "gnachman/iTerm2",
+     "does": "Mac 上最受歡迎的終端機替代品，支援分割視窗、熱鍵叫出、搜尋、自動補全與 Shell 整合。",
+     "forWho": "每天開終端機工作的 Mac 使用者",
+     "tryIt": "到 iterm2.com/downloads 下載最新版。",
+     "warn": "只支援 macOS。",
+     "language": "Swift",
+     "stars": 18373,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "keploy/keploy",
+     "does": "錄下真實 API 流量自動變成測試案例，在隔離的沙盒裡重播，幫你抓改版後壞掉的地方。",
+     "forWho": "後端 API 想補測試又懶得手寫的工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "Go",
+     "stars": 20241,
+     "gained": 22,
+     "since": "daily"
+    },
+    {
+     "repo": "juliangarnier/anime",
+     "does": "輕量的 JavaScript 動畫引擎，用幾行程式就能讓網頁元素、SVG 動起來，支援時間軸與彈簧效果。",
+     "forWho": "想幫網頁加動畫的前端開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，以 npm 安裝。",
+     "language": "JavaScript",
+     "stars": 75900,
+     "gained": 110,
+     "since": "daily"
+    },
+    {
+     "repo": "konvajs/konva",
+     "does": "HTML5 Canvas 框架，做白板、設計編輯器、流程圖時可直接用拖曳、縮放、旋轉、匯出圖片等功能。",
+     "forWho": "要在網頁做可拖拉畫布的開發者",
+     "tryIt": "終端機輸入 npm install konva。",
+     "language": "TypeScript",
+     "stars": 15248,
+     "gained": 64,
+     "since": "daily"
+    },
+    {
+     "repo": "MengTo/threeui",
+     "does": "Design+Code 作者開源的 3D 互動元件庫，網站上可直接看即時效果，複製到自己的網頁用。",
+     "forWho": "想讓網站有 3D 炫酷效果的前端設計師",
+     "tryIt": "終端機輸入 npm install @designcodeio/threeui。",
+     "warn": "部分 Pro 元件需付費會員才能下載。",
+     "language": "HTML",
+     "stars": 7784,
+     "gained": 30,
+     "since": "daily"
+    },
+    {
+     "repo": "longbridge/gpui-kit",
+     "does": "用 Rust 和 GPUI 做跨平台桌面 App 的元件庫，也附 AI 寫程式用的技能，讓代理照設計規範產生介面。",
+     "forWho": "想用 Rust 寫原生桌面程式的開發者",
+     "tryIt": "給 AI 代理用：npx skills add longbridge/gpui-kit；元件本身照 README 加入 Rust 專案。",
+     "language": "Rust",
+     "stars": 22975,
+     "gained": 490,
+     "since": "daily"
+    },
+    {
+     "repo": "ToolJet/ToolJet",
+     "does": "用拖拉或一句提示就能做出公司內部工具、後台、儀表板的開源平台，也能讓 Claude Code 透過 MCP 來建。",
+     "forWho": "要快速做內部管理系統的團隊",
+     "tryIt": "照 GitHub 頁面 README 用 docker run 啟動。",
+     "warn": "需要會用 Docker。",
+     "language": "HTML",
+     "stars": 41386,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "danieldaeschle/rusty-teams",
+     "does": "用 Rust 寫的 Microsoft Teams 聊天客戶端，比官方 App 輕巧快速，支援 Windows、Linux、Mac。",
+     "forWho": "嫌官方 Teams 太卡的上班族",
+     "tryIt": "到 GitHub Releases 下載對應系統的版本，用公司帳號登入。",
+     "warn": "非官方客戶端，公司 IT 政策可能不允許。",
+     "language": "Rust",
+     "stars": 1828,
+     "gained": 616,
+     "since": "daily",
+     "demo": "TbThfI_MqEI"
+    },
+    {
+     "repo": "jithin-sabu/purge-app",
+     "does": "免費開源的 Mac 清理工具，找出快取、紀錄檔、舊安裝檔等垃圾，預設丟到垃圾桶，還能救回來。",
+     "forWho": "Mac 硬碟老是快滿的人",
+     "tryIt": "終端機輸入 brew install --cask purge，或到 GitHub 頁面下載。",
+     "warn": "只支援 macOS。",
+     "language": "Swift",
+     "stars": 2207,
+     "gained": 28,
+     "since": "daily"
+    },
+    {
+     "repo": "lingyired/status-trio",
+     "does": "把 Wi-Fi、電量、音量三個圖示合成一個小狀態圖示，放在選單列或 Dock，讓 Mac 選單列清爽一點。",
+     "forWho": "選單列塞滿圖示的 Mac 使用者",
+     "tryIt": "終端機輸入 brew install --cask status-trio，或到 GitHub Releases 下載 dmg。",
+     "warn": "只支援 macOS。",
+     "language": "Swift",
+     "stars": 2421,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "fayazara/Screendrop",
+     "does": "Mac 原生的截圖加錄影工具，可錄畫面分享連結，像免費版 Loom，還能架在自己的空間。",
+     "forWho": "常要錄操作教學或回報問題的人",
+     "tryIt": "到 GitHub Releases 下載 Screendrop.dmg。",
+     "warn": "只支援 macOS。",
+     "language": "Swift",
+     "stars": 2643,
+     "gained": 11,
+     "since": "daily"
+    },
+    {
+     "repo": "InukaAsith/TwinDesk",
+     "does": "讓多台電腦和手機像同一張桌子：共用滑鼠鍵盤、剪貼簿、檔案、通知，不用帳號也不經雲端。",
+     "forWho": "桌上同時有好幾台裝置的人",
+     "tryIt": "Mac 輸入 brew install --cask inukaasith/twindesk/twindesk，其他系統到 GitHub 下載。",
+     "warn": "可以操控其他裝置，只在信任的裝置間配對。",
+     "language": "JavaScript",
+     "stars": 6517,
+     "gained": 521,
+     "since": "weekly"
+    },
+    {
+     "repo": "omlahore/RemoveMacAI",
+     "does": "一鍵關掉 Mac 的 Apple Intelligence 並刪掉模型釋放空間，還能關分析與廣告彈窗，每項都能復原。",
+     "forWho": "用不到 Apple Intelligence、想省空間的人",
+     "tryIt": "到 GitHub Releases 下載 RemoveMacAI.zip，解壓後拖進應用程式。",
+     "warn": "會改系統設定，只支援 macOS。",
+     "language": "Swift",
+     "stars": 6618,
+     "gained": 40,
+     "since": "daily"
+    },
+    {
+     "repo": "i-han9/PureTune",
+     "does": "輕量的 Windows 原生音樂播放器，主打開得快、占用少，專心播放自己電腦裡的音樂。",
+     "forWho": "想要簡潔本機播放器的 Windows 使用者",
+     "tryIt": "到 GitHub Releases 下載安裝檔。",
+     "warn": "新專案，只支援 Windows。",
+     "language": "C#",
+     "stars": 286,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "motion-canvas/motion-canvas",
+     "does": "用 TypeScript 寫程式做解說動畫，搭配即時預覽編輯器，很適合做教學影片裡的圖表和流程動畫。",
+     "forWho": "做教學或科普影片、會一點程式的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，以 npm 建立專案。",
+     "language": "TypeScript",
+     "stars": 21129,
+     "gained": 88,
+     "since": "daily"
+    },
+    {
+     "repo": "HaD0Yun/CozyClay",
+     "does": "在瀏覽器裡做分鏡預演：擺場景、調角色姿勢、設定運鏡與剪接，再把鏡頭交給 AI 影片模型生成。",
+     "forWho": "拍短片或做動畫前想先排鏡頭的人",
+     "tryIt": "終端機輸入 npx cozyclay 開啟工作室；不會用終端機可下載 App 版。",
+     "language": "JavaScript",
+     "stars": 1881,
+     "gained": 60,
+     "since": "daily"
+    },
+    {
+     "repo": "DanielSWolf/rhubarb-lip-sync",
+     "does": "讀進一段錄音，自動產生 2D 角色的嘴型動畫時間表，做卡通或遊戲對話時不用一格格對嘴。",
+     "forWho": "做 2D 動畫或遊戲角色配音的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "命令列工具，需要搭配動畫軟體使用。",
+     "language": "C++",
+     "stars": 2888,
+     "gained": 9,
+     "since": "daily"
+    },
+    {
+     "repo": "vpinball/vpinball",
+     "does": "開源彈珠台模擬器兼編輯器，可以自己設計彈珠台、玩社群做的桌台，連手機、VR 和網頁都能跑。",
+     "forWho": "喜歡彈珠台或想自己設計關卡的人",
+     "tryIt": "到 GitHub Releases 頁面下載對應系統的版本。",
+     "language": "C++",
+     "stars": 1154,
+     "gained": 22,
+     "since": "daily"
+    },
+    {
+     "repo": "airbnb/lottie-web",
+     "does": "把 After Effects 做的動畫匯出成 JSON，在網頁、iOS、Android 上原汁原味播放，檔案又小。",
+     "forWho": "想把設計師動畫放進網站或 App 的人",
+     "tryIt": "終端機輸入 npm install lottie-web；設計端用 Bodymovin 外掛匯出。",
+     "language": "JavaScript",
+     "stars": 33032,
+     "gained": 75,
+     "since": "daily"
+    },
+    {
+     "repo": "pmndrs/react-three-fiber",
+     "does": "用 React 元件的寫法做 Three.js 3D 場景，網頁 3D 展示、互動產品頁、小遊戲都常用它。",
+     "forWho": "會 React、想做網頁 3D 的前端開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "TypeScript",
+     "stars": 34418,
+     "gained": 37,
+     "since": "daily"
+    },
+    {
+     "repo": "Sujar-Henry/pitch-replay",
+     "does": "把足球轉播畫面或公開追蹤資料轉成可互動的戰術重播，邊看球員跑位邊看即時數據。",
+     "forWho": "喜歡分析足球戰術的球迷或教練",
+     "tryIt": "用 uv 安裝後輸入 uv run --no-editable pitch-replay demo 看示範。",
+     "warn": "新專案，需要 Python 3.12 環境。",
+     "language": "Python",
+     "stars": 314,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "Kunzisoft/KeePassDX",
+     "does": "Android 上的開源密碼管理器，用 KeePass 加密檔存密碼，可自動填入帳密與兩步驟驗證碼。",
+     "forWho": "不想把密碼交給雲端服務的 Android 使用者",
+     "tryIt": "從 F-Droid 安裝，或到 GitHub Releases 下載 APK。",
+     "language": "Kotlin",
+     "stars": 7916,
+     "gained": 15,
+     "since": "daily"
+    },
+    {
+     "repo": "AAswordman/Operit",
+     "does": "Android 上的 AI 代理 App，除了聊天還能用內建瀏覽器、跑工具、接 MCP 服務，幫你在手機上做事。",
+     "forWho": "想在手機上玩 AI 代理的人",
+     "tryIt": "到 GitHub Releases 頁面下載最新 APK。",
+     "warn": "需要自備 AI 服務的 API 金鑰；只從官方頁面下載。",
+     "language": "Kotlin",
+     "stars": 10222,
+     "gained": 30,
+     "since": "daily"
+    },
+    {
+     "repo": "minh-ton/reynard-browser",
+     "does": "在 iPhone 上用 Firefox 的 Gecko 引擎上網的瀏覽器，不再只能用 Safari 核心，支援 iOS 13 以上。",
+     "forWho": "想在舊 iPhone 試不同瀏覽器核心的人",
+     "tryIt": "到 GitHub Releases 頁面下載，需用側載工具安裝。",
+     "warn": "仍是早期測試版，要側載安裝，不在 App Store。",
+     "language": "Swift",
+     "stars": 2128,
+     "gained": 6,
+     "since": "daily"
+    },
+    {
+     "repo": "LawnchairLauncher/lawnicons",
+     "does": "一整套單色線條風格的 Android App 圖示，讓主畫面變得整齊一致，有數千個品牌圖示。",
+     "forWho": "喜歡極簡主畫面的 Android 使用者",
+     "tryIt": "照 GitHub 頁面的 Download 說明安裝 APK，搭配支援圖示包的桌面啟動器。",
+     "language": "Kotlin",
+     "stars": 2197,
+     "gained": 2,
+     "since": "daily"
+    },
+    {
+     "repo": "tyron12233/CodeAssist",
+     "does": "直接在 Android 手機上寫 Android App 的整合開發環境，編譯、執行都不用電腦。",
+     "forWho": "手邊只有手機、又想學寫 App 的人",
+     "tryIt": "從 Google Play 或 GitHub Releases 安裝。",
+     "language": "Kotlin",
+     "stars": 2325,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "shiaho777/web-to-app",
+     "does": "在手機上把網址、網頁檔或小型網站專案包成 Android App，可預覽並直接產生簽好名的 APK。",
+     "forWho": "想把自己的網站變成 App 的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "只支援 Android。",
+     "language": "Kotlin",
+     "stars": 7538,
+     "gained": 20,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "aquasecurity/trivy",
+     "does": "掃描容器映像檔、程式碼庫和雲端設定，找出已知漏洞、錯誤設定和不小心寫進去的密碼金鑰。",
+     "forWho": "負責部署、想檢查自家系統安全的工程師",
+     "tryIt": "終端機輸入 brew install trivy，或用 docker run aquasec/trivy。",
+     "language": "Go",
+     "stars": 40270,
+     "gained": 48,
+     "since": "daily"
+    },
+    {
+     "repo": "razeencheng/iosbackup",
+     "does": "自架的 iPhone、iPad 備份工具，透過 USB 或 Wi-Fi 定時加密備份到 NAS 或 Linux 主機，完成會通知你。",
+     "forWho": "有 NAS、不想付 iCloud 空間費的人",
+     "tryIt": "在 Linux 主機下載 compose.yaml 後輸入 docker compose up -d。",
+     "warn": "需要 Linux 主機或 NAS 跑 Docker，備份要足夠硬碟空間。",
+     "language": "Go",
+     "stars": 564,
+     "gained": 67,
+     "since": "daily"
+    },
+    {
+     "repo": "zaproxy/zaproxy",
+     "does": "老牌免費網站安全掃描器 ZAP，檢查你自己的網站有沒有常見漏洞，例如注入或設定錯誤。",
+     "forWho": "想檢查自家網站安全的開發者",
+     "tryIt": "到 zaproxy.org 的下載頁下載安裝。",
+     "warn": "只能掃自己擁有或取得授權的網站。",
+     "language": "Java",
+     "stars": 16485,
+     "gained": 35,
+     "since": "daily"
+    },
+    {
+     "repo": "beenuar/AiSOC",
+     "does": "開源的 AI 資安監控中心，把各種警報合併，讓 AI 代理先初步研判並記錄每一步判斷，可自架。",
+     "forWho": "負責公司資安監控的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，用 Docker Compose 啟動。",
+     "warn": "需要 8 GB 記憶體與 20 GB 空間的 Docker 環境。",
+     "language": "Python",
+     "stars": 9004,
+     "gained": 175,
+     "since": "daily"
+    },
+    {
+     "repo": "sahenjp/RustXNG",
+     "does": "以 SearXNG 為基礎、用 Rust 重寫的自架整合搜尋引擎，同時查多個搜尋來源，也能當 AI 代理的搜尋工具。",
+     "forWho": "想要私人搜尋引擎或給 AI 用的人",
+     "tryIt": "到 GitHub Releases 下載執行檔，或用 Docker 啟動。",
+     "warn": "新專案，下載後先核對 SHA-256。",
+     "language": "Rust",
+     "stars": 290,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "PKUFlyingPig/cs-self-learning",
+     "does": "北大學生整理的電腦科學自學指南，依主題推薦國外名校公開課、教材與作業，排出自學路線。",
+     "forWho": "想自學電腦科學的學生或轉職者",
+     "tryIt": "直接在 GitHub 頁面或專案的網站版閱讀。",
+     "language": "HTML",
+     "stars": 77070,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "MAZHARMIK/Interview_DS_Algo",
+     "does": "大量資料結構與演算法面試題的整理，依主題分類並附解法，方便系統化刷題。",
+     "forWho": "準備軟體工程師面試的人",
+     "tryIt": "直接在 GitHub 頁面依主題瀏覽。",
+     "language": "C++",
+     "stars": 5424,
+     "gained": 7,
+     "since": "daily"
+    },
+    {
+     "repo": "ashishps1/awesome-leetcode-resources",
+     "does": "LeetCode 學習資源懶人包：常見解題模式、必讀文章、推薦題單，教你怎麼有效率地刷題。",
+     "forWho": "刷 LeetCode 不知從何開始的人",
+     "tryIt": "直接在 GitHub 頁面閱讀清單。",
+     "language": "Java",
+     "stars": 18192,
+     "gained": 3,
+     "since": "daily"
+    },
+    {
+     "repo": "priyankavergadia/fde-cookbook",
+     "does": "30 天的 AI 系統設計食譜，每天一個可執行的範例 App，外加跟客戶溝通的實戰技巧。",
+     "forWho": "想往 AI 解決方案工程師發展的人",
+     "tryIt": "照 GitHub 頁面 README 的說明，從第一天的範例開始做。",
+     "language": "Python",
+     "stars": 294,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "cjpais/Handy",
+   "title": "Handy 實際示範：按快捷鍵說話就自動打字（英文）",
+   "source": "Tech On Cue",
+   "yt": "usSnfs22zQs"
+  },
+  {
+   "repo": "dbeaver/dbeaver",
+   "title": "DBeaver 入門：介面導覽與連線資料庫（英文）",
+   "source": "Techlatest dot net",
+   "yt": "_HjHiXU4g9Q"
+  },
+  {
+   "repo": "Kunzisoft/KeePassDX",
+   "title": "KeePassDX 魔法鍵盤：自動填密碼和驗證碼（英文）",
+   "source": "Texas Technician",
+   "yt": "5v3ovdm08zM"
+  },
+  {
+   "repo": "gnachman/iTerm2",
+   "title": "從零設定 iTerm2，打造好用的 Mac 終端機（英文）",
+   "source": "Let Me Draw It",
+   "yt": "x71E30VtEwM"
+  },
+  {
+   "repo": "aquasecurity/trivy",
+   "title": "用 Trivy 掃描 Docker 映像檔漏洞實作（英文）",
+   "source": "Adrian Dolinay",
+   "yt": "nXTNEpLT3N4"
+  },
+  {
+   "repo": "motion-canvas/motion-canvas",
+   "title": "用程式寫動畫：Motion Canvas 上手教學（英文）",
+   "source": "KilanG",
+   "yt": "KWiXuauQQto"
+  }
+ ]
+}
