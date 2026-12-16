@@ -1,0 +1,637 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-16T23:07:21.269Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "anthropics/knowledge-work-plugins",
+     "does": "Anthropic 官方替 Claude Cowork 做的外掛合集，涵蓋業務、財務、法務、客服等知識工作，裝上就多出對應流程與指令。",
+     "forWho": "用 Claude 處理日常文書與業務工作的人",
+     "tryIt": "到 claude.com/plugins 安裝；這個 repo 只放 Anthropic 自家的外掛。",
+     "warn": "需要 Claude 付費方案才能用 Cowork 外掛。",
+     "language": "Python",
+     "stars": 38310,
+     "gained": 181,
+     "since": "daily"
+    },
+    {
+     "repo": "openai/plugins",
+     "does": "OpenAI 官方的 Codex 外掛範例庫，示範怎麼用 plugin.json 打包技能與工具，並提供預設的外掛市集清單。",
+     "forWho": "用 Codex 寫程式、想自己做外掛的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，外掛清單在 .agents/plugins/marketplace.json。",
+     "warn": "需要 ChatGPT 或 OpenAI 帳號才能用 Codex。",
+     "language": "JavaScript",
+     "stars": 10033,
+     "gained": 621,
+     "since": "daily"
+    },
+    {
+     "repo": "deanpeters/Product-Manager-Skills",
+     "does": "把寫需求、訪談使用者、排優先順序等產品經理方法做成 AI 技能包，Claude、Codex 都能直接呼叫。",
+     "forWho": "當 PM 或要寫產品規劃的人",
+     "tryIt": "下載 Releases 的 pm-skills-starter-pack.zip 解壓；Claude Code 可從外掛市集加入。",
+     "language": "HTML",
+     "stars": 8396,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "sqfcyily/deva",
+     "does": "把 AI Agent 包成像聊天軟體一樣的桌面 App，不用寫設定檔，用對話就能叫它查資料、處理檔案。",
+     "forWho": "想用 AI 代理但怕設定麻煩的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 的 setup.exe 或 macOS 的 dmg 安裝。",
+     "warn": "介面以簡體中文為主，需自備 AI 模型的 API 金鑰。",
+     "language": "TypeScript",
+     "stars": 2356,
+     "gained": 84,
+     "since": "daily"
+    },
+    {
+     "repo": "farzaa/clicky",
+     "does": "HeyClicky 的開源原型：一個住在電腦旁邊的 AI 小幫手，看得到你的畫面，能用語音問它怎麼操作軟體。",
+     "forWho": "常卡在軟體操作、想有人在旁邊教的人",
+     "tryIt": "到 heyclicky.com 下載 Mac 或 Windows 版；官方說只有這兩個是正式下載點。",
+     "warn": "會看到你的螢幕畫面，使用前先確認隱私設定。",
+     "language": "Swift",
+     "stars": 8168,
+     "gained": 27,
+     "since": "daily"
+    },
+    {
+     "repo": "simular-ai/Agent-S",
+     "does": "會自己操作電腦的 AI 代理：看畫面、點滑鼠、打字，幫你完成跨多個 App 的重複工作，現在有桌面版。",
+     "forWho": "想把電腦上重複點擊工作交給 AI 的人",
+     "tryIt": "到 GitHub Releases 下載 macOS（Apple 晶片、macOS 14 以上）或 Windows 安裝檔。",
+     "warn": "會直接控制滑鼠鍵盤，建議先在不重要的工作上試。",
+     "language": "Swift",
+     "stars": 13221,
+     "gained": 26,
+     "since": "daily"
+    },
+    {
+     "repo": "current/matter",
+     "does": "用一個 App 管理同時在跑的 Claude Code、Codex 等寫程式代理，人在外面也能用手機看進度、回覆它的問題。",
+     "forWho": "同時開好幾個 AI 寫程式、常離開座位的人",
+     "tryIt": "到 GitHub Releases 下載 macOS（Apple 晶片）版，App 會自動更新。",
+     "warn": "目前只提供 macOS Apple 晶片版本。",
+     "language": "TypeScript",
+     "stars": 316,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "EschatiaLabs/localdive",
+     "does": "用講話指揮電腦：說出要做的事，本機 AI 模型決定下一步並幫你點、打字，全程不上雲。",
+     "forWho": "想用語音操作電腦又在意隱私的人",
+     "tryIt": "終端機輸入 npx localdive，或 brew install eschatialabs/tap/localdive。",
+     "warn": "剛推出的新專案，會控制滑鼠鍵盤，本機模型需要較好的電腦。",
+     "language": "Python",
+     "stars": 309,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "future-agi/omega",
+     "does": "用來打造會長時間執行、能自我改進的 AI 代理與代理團隊的開源框架，用 TypeScript 定義代理和工具。",
+     "forWho": "想自己寫 AI 代理系統的開發者",
+     "tryIt": "終端機輸入 npm i -g @future-agi/omega，或 brew install future-agi/tap/omega。",
+     "warn": "需要 Node.js 22.18 以上，屬於給開發者的框架。",
+     "language": "TypeScript",
+     "stars": 1453,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "naklecha/caramel-2",
+     "does": "能在 MacBook 本機跑的語音模型，不用連網就能讓電腦說話，模型檔放在 Hugging Face。",
+     "forWho": "想在自己電腦玩 AI 語音的人",
+     "tryIt": "從 Hugging Face 下載模型，再用 uv 建虛擬環境並安裝 requirements.txt。",
+     "warn": "需要 Mac 與 git、uv、ffmpeg 等工具。",
+     "language": "Python",
+     "stars": 431,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "nyosegawa/irodori-cpu",
+     "does": "讓日文語音合成模型 Irodori-TTS 只用 CPU 就能快速產生語音，沒有獨立顯示卡也能用。",
+     "forWho": "想在普通電腦做日文配音的人",
+     "tryIt": "照 README 在終端機執行 irodori-cpu 的 install.sh 一行安裝指令（curl … | sh）。",
+     "warn": "主要支援日文語音。",
+     "language": "C++",
+     "stars": 288,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "promptfoo/promptfoo",
+     "does": "用設定檔一次測很多組提示詞與模型，比較 GPT、Claude、Gemini 誰答得好，也能檢查 AI 應用有沒有安全漏洞。",
+     "forWho": "在做 AI 應用、想有系統地比較提示詞的人",
+     "tryIt": "終端機輸入 npx promptfoo@latest，或 npm install -g promptfoo。",
+     "warn": "測雲端模型要用各家 API 金鑰，會產生費用。",
+     "language": "TypeScript",
+     "stars": 28514,
+     "gained": 52,
+     "since": "daily"
+    },
+    {
+     "repo": "facebookresearch/code-proof",
+     "does": "Meta 研究團隊的 AI 技能：讓寫程式代理用 Lean 4 數學證明找出 C 程式碼的錯誤，或證明某段程式沒有錯。",
+     "forWho": "對 AI 加形式化驗證好奇的工程師",
+     "tryIt": "終端機輸入 npx skills add facebookresearch/code-proof，Claude Code 也可從外掛市集安裝。",
+     "warn": "研究性質，需要懂一點 C 與 Lean。",
+     "language": "Lean",
+     "stars": 288,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "vllm-project/semantic-router",
+     "does": "放在多個 AI 模型前面的路由層，依問題內容自動決定交給哪個模型，省錢又兼顧品質。",
+     "forWho": "要同時管理多個 AI 模型服務的團隊",
+     "tryIt": "照 README：curl -fsSL https://vllm-sr.ai/install.sh | bash -s -- --channel stable",
+     "warn": "偏向伺服器與企業部署用途。",
+     "language": "Go",
+     "stars": 6727,
+     "gained": 61,
+     "since": "weekly"
+    },
+    {
+     "repo": "teee000/Roll-JEPA",
+     "does": "機器人學習研究：用小型模型在一張顯示卡上訓練 2 小時，就在 40 個機器手臂模擬任務達到很高成功率。",
+     "forWho": "研究機器人學習或世界模型的人",
+     "tryIt": "照 README 從 ModelScope 下載六個資料檔，再照說明訓練與評估。",
+     "warn": "需要高階 NVIDIA 顯示卡，屬於研究程式碼。",
+     "language": "Python",
+     "stars": 325,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "Zaneris/passenger",
+     "does": "給 C# 與 .NET 的開源整合開發環境，內建 Roslyn 編輯器、自家除錯器與熱重載、效能分析和 Avalonia 介面工具。",
+     "forWho": "寫 C# 想找 Visual Studio 替代品的人",
+     "tryIt": "到 passenger-ide.net 下載，Mac 可用 brew install passenger-ide。",
+     "language": "C#",
+     "stars": 1867,
+     "gained": 521,
+     "since": "daily"
+    },
+    {
+     "repo": "max-sixty/worktrunk",
+     "does": "讓 Git worktree 用起來像切換分支一樣簡單，方便同時開好幾個 AI 代理各自在獨立資料夾改程式。",
+     "forWho": "同時跑多個 AI 寫程式代理的人",
+     "tryIt": "終端機輸入 brew install worktrunk；Windows 用 winget install max-sixty.worktrunk。",
+     "language": "Rust",
+     "stars": 13053,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "zed-industries/zed",
+     "does": "Atom 原班人馬用 Rust 寫的程式編輯器，開啟和打字都很快，內建多人協作和 AI 助手。",
+     "forWho": "嫌 VS Code 太慢、想換編輯器的人",
+     "tryIt": "到 zed.dev/download 下載 macOS、Linux 或 Windows 版。",
+     "language": "Rust",
+     "stars": 97045,
+     "gained": 103,
+     "since": "daily"
+    },
+    {
+     "repo": "apple/container",
+     "does": "Apple 官方的命令列工具，在 Mac 上用輕量虛擬機跑 Linux 容器，能直接用一般的容器映像檔。",
+     "forWho": "在 Mac 上開發、想少裝 Docker Desktop 的人",
+     "tryIt": "到 GitHub Releases 下載官方簽章的安裝套件。",
+     "warn": "需要 Apple 晶片的 Mac。",
+     "language": "Swift",
+     "stars": 52405,
+     "gained": 45,
+     "since": "daily"
+    },
+    {
+     "repo": "motiondivision/motion",
+     "does": "React 和 JavaScript 的動畫函式庫，幾行程式就能做出滑入、彈跳、拖曳等順暢動畫。",
+     "forWho": "做網頁前端、想讓介面動起來的人",
+     "tryIt": "終端機輸入 npm install motion；Vue 用 npm install motion-v。",
+     "language": "TypeScript",
+     "stars": 36759,
+     "gained": 109,
+     "since": "daily"
+    },
+    {
+     "repo": "PostHog/tastelab",
+     "does": "PostHog 推出的設計校準工具：讓你和 AI 寫程式代理一起挑選介面風格、動畫和文案語氣，把品味寫成規則。",
+     "forWho": "讓 AI 做前端、但嫌成果沒質感的人",
+     "tryIt": "照 README 執行 install.sh 一行安裝指令（curl … | sh）；Windows 到 GitHub Releases 下載 zip。",
+     "language": "Rust",
+     "stars": 314,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "jonobr1/two.js",
+     "does": "網頁 2D 繪圖函式庫，同一套程式可以畫在 SVG、Canvas 或 WebGL 上，適合做互動圖形和動畫。",
+     "forWho": "想在網頁上畫互動圖形的人",
+     "tryIt": "終端機輸入 npm install --save two.js，或下載 two.min.js 放進網頁。",
+     "language": "JavaScript",
+     "stars": 9005,
+     "gained": 54,
+     "since": "daily"
+    },
+    {
+     "repo": "docker/compose",
+     "does": "用一個設定檔描述網站、資料庫等多個容器，一個指令就全部啟動或關閉。",
+     "forWho": "要在本機跑多個服務的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，裝了 Docker Desktop 通常就已內建。",
+     "language": "Go",
+     "stars": 39282,
+     "gained": 29,
+     "since": "daily"
+    },
+    {
+     "repo": "grafana/gcx",
+     "does": "Grafana 官方命令列工具，管理儀表板、警報等資源，特別設計成讓 AI 代理也好操作。",
+     "forWho": "用 Grafana 做監控的工程師",
+     "tryIt": "照 README 在終端機執行 gcx 的 install.sh 一行安裝指令（curl … | sh），會自動驗證檔案。",
+     "language": "Go",
+     "stars": 869,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "CapSoftware/Cap",
+     "does": "開源的 Loom 替代品：錄下螢幕和鏡頭，馬上產生連結分享給別人看，不用剪輯也很好看。",
+     "forWho": "常要錄操作教學或回報問題的人",
+     "tryIt": "到 cap.so/download 下載 macOS、Windows 或 Linux 版。",
+     "language": "Rust",
+     "stars": 26678,
+     "gained": 65,
+     "since": "daily"
+    },
+    {
+     "repo": "ardia-browser/ardia",
+     "does": "免費開源的 Chromium 瀏覽器，有類似 Arc 的側邊分頁、內建 uBlock Origin 擋廣告，還能讓你的 AI 代理操作。",
+     "forWho": "喜歡 Arc 風格、想換瀏覽器的人",
+     "tryIt": "到 ardia.dev 下載，Mac 可用 brew install ardia-browser/tap/ardia。",
+     "warn": "還在 0.x 版本，可能有小問題。",
+     "language": "Rust",
+     "stars": 4455,
+     "gained": 166,
+     "since": "daily"
+    },
+    {
+     "repo": "consolelabs/hidden",
+     "does": "超輕量的 Mac 小工具，把選單列上用不到的圖示收起來，點一下才展開。",
+     "forWho": "Mac 選單列圖示塞爆的人",
+     "tryIt": "到 GitHub Releases 下載，或用 Homebrew 安裝。",
+     "warn": "macOS 27 上 App Store 版無法隱藏圖示，要用 GitHub 版。",
+     "language": "Swift",
+     "stars": 15859,
+     "gained": 26,
+     "since": "daily"
+    },
+    {
+     "repo": "scosman/Biscotti",
+     "does": "免費的 Mac 會議逐字稿 App，錄音、轉文字和 AI 摘要全在本機完成，不需要帳號也不上傳。",
+     "forWho": "常開會、想留紀錄又在意隱私的人",
+     "tryIt": "下載 Releases 的 Biscotti.dmg，或終端機輸入 brew install biscotti。",
+     "warn": "只支援 macOS；錄別人說話前先取得同意。",
+     "language": "Swift",
+     "stars": 634,
+     "gained": 20,
+     "since": "daily"
+    },
+    {
+     "repo": "Lunarion31/Sweep",
+     "does": "免費開源的 Mac 清理與儲存空間監控工具，找出佔空間的檔案和快取幫你清掉。",
+     "forWho": "Mac 硬碟老是不夠用的人",
+     "tryIt": "到 GitHub Releases 下載 Sweep 的 dmg（macOS 14 以上）；Windows 下載 zip 解壓執行。",
+     "warn": "剛推出的新專案，刪檔前先確認清單。",
+     "language": "Swift",
+     "stars": 407,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "cr545l/offidia",
+     "does": "整個筆記 App 就是一個 HTML 檔，用瀏覽器打開就能寫，不用伺服器、不用帳號也沒有訂閱。",
+     "forWho": "想要簡單、資料完全在自己手上的筆記的人",
+     "tryIt": "到 GitHub Releases 下載 offidia.html，用瀏覽器打開就能用。",
+     "language": "JavaScript",
+     "stars": 304,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "maboloshi/github-chinese",
+     "does": "瀏覽器使用者腳本，把 GitHub 網站介面翻成中文，看設定頁和按鈕不再卡英文。",
+     "forWho": "英文不熟、常逛 GitHub 的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，需先裝使用者腳本管理擴充功能。",
+     "warn": "翻譯是簡體中文。",
+     "language": "JavaScript",
+     "stars": 41068,
+     "gained": 136,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "azakhary/humanoit",
+     "does": "開源 3D 人物編輯器，可以捏身體和臉、一根根梳頭髮、設計衣服並做動畫。",
+     "forWho": "做 3D 角色、遊戲或動畫的人",
+     "tryIt": "照 README 安裝後打開 localhost:5848/editor，第一次會下載約 440 MB 的編輯器檔案。",
+     "warn": "剛推出的新專案，檔案較大。",
+     "language": "JavaScript",
+     "stars": 530,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "kunchenguid/reav",
+     "does": "AI 技能：把一支影片拆解成開場、節奏、剪接、鏡頭、色調、字幕和聲音，附時間碼，再寫出拍同類影片的配方。",
+     "forWho": "想學爆紅短影音怎麼拍的創作者",
+     "tryIt": "終端機輸入 npx skills add kunchenguid/reav -g，需要 Python 3.11 以上。",
+     "warn": "有些分析會下載數 GB 的模型，執行前會先詢問。",
+     "language": "Python",
+     "stars": 298,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Zylann/godot_voxel",
+     "does": "Godot 遊戲引擎的體素模組，能做出像 Minecraft 那樣可挖掘、可無限延伸的方塊或平滑地形。",
+     "forWho": "用 Godot 做遊戲、想要可破壞地形的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需要自己編譯進 Godot 或使用作者提供的版本。",
+     "language": "C++",
+     "stars": 4425,
+     "gained": 17,
+     "since": "daily"
+    },
+    {
+     "repo": "guillaumeblanc/ozz-animation",
+     "does": "C++ 骨架動畫函式庫與工具，負責遊戲角色動畫的播放、混合和匯入，速度快又省記憶體。",
+     "forWho": "自己寫遊戲引擎或 3D 程式的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "C++",
+     "stars": 3412,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "earthtojake/swingverse",
+     "does": "用 Three.js 做的免費瀏覽器遊戲：在夕陽下的城市高樓間盪繩飛行，可以自由探索或計時賽，程式碼全開源。",
+     "forWho": "想學網頁 3D 遊戲怎麼做的人",
+     "tryIt": "照 GitHub 頁面 README 的說明在瀏覽器遊玩或自己架起來。",
+     "language": "JavaScript",
+     "stars": 287,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "signalapp/Signal-Android",
+     "does": "Signal 加密通訊 App 的 Android 原始碼，訊息和通話都端對端加密，連官方都看不到內容。",
+     "forWho": "重視聊天隱私的 Android 使用者",
+     "tryIt": "到 Google Play 安裝 Signal；想搶先試新功能可加入 Beta 測試。",
+     "language": "Kotlin",
+     "stars": 29806,
+     "gained": 3,
+     "since": "daily"
+    },
+    {
+     "repo": "capcom6/android-sms-gateway",
+     "does": "把閒置 Android 手機變成簡訊閘道，讓你的程式透過 API 用這支手機收發簡訊。",
+     "forWho": "想用自己的門號自動發通知簡訊的人",
+     "tryIt": "到 GitHub Releases 下載最新的 APK 安裝到手機。",
+     "warn": "會用手機門號發簡訊，注意電信資費。",
+     "language": "Kotlin",
+     "stars": 6130,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "NdoleStudio/httpsms",
+     "does": "另一套用 Android 手機收發簡訊的服務，透過簡單 HTTP API 操作，還支援端對端加密。",
+     "forWho": "要讓程式自動收發簡訊的開發者",
+     "tryIt": "到 GitHub Releases 下載手機 App；也能用 docker-compose 自己架後台。",
+     "warn": "簡訊費用由手機門號支付。",
+     "language": "Go",
+     "stars": 7326,
+     "gained": 11,
+     "since": "daily"
+    },
+    {
+     "repo": "jitsi/jitsi-meet",
+     "does": "免費開源視訊會議，iPhone、Android 有 App，瀏覽器打開就能開會，不用註冊，也能自己架伺服器。",
+     "forWho": "想要免費、不用帳號就能開會的人",
+     "tryIt": "到 App Store 或 Google Play 搜尋 Jitsi Meet 安裝，或用電腦瀏覽器開 meet.jit.si。",
+     "language": "TypeScript",
+     "stars": 30438,
+     "gained": 16,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "gitleaks/gitleaks",
+     "does": "掃描你的 Git 專案與歷史紀錄，找出不小心提交的密碼、API 金鑰和權杖，避免外洩。",
+     "forWho": "寫程式、怕把金鑰推上 GitHub 的人",
+     "tryIt": "終端機輸入 brew install gitleaks，或到 GitHub Releases 下載執行檔。",
+     "warn": "作者表示已進入只修安全問題的維護模式。",
+     "language": "Go",
+     "stars": 31866,
+     "gained": 31,
+     "since": "daily"
+    },
+    {
+     "repo": "traccar/traccar",
+     "does": "自架的 GPS 追蹤平台，支援兩百多種定位器協定，在地圖上看自家車輛或裝置的位置與軌跡。",
+     "forWho": "想自己管理車隊或裝置定位的人",
+     "tryIt": "照 README 用 curl 下載 compose.yaml，再執行 docker compose up -d。",
+     "warn": "只能追蹤自己的裝置，追蹤他人需取得同意。",
+     "language": "Java",
+     "stars": 8352,
+     "gained": 59,
+     "since": "weekly"
+    },
+    {
+     "repo": "apache/hertzbeat",
+     "does": "開源即時監控系統，不用裝代理程式就能監控網站、伺服器、資料庫，異常時發警報。",
+     "forWho": "要顧網站或伺服器穩定的人",
+     "tryIt": "終端機輸入 docker run -d -p 1157:1157 -p 1158:1158 --name hertzbeat apache/hertzbeat",
+     "language": "Java",
+     "stars": 7500,
+     "gained": 2,
+     "since": "daily"
+    },
+    {
+     "repo": "projectdiscovery/nuclei-templates",
+     "does": "社群維護的漏洞檢查範本庫，搭配 nuclei 掃描器檢查自己的網站或伺服器有沒有已知弱點。",
+     "forWho": "負責自家網站資安檢查的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，搭配 nuclei 使用。",
+     "warn": "只能掃描自己擁有或取得授權的系統。",
+     "language": "JavaScript",
+     "stars": 13574,
+     "gained": 79,
+     "since": "weekly"
+    },
+    {
+     "repo": "HelixDB/helix-foundry",
+     "does": "把公司各處的資料接進來，讓 AI 代理先草擬資料關係，再整理成一張可以探索、提問的知識圖譜。",
+     "forWho": "想把公司資料整合起來問答的團隊",
+     "tryIt": "照 README 用 docker compose up -d --wait 在自己的機器上啟動。",
+     "warn": "需要 Anthropic 或 OpenAI 金鑰，或本機的 Ollama 模型。",
+     "language": "Go",
+     "stars": 2695,
+     "gained": 80,
+     "since": "daily"
+    },
+    {
+     "repo": "apache/superset",
+     "does": "開源的資料視覺化平台，連上資料庫就能拖拉做圖表和儀表板，可自己架設取代付費 BI 工具。",
+     "forWho": "要做報表、儀表板的資料分析師",
+     "tryIt": "照 README 的「Superset in 2 Minutes using Docker Compose」說明啟動。",
+     "language": "Python",
+     "stars": 75978,
+     "gained": 35,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "thita-ai/take-home-assignments",
+     "does": "收集 170 多家科技公司真實的回家作業面試題，附練習任務和可執行的起始程式碼。",
+     "forWho": "準備軟體工程師面試的人",
+     "tryIt": "照 GitHub 頁面 README 的說明挑題目，下載起始程式碼練習。",
+     "language": "Python",
+     "stars": 287,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "RitOnchain/awesome-claude-certifications",
+     "does": "整理 Claude 相關的認證考試、徽章與免費課程，附 150 多題練習題。",
+     "forWho": "想考 Claude 認證或系統學 Claude 的人",
+     "tryIt": "照 GitHub 頁面 README 的清單，點進各課程與練習題。",
+     "warn": "非官方整理，報考前以 Anthropic 官網為準。",
+     "language": "Python",
+     "stars": 294,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "WebGoat/WebGoat",
+     "does": "OWASP 故意做得很不安全的網站，讓你在自己電腦上一關關練習找出並修補常見網站漏洞。",
+     "forWho": "想學網站資安的工程師或學生",
+     "tryIt": "終端機輸入 docker run -it -p 127.0.0.1:8080:8080 -p 127.0.0.1:9090:9090 webgoat/webgoat",
+     "warn": "只在本機練習，不要開放到網路上。",
+     "language": "Java",
+     "stars": 9538,
+     "gained": 3,
+     "since": "daily"
+    },
+    {
+     "repo": "Zie619/n8n-workflows",
+     "does": "收集大量 n8n 自動化流程範本，可搜尋瀏覽，下載 JSON 匯入 n8n 就能參考改用。",
+     "forWho": "在學 n8n 自動化、想找範例的人",
+     "tryIt": "終端機輸入 docker run -p 8000:8000 zie619/n8n-workflows:latest，或直接下載流程 JSON。",
+     "language": "Python",
+     "stars": 57556,
+     "gained": 26,
+     "since": "daily"
+    },
+    {
+     "repo": "android/compose-samples",
+     "does": "Google 官方的 Jetpack Compose 範例 App 合集，從聊天、新聞到播客 App，示範 Android 新介面寫法。",
+     "forWho": "在學 Android 開發的人",
+     "tryIt": "照 GitHub 頁面 README 的說明，用 Android Studio 打開範例專案執行。",
+     "language": "Kotlin",
+     "stars": 23612,
+     "gained": 2,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "consolelabs/hidden",
+   "title": "Mac 選單列太亂？教你把用不到的圖示通通藏起來",
+   "source": "傑森 非線性 Jason Nonlinear",
+   "yt": "5ldnoM4TH7M"
+  },
+  {
+   "repo": "jitsi/jitsi-meet",
+   "title": "手機版 Jitsi Meet 開視訊會議一步步教學",
+   "source": "王瓊琳",
+   "yt": "EXUFNscYtoU"
+  },
+  {
+   "repo": "zed-industries/zed",
+   "title": "Zed 編輯器完整評測：速度、AI 與協作值得換嗎（英文）",
+   "source": "NL Tech",
+   "yt": "c0QOI7Nq4qY"
+  },
+  {
+   "repo": "CapSoftware/Cap",
+   "title": "開源螢幕錄影 Cap 實測：能不能取代 Loom（英文）",
+   "source": "Note Companion",
+   "yt": "o_og0MlHG1s"
+  },
+  {
+   "repo": "apple/container",
+   "title": "在 Mac 用 Apple 官方 container 跑 Linux 容器（英文）",
+   "source": "Theo's Tech Tips",
+   "yt": "TqebsyoBs_0"
+  },
+  {
+   "repo": "promptfoo/promptfoo",
+   "title": "10 分鐘上手 promptfoo，用本機模型比較提示詞（英文）",
+   "source": "Jason Koo",
+   "yt": "7Z6_7XkXwj0"
+  },
+  {
+   "repo": "max-sixty/worktrunk",
+   "title": "Worktrunk 實測：讓多個 AI 代理同時改程式不打架（英文）",
+   "source": "Better Stack",
+   "yt": "mNo24Omj8X4"
+  },
+  {
+   "repo": "simular-ai/Agent-S",
+   "title": "Agent-S 會自己操作電腦的 AI 代理解析與示範（英文）",
+   "source": "Sam Witteveen",
+   "yt": "q8SgHYV2zUk"
+  }
+ ]
+}
