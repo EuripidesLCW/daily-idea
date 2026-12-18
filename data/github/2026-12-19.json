@@ -1,0 +1,533 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-18T23:06:22.320Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "YishenTu/claudian",
+     "does": "把 Claude Code、Codex 等 AI 代理直接放進 Obsidian 筆記庫的側邊欄，能讀寫筆記、搜尋內容、幫你整理大綱。",
+     "forWho": "用 Obsidian 寫筆記、想讓 AI 幫忙整理的人",
+     "tryIt": "到 Obsidian 社群外掛頁面搜尋安裝，或把專案放進 vault 的 .obsidian/plugins 資料夾後執行 npm install。",
+     "warn": "需要先裝好 Claude Code 或 Codex 並有對應帳號，AI 會直接改動你的筆記檔案。",
+     "language": "TypeScript",
+     "stars": 16324,
+     "gained": 11,
+     "since": "daily"
+    },
+    {
+     "repo": "Leonxlnx/taste-skill",
+     "does": "一組給 AI 寫程式代理用的設計技能，教它先定美術方向、找參考圖、再用瀏覽器檢查畫面，不再產出千篇一律的 AI 網頁。",
+     "forWho": "常叫 AI 做網頁、嫌成品長得都一樣的人",
+     "tryIt": "輸入 npx skills add Leonxlnx/taste-skill --skill design-taste-frontend，或到 Releases 下載 ZIP。",
+     "language": "JavaScript",
+     "stars": 131000,
+     "gained": 574,
+     "since": "daily"
+    },
+    {
+     "repo": "pbakaus/impeccable",
+     "does": "給 AI 代理的設計詞彙與檢查工具，可用 polish、critique、audit 等指令改善介面，並掃描網頁找出典型的 AI 罐頭設計。",
+     "forWho": "用 Claude Code 或 Cursor 做前端的人",
+     "tryIt": "終端機輸入 npx impeccable install 安裝，再用 npx impeccable detect src/ 掃描專案資料夾。",
+     "language": "Rust",
+     "stars": 128139,
+     "gained": 429,
+     "since": "daily"
+    },
+    {
+     "repo": "kaankiziltug/logo-design-skill",
+     "does": "讓 Claude、Gemini CLI、Codex 學會設計 Logo 的技能包，包含設計原則、SVG 繪製技巧、測試工具與 1400 多個參考範例。",
+     "forWho": "想請 AI 幫忙設計品牌 Logo 的人",
+     "tryIt": "在 Claude Code 先加入 marketplace，再輸入 /plugin install logo-design@logo-design-skill。",
+     "language": "HTML",
+     "stars": 9605,
+     "gained": 71,
+     "since": "daily"
+    },
+    {
+     "repo": "akitaonrails/ai-memory",
+     "does": "幫 AI 寫程式工具保存長期記憶，換個工作階段或從 Claude Code 換到別家工具時，能把之前的脈絡接著用。",
+     "forWho": "同時用好幾種 AI 寫程式工具的人",
+     "tryIt": "Mac 可用 brew install akitaonrails/tap/ai-memory，或照 README 執行 Releases 裡的 install.sh 安裝腳本。",
+     "language": "Rust",
+     "stars": 17130,
+     "gained": 39,
+     "since": "daily"
+    },
+    {
+     "repo": "Kilo-Org/kilocode",
+     "does": "開源的 AI 寫程式代理，可在終端機、VS Code 或 JetBrains 裡讓 AI 規劃、寫程式、除錯，並能自選各家模型。",
+     "forWho": "想找開源 AI 寫程式助理的開發者",
+     "tryIt": "終端機輸入 npm install -g @kilocode/cli，或在 JetBrains 外掛市集搜尋「Kilo Code」安裝。",
+     "warn": "要接 AI 模型，可能需要付費帳號或 API 金鑰。",
+     "language": "TypeScript",
+     "stars": 28341,
+     "gained": 11,
+     "since": "daily"
+    },
+    {
+     "repo": "Valen-Team/open-skydive",
+     "does": "用語音或文字指揮電腦操作桌面的開源工具，在本機做語音辨識與畫面文字辨識，每次點擊都會先問你同不同意。",
+     "forWho": "想用講話操控電腦的 Mac、Windows、Linux 使用者",
+     "tryIt": "到 GitHub Releases 下載最新版（v0.6.1 起有一鍵離線試玩模式）。",
+     "warn": "會控制滑鼠與鍵盤、看你的螢幕，還在快速改版中。",
+     "language": "JavaScript",
+     "stars": 376,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "lymvista/DeskDive",
+     "does": "只有約 17 MB 的 Rust 小程式，讓 AI 模型看螢幕並操作電腦，可接 DeepSeek、Gemini Live、Ollama 等模型，也能當 MCP 工具。",
+     "forWho": "想讓 AI 代理幫忙操作桌面的進階使用者",
+     "tryIt": "到 GitHub Releases 下載執行檔，或輸入 npx skills add lymvista/DeskDive 裝成技能。",
+     "warn": "權限很大，會擷取畫面並操作滑鼠鍵盤；需自備模型 API 或本機模型。",
+     "language": "Rust",
+     "stars": 3245,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "langgenius/dify",
+     "does": "用拖拉方塊的方式打造 AI 工作流程、知識庫問答與 AI 代理，可接上百種模型，團隊能一起編輯與上線。",
+     "forWho": "想不寫太多程式就做出 AI 應用的人",
+     "tryIt": "裝好 Docker 後，在 dify 的 docker 資料夾執行 docker compose up -d 自己架一套。",
+     "warn": "自架至少要 2 核心、4 GB 記憶體；使用模型通常需要 API 金鑰。",
+     "language": "Python",
+     "stars": 163294,
+     "gained": 61,
+     "since": "daily"
+    },
+    {
+     "repo": "BerriAI/litellm",
+     "does": "用同一種 OpenAI 格式呼叫 100 多種大型語言模型，還能統計花費、設預算、自動切換備援模型。",
+     "forWho": "程式要同時串好幾家 AI 模型的開發者",
+     "tryIt": "終端機輸入 uv add litellm 加進專案，或用 uv tool install 'litellm[proxy]' 架成代理伺服器。",
+     "warn": "需要各家模型的 API 金鑰。",
+     "language": "Python",
+     "stars": 65291,
+     "gained": 86,
+     "since": "daily"
+    },
+    {
+     "repo": "huggingface/tokenizers",
+     "does": "Hugging Face 出的高速斷詞工具，把文字切成 AI 模型看得懂的 token，訓練與推論模型時都會用到。",
+     "forWho": "在訓練或微調語言模型的研究者",
+     "tryIt": "終端機輸入 pip install tokenizers。",
+     "language": "Rust",
+     "stars": 11432,
+     "gained": 10,
+     "since": "daily"
+    },
+    {
+     "repo": "NVIDIA/physicsnemo",
+     "does": "NVIDIA 的物理 AI 框架，用來訓練能模擬流體、天氣、結構等物理現象的模型，比傳統模擬快很多。",
+     "forWho": "做工程模擬或科學計算的研究人員",
+     "tryIt": "終端機輸入 pip install \"nvidia-physicsnemo[cu13]\"（依 CUDA 版本選 cu12 或 cu13）。",
+     "warn": "需要 NVIDIA 顯示卡與 CUDA 環境。",
+     "language": "Python",
+     "stars": 3799,
+     "gained": 37,
+     "since": "daily"
+    },
+    {
+     "repo": "DeepCybo-PhysAI/360-JEPA",
+     "does": "專門理解 360 度全景照片的 AI 模型研究，附上訓練好的模型權重與評測基準 360RepBench。",
+     "forWho": "研究電腦視覺或全景影像的人",
+     "tryIt": "下載專案後執行 python -m pip install -r requirements.txt，再從 Hugging Face 下載模型權重。",
+     "warn": "研究用程式碼，需要顯示卡與 Python 環境。",
+     "language": "Python",
+     "stars": 825,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "shadcn-ui/ui",
+     "does": "一套好看又好改的網頁介面元件，用指令把按鈕、表單、對話框的原始碼直接複製進專案，想怎麼改都行。",
+     "forWho": "用 React 做網站、想快速做出漂亮介面的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "TypeScript",
+     "stars": 130976,
+     "gained": 93,
+     "since": "daily"
+    },
+    {
+     "repo": "oxc-project/oxc",
+     "does": "用 Rust 寫的超快 JavaScript 工具集，包含程式碼檢查 Oxlint 與排版工具 Oxfmt，比傳統工具快好幾十倍。",
+     "forWho": "嫌 ESLint、Prettier 跑太慢的前端開發者",
+     "tryIt": "在專案資料夾輸入 npx oxlint@latest 檢查程式碼，或 npx oxfmt@latest 自動排版。",
+     "language": "Rust",
+     "stars": 23907,
+     "gained": 25,
+     "since": "daily"
+    },
+    {
+     "repo": "lexmount/moli",
+     "does": "專為 AI 代理打造的輕量無頭瀏覽器，用 Rust 寫成，速度快、相容性高，讓 AI 能自動開網頁、讀內容。",
+     "forWho": "在做 AI 代理或網頁自動化的開發者",
+     "tryIt": "照 README 用 curl 執行 Releases 的 moli-installer.sh，Windows 改用 PowerShell 執行 .ps1 安裝檔。",
+     "language": "Rust",
+     "stars": 25285,
+     "gained": 37,
+     "since": "daily"
+    },
+    {
+     "repo": "longbridge/nsh",
+     "does": "用 Rust 寫原生介面的框架，一份程式碼就能做出 iOS、Android、macOS、Windows、Linux 與網頁版 App。",
+     "forWho": "想一次做多平台 App 的開發者",
+     "tryIt": "Mac 可輸入 brew install longbridge/tap/nsh，或用 curl -fsSL https://nsh.dev/install.sh | sh 安裝。",
+     "language": "Rust",
+     "stars": 5093,
+     "gained": 120,
+     "since": "daily"
+    },
+    {
+     "repo": "protocolbuffers/protobuf",
+     "does": "Google 的資料交換格式，先定義資料結構，再自動產生各種程式語言的讀寫程式，比 JSON 更小更快。",
+     "forWho": "寫後端服務、需要跨語言傳資料的工程師",
+     "tryIt": "到 GitHub Releases 下載預先編好的 protoc 編譯器。",
+     "language": "C++",
+     "stars": 72245,
+     "gained": 7,
+     "since": "daily"
+    },
+    {
+     "repo": "yhirose/cpp-httplib",
+     "does": "只要一個標頭檔就能在 C++ 程式裡架 HTTP／HTTPS 伺服器或發出網路請求，不用裝一大堆相依套件。",
+     "forWho": "寫 C++、想快速加上網路功能的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，把 httplib.h 加進專案即可。",
+     "warn": "要用 HTTPS 需搭配 OpenSSL 3.0 以上。",
+     "language": "C++",
+     "stars": 17047,
+     "gained": 5,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "fastrepl/anarlog",
+     "does": "開會時在本機錄音並用 AI 整理成筆記，不用邀機器人進會議，資料存在自己電腦裡，可自帶 AI 金鑰。",
+     "forWho": "常開線上會議、在意隱私的人",
+     "tryIt": "Mac 輸入 brew install --cask anarlog，或到 anarlog.so/download 下載。",
+     "warn": "需 macOS 15 以上；Windows、Linux 版還是測試版。",
+     "language": "Rust",
+     "stars": 10533,
+     "gained": 16,
+     "since": "daily"
+    },
+    {
+     "repo": "M2Team/NanaZip",
+     "does": "以 7-Zip 為基礎、為 Windows 11 重新打造的免費壓縮軟體，整合新版右鍵選單，還能直接查檔案雜湊值。",
+     "forWho": "嫌 7-Zip 介面老舊的 Windows 使用者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，從 Releases 下載安裝。",
+     "warn": "只支援 Windows。",
+     "language": "C++",
+     "stars": 16922,
+     "gained": 47,
+     "since": "daily"
+    },
+    {
+     "repo": "didriksg/Crisp",
+     "does": "Mac 選單列小工具，把螢幕解析度縮放、外接螢幕亮度音量、超過 100% 亮度、虛擬螢幕等隱藏設定集中在一起。",
+     "forWho": "Mac 接外接螢幕、覺得字太糊或太小的人",
+     "tryIt": "終端機輸入 brew install --cask crisp，或到 Releases 下載 Crisp.dmg 拖進應用程式。",
+     "warn": "只支援 macOS。",
+     "language": "Swift",
+     "stars": 2744,
+     "gained": 15,
+     "since": "daily"
+    },
+    {
+     "repo": "JabRef/jabref",
+     "does": "免費的參考文獻管理軟體，整理 BibTeX 書目、自動抓文獻資料，寫論文時能直接匯出引用格式。",
+     "forWho": "寫論文、要管理大量參考文獻的學生與研究者",
+     "tryIt": "到 downloads.jabref.org 下載最新穩定版安裝。",
+     "language": "Java",
+     "stars": 4978,
+     "gained": 3,
+     "since": "daily"
+    },
+    {
+     "repo": "NORMAL-EX/LetRecovery",
+     "does": "免費開源的 Windows 重灌工具，用簡單介面幫你重新安裝系統。",
+     "forWho": "想自己重灌 Windows 的人",
+     "tryIt": "只從本專案 NORMAL-EX/LetRecovery 的 Releases 下載。",
+     "warn": "作者提醒有仿冒的 letrecovery 組織散布木馬，認明官方網址；重灌前先備份資料。",
+     "language": "Rust",
+     "stars": 3844,
+     "gained": 890,
+     "since": "weekly"
+    },
+    {
+     "repo": "MURAD135/AgeBloom",
+     "does": "多語系年齡計算機，即時跳動顯示你活了多少秒、離下個生日還有幾天，並換算成四種曆法。",
+     "forWho": "想算歲數或倒數生日的人",
+     "tryIt": "在 GitHub 按 Code → Download ZIP，解壓後用瀏覽器打開 index.html。",
+     "language": "HTML",
+     "stars": 598,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "robbietilton/Compositor",
+     "does": "Mac 上免費開源的修圖軟體，主打取代 Photoshop，能做圖層編輯與影像合成。",
+     "forWho": "想找 Photoshop 免費替代品的 Mac 使用者",
+     "tryIt": "終端機輸入 brew install --cask robbietilton-compositor，或到 GitHub Releases 下載。",
+     "warn": "只支援 macOS。",
+     "language": "Swift",
+     "stars": 19280,
+     "gained": 28,
+     "since": "daily"
+    },
+    {
+     "repo": "CharlieDreemur/Anyone3D",
+     "does": "給 AI 代理用的技能，把一張人像照片變成可在 Blender 編輯的 3D 頭像，含表情、臉型擬合與嘴巴模型。",
+     "forWho": "玩 Blender、想快速做出 3D 角色頭的人",
+     "tryIt": "先到 Releases 下載 Sam 範例場景（分 Blender 4.5 與 5.2 版本）打開看看效果。",
+     "warn": "需要 Blender 與 AI 寫程式代理才能自己做。",
+     "language": "Python",
+     "stars": 327,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "facebookincubator/origami-oss",
+     "does": "Meta 的 Mac 設計原型工具 Origami Studio 開源了，能把介面點子做成可互動、可在手機上試的原型。",
+     "forWho": "做 App 介面設計、想做出可互動原型的設計師",
+     "tryIt": "照 GitHub 頁面 README 的說明下載 App 直接使用，想自己編譯再跑 build 腳本。",
+     "warn": "只支援 macOS，第一次編譯要約 15 分鐘。",
+     "language": "Objective-C++",
+     "stars": 515,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "digitalsamba/agent-video-toolkit",
+     "does": "讓 AI 寫程式代理幫你做影片：寫腳本、AI 配音、配樂、剪輯到輸出，用便宜的開源模型就能完成。",
+     "forWho": "想用 AI 快速做介紹影片的人",
+     "tryIt": "下載專案後執行 uv sync，再到 examples/hello-world 執行 npm install && npm run render 試做第一支。",
+     "warn": "需要 Python、Node.js 環境與 AI 寫程式代理。",
+     "language": "Python",
+     "stars": 3075,
+     "gained": 11,
+     "since": "daily",
+     "demo": "3HjPatdeal4"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "peetzweg/opendisplay",
+     "does": "把 iPhone、iPad、Android 手機或舊筆電變成 Mac 或 Linux 電腦的第二螢幕，是真正的延伸桌面而非只是鏡像。",
+     "forWho": "出門想多一個螢幕的筆電使用者",
+     "tryIt": "到 GitHub Releases 下載最新版，電腦端與手機端都要安裝。",
+     "warn": "App Store 版只能鏡像；PC 版還很少人實測。",
+     "language": "Rust",
+     "stars": 7018,
+     "gained": 23,
+     "since": "daily"
+    },
+    {
+     "repo": "DanielOu1208/stardive",
+     "does": "在 iPhone 上用講話指揮 AI 即時操作手機，AI 直接在手機上跑。",
+     "forWho": "想試試語音操控手機的 iPhone 玩家",
+     "tryIt": "到 GitHub Releases 下載 Stardive.ipa 等兩個檔案自行安裝。",
+     "warn": "要自行側載 IPA，安裝門檻較高；AI 會操作你的手機。",
+     "language": "Swift",
+     "stars": 403,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Bai-2008/Hassle-Kam-CN",
+     "does": "Android 相機 App 中文版，模仿中片幅相機風格，有寬幅比例、底片濾鏡、3D LUT 與電影感相框。",
+     "forWho": "喜歡底片感照片的 Android 使用者",
+     "tryIt": "到 GitHub Releases 下載 Hassle-Kam-7.5-CN.apk 安裝，可用 SHA256SUMS.txt 核對檔案。",
+     "warn": "需自行安裝 APK，只支援 Android。",
+     "language": "",
+     "stars": 318,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "timschneeb/awesome-shizuku",
+     "does": "整理一堆利用 Shizuku 的 Android App，不用 Root 就能做到更多系統設定，現在也做成 App 商店 ShizuStore。",
+     "forWho": "想把 Android 手機玩得更深入的人",
+     "tryIt": "直接在 GitHub 頁面瀏覽清單，或下載 ShizuStore 依分類找 App。",
+     "warn": "要先在手機上設定好 Shizuku。",
+     "language": "Python",
+     "stars": 11315,
+     "gained": 19,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "tailscale/tailscale",
+     "does": "不用設定路由器，就能把手機、電腦、NAS 串成一個私人網路，人在外面也能安全連回家裡的裝置。",
+     "forWho": "想從外面連回家中電腦或 NAS 的人",
+     "tryIt": "到 tailscale.com/download 下載 macOS、iOS、Windows 版，登入後各裝置自動連線。",
+     "language": "Go",
+     "stars": 41105,
+     "gained": 97,
+     "since": "daily"
+    },
+    {
+     "repo": "AlexxIT/go2rtc",
+     "does": "把各家網路攝影機的畫面統一轉成低延遲串流，可接 Home Assistant、Frigate 等居家系統，甚至支援雙向對講。",
+     "forWho": "在家裝監視器、玩智慧家庭的人",
+     "tryIt": "到 GitHub Releases 下載對應系統的執行檔，或用 Docker、Home Assistant 外掛安裝。",
+     "language": "Go",
+     "stars": 14952,
+     "gained": 19,
+     "since": "daily"
+    },
+    {
+     "repo": "mbillow/localthings",
+     "does": "在 Home Assistant 裡透過家中網路直接控制三星家電，不必連三星雲端帳號。",
+     "forWho": "家裡有三星家電、用 Home Assistant 的人",
+     "tryIt": "在 HACS 的 Integrations 搜尋 LocalThings，選 Download 安裝。",
+     "warn": "需要已架好 Home Assistant 與 HACS。",
+     "language": "Python",
+     "stars": 1890,
+     "gained": 51,
+     "since": "daily"
+    },
+    {
+     "repo": "wesbos/freshbos",
+     "does": "自己架的開立發票與記帳系統，管理客戶、請款單與收支，資料都在自己主機上。",
+     "forWho": "接案工作者、想自架請款系統的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，下載後執行 pnpm install。",
+     "warn": "剛建立的新專案，需要自己架設與維護。",
+     "language": "TypeScript",
+     "stars": 358,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "getopenpost/openpost",
+     "does": "開源的社群貼文排程工具，一篇內容可改寫成各平台版本、排程發佈並追蹤成效，可自架。",
+     "forWho": "經營多個社群帳號的小編或創作者",
+     "tryIt": "照 README 用 Docker Compose 自架（內含 PostgreSQL），也有 Android 版可下載。",
+     "warn": "會連結你的社群帳號代為發文。",
+     "language": "Go",
+     "stars": 1163,
+     "gained": 34,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "chinese-poetry/chinese-poetry",
+     "does": "最完整的中文古詩詞資料庫，收錄近 5.5 萬首唐詩、26 萬首宋詩與 2 萬多首宋詞，都是 JSON 格式。",
+     "forWho": "喜歡古詩詞、想做詩詞 App 或研究的人",
+     "tryIt": "照 GitHub 頁面 README 的說明，直接下載專案裡的 JSON 檔使用。",
+     "warn": "內容是簡體字。",
+     "language": "JavaScript",
+     "stars": 54858,
+     "gained": 70,
+     "since": "daily"
+    },
+    {
+     "repo": "OWASP/www-project-agentic-skills-top-10",
+     "does": "OWASP 整理 AI 代理技能的十大安全風險，用真實案例說明惡意技能怎麼混進市集、該怎麼防範。",
+     "forWho": "有在裝 AI 代理技能、在意安全的人",
+     "tryIt": "直接在 GitHub 頁面閱讀內容。",
+     "language": "HTML",
+     "stars": 532,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "Prithvi-Web/cinematic-city-blender",
+     "does": "一支完全用程式碼在 Blender 生成的 8K 曼哈頓短片，附完整教學、原始碼與能做出類似作品的 Claude Code 技能。",
+     "forWho": "想學用程式做 3D 動畫的人",
+     "tryIt": "先到 Releases 下載 4K 或 8K 成片欣賞，再照 README 裝 Blender 5.3、Python 3 與 ffmpeg 自己做。",
+     "warn": "指令只在 Mac 上測試過；8K 檔案約 193 MB。",
+     "language": "Python",
+     "stars": 345,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "tailscale/tailscale",
+   "title": "不用固定 IP 也能從外面連回家：Tailscale 手機電腦一鍵組網",
+   "source": "泛次方 (豪客幫) PanXPower",
+   "yt": "C8FQZnBiNWc"
+  },
+  {
+   "repo": "langgenius/dify",
+   "title": "Dify 入門第一課：從零開始做出你的第一個 AI 應用",
+   "source": "凱文大叔AI程式設計教室",
+   "yt": "BJWTbpMG2q4"
+  },
+  {
+   "repo": "YishenTu/claudian",
+   "title": "Obsidian 接上 Claude：Claudian 外掛讓 AI 幫你寫筆記建大綱",
+   "source": "啊喵什么都会一点点",
+   "yt": "tOJVJgCq-mU"
+  },
+  {
+   "repo": "M2Team/NanaZip",
+   "title": "Windows 11 新壓縮工具 NanaZip 安裝與使用示範",
+   "source": "LEO 随心志",
+   "yt": "GdVGXDYmPWA"
+  },
+  {
+   "repo": "pbakaus/impeccable",
+   "title": "Impeccable 實測：讓 Claude Code 做的網頁不再像 AI 罐頭（英文）",
+   "source": "Nuno Tavares | Automated Marketer",
+   "yt": "GDB6ATIPo4E"
+  },
+  {
+   "repo": "shadcn-ui/ui",
+   "title": "shadcn/ui 是什麼？為什麼前端工程師都在用（英文）",
+   "source": "Awesome",
+   "yt": "yKZdMgiDtJM"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "title": "用 LiteLLM 代理伺服器統一管理多家 AI 模型與花費（英文）",
+   "source": "Ready Tensor",
+   "yt": "9t-W51EHgzY"
+  },
+  {
+   "repo": "AlexxIT/go2rtc",
+   "title": "用 go2rtc 把普通 USB 網路攝影機變成 IP 監視器（英文）",
+   "source": "TheStorageGuy | Akash Jain – PNP Storage",
+   "yt": "VV67pOZf68A"
+  }
+ ]
+}
