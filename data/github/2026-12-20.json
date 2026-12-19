@@ -1,0 +1,463 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-19T23:06:40.777Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "sickn33/agentic-awesome-skills",
+     "does": "收錄三千八百多個 AI 代理技能，Claude Code、Codex、Cursor、Gemini CLI 都能裝；附 AAS Core 在本機搜尋技能、先預覽再安裝。",
+     "forWho": "想幫 AI 寫程式工具快速加技能的人",
+     "tryIt": "到 GitHub Releases 下載 AAS Core 與技能目錄，再照 README 的安裝與更新指南選要用的技能。",
+     "warn": "技能數量龐大、來源多元，安裝前先看內容再決定",
+     "language": "Python",
+     "stars": 52123,
+     "gained": 83,
+     "since": "daily"
+    },
+    {
+     "repo": "JuliusBrussee/caveman",
+     "does": "讓 AI 寫程式代理講話精簡的技能加本機代理，縮短回答與工具輸出來省 token，原始內容隨時能還原。",
+     "forWho": "覺得 Claude Code 回答太長、想省用量的人",
+     "tryIt": "終端機輸入 npx @caveman-ai/cli@latest；只想裝技能可用 npx skills add JuliusBrussee/caveman -g。",
+     "warn": "Auto 模式需要註冊免費帳號",
+     "language": "Go",
+     "stars": 127661,
+     "gained": 193,
+     "since": "daily"
+    },
+    {
+     "repo": "Javis603/token-monitor",
+     "does": "桌面 App，一次追蹤 Claude Code、Codex、Cursor 等五十多種 AI 寫程式工具的 token 用量、花費與額度上限，還能多台電腦同步。",
+     "forWho": "同時用好幾套 AI 工具、想看清楚花多少的人",
+     "tryIt": "Mac 輸入 brew install --cask token-monitor，或到 GitHub Releases 下載 macOS、Windows、Linux 版。",
+     "language": "JavaScript",
+     "stars": 4756,
+     "gained": 76,
+     "since": "daily"
+    },
+    {
+     "repo": "Anil-matcha/open-skydive",
+     "does": "開源的語音加螢幕代理：對 Mac 說出要做的事，它看著畫面幫你點按操作，語音辨識模型可以裝在本機。",
+     "forWho": "想用講的叫電腦做事的 Mac 使用者",
+     "tryIt": "到 latest release 下載 OpenSkydive-macOS.dmg 拖進應用程式，再到 Settings 的 Voice 下載語音模型。",
+     "warn": "會直接操作你的電腦，需要給螢幕與輔助使用權限",
+     "language": "Python",
+     "stars": 4258,
+     "gained": 129,
+     "since": "daily"
+    },
+    {
+     "repo": "agentscope-ai/AgentTeams",
+     "does": "多個 AI 代理組隊協作的系統，透過 Matrix 聊天室分派任務、討論與交付，每一步人都看得到、能插手。",
+     "forWho": "想讓幾個 AI 分工合作又要能監督的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，Release Notes 有一鍵啟動方式。",
+     "warn": "需要自備 AI 模型 API 金鑰",
+     "language": "Go",
+     "stars": 6373,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "Inginnng/EditHere",
+     "does": "截一張圖、在上面寫意見、直接拖動調整版面，把「想怎麼改」一次整理好交給 AI 去修改介面。",
+     "forWho": "常要跟 AI 說「這裡往左一點」的設計與前端人",
+     "tryIt": "到 GitHub Releases 下載 Windows 安裝版 EXE，Mac 有 DMG、Linux 有 AppImage 預覽版。",
+     "warn": "Mac 與 Linux 版還是預覽版",
+     "language": "C++",
+     "stars": 2199,
+     "gained": 32,
+     "since": "daily"
+    },
+    {
+     "repo": "jd-opensource/AnyDive",
+     "does": "京東開源的語音控制代理框架，可以邊講邊打斷，控制電腦、Android 手機甚至機器人完成跨 App 的任務。",
+     "forWho": "想試試用語音指揮電腦和手機的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 預覽版 Setup.exe 或 Android 預覽版 APK，Mac 照 README 設定。",
+     "warn": "預覽版且未簽章，會操作你的裝置",
+     "language": "Python",
+     "stars": 653,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "icodehq/icode-dive",
+     "does": "以語音為主的電腦操作工具，用即時語音模型聽你說話，再交給 Claude Code、Codex、Gemini CLI 等代理去執行。",
+     "forWho": "想用嘴巴指揮 AI 寫程式工具的人",
+     "tryIt": "到 GitHub Releases 下載 Windows、Linux 或 macOS 版安裝檔。",
+     "warn": "需要 Qwen-Omni-Realtime 或 Gemini Live 的 API",
+     "language": "Go",
+     "stars": 565,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "google/GNM",
+     "does": "Google 開源的參數化人體模型與感知工具組，第一個是 GNM Head 頭部模型，可用來重建、追蹤臉部形狀與表情。",
+     "forWho": "做 3D 人臉、虛擬人或電腦視覺研究的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，需先裝 LLVM 與 ffmpeg（例如 brew install llvm、brew install ffmpeg）。",
+     "language": "Python",
+     "stars": 2885,
+     "gained": 329,
+     "since": "daily"
+    },
+    {
+     "repo": "antirez/ds4",
+     "does": "Redis 作者寫的 DeepSeek 4 Flash 與 PRO 本機推論引擎，支援 Mac 的 Metal、NVIDIA CUDA 和 AMD ROCm。",
+     "forWho": "手上有大記憶體機器、想在本機跑大模型的人",
+     "tryIt": "編譯後執行 ./download_model.sh ds4f-q2 下載 DeepSeek V4 Flash Q2 模型，再照 README 啟動。",
+     "warn": "第一次建議用 96 或 128 GB 記憶體的機器",
+     "language": "C",
+     "stars": 24843,
+     "gained": 95,
+     "since": "daily"
+    },
+    {
+     "repo": "FlashML-org/FreeToken",
+     "does": "把資料中心等級的模型推論搬到桌機，讓大型模型在自己電腦上跑得更快，還附圖形介面能直接聊天。",
+     "forWho": "想在家用電腦跑大模型的人",
+     "tryIt": "到官網 flashml.ai 下載 Windows 或 Linux 版，或用 uv pip install \"freetoken[accel]\" 安裝。",
+     "warn": "需要獨立顯示卡，目前沒有 Mac 安裝版",
+     "language": "Python",
+     "stars": 18093,
+     "gained": 73,
+     "since": "daily"
+    },
+    {
+     "repo": "deepseek-ai/3FS",
+     "does": "DeepSeek 開源的高效能分散式檔案系統，專門應付 AI 訓練與推論時大量讀寫資料的需求。",
+     "forWho": "負責 AI 訓練叢集與儲存架構的工程師",
+     "tryIt": "照 README 用 Docker 建置環境，或用 docker/docker-compose.yml 在單台主機跑示範。",
+     "warn": "屬於機房等級基礎設施，個人電腦用不到",
+     "language": "C++",
+     "stars": 10886,
+     "gained": 191,
+     "since": "daily"
+    },
+    {
+     "repo": "tensorflow/tensorflow",
+     "does": "Google 的經典機器學習框架，從訓練神經網路到部署到手機、瀏覽器都能做，教材和範例非常多。",
+     "forWho": "想學或做機器學習模型的人",
+     "tryIt": "終端機輸入 pip install tensorflow，沒有顯示卡可改用 pip install tensorflow-cpu。",
+     "language": "C++",
+     "stars": 200271,
+     "gained": 42,
+     "since": "daily"
+    },
+    {
+     "repo": "anomalyco/models.dev",
+     "does": "開源的 AI 模型資料庫，整理各家模型的價格、上下文長度、支援功能等規格，方便比較與給程式讀取。",
+     "forWho": "要比較各家 AI 模型價格與規格的人",
+     "tryIt": "照 GitHub 頁面 README 的說明瀏覽資料。",
+     "language": "TypeScript",
+     "stars": 7998,
+     "gained": 82,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "hoppscotch/hoppscotch",
+     "does": "開源的 API 測試工具，像 Postman 一樣發請求、看回應、管理環境變數，打開瀏覽器就能用。",
+     "forWho": "要測試或除錯 API 的開發者",
+     "tryIt": "直接開 hoppscotch.io 網頁版，或到文件下載 Windows、Linux、macOS 桌面版。",
+     "language": "TypeScript",
+     "stars": 81165,
+     "gained": 9,
+     "since": "daily"
+    },
+    {
+     "repo": "tobi/qmd",
+     "does": "Shopify 執行長寫的小型命令列搜尋引擎，在本機替你的文件、筆記、會議紀錄建索引，用關鍵字或語意找資料。",
+     "forWho": "筆記一大堆、想在終端機快速搜尋的人",
+     "tryIt": "終端機輸入 npm install -g @tobilu/qmd，或直接 npx @tobilu/qmd 試用。",
+     "language": "TypeScript",
+     "stars": 32145,
+     "gained": 22,
+     "since": "daily"
+    },
+    {
+     "repo": "eugenioenko/ttt",
+     "does": "在終端機裡跑、操作起來像圖形介面的文字編輯器，單一執行檔、不用設定，可以用滑鼠和熟悉的快捷鍵。",
+     "forWho": "常在 SSH 或終端機改檔案的人",
+     "tryIt": "Mac 輸入 brew install ttt，或用 README 的 install.sh 一行安裝指令。",
+     "language": "Go",
+     "stars": 1415,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "ag-ui-protocol/ag-ui",
+     "does": "讓 AI 代理和網頁前端溝通的開放協定，統一串流文字、工具呼叫和狀態同步，方便把代理放進自己的 App。",
+     "forWho": "要把 AI 代理做進網頁產品的前端工程師",
+     "tryIt": "終端機輸入 npx create-ag-ui-app@latest 建立範例專案。",
+     "language": "TypeScript",
+     "stars": 23132,
+     "gained": 105,
+     "since": "daily"
+    },
+    {
+     "repo": "dagger/dagger",
+     "does": "用程式碼寫建置、測試、部署流程的自動化引擎，同一套流程在自己電腦、CI 或雲端跑結果都一樣。",
+     "forWho": "受不了 CI 設定檔難除錯的工程師",
+     "tryIt": "Mac 輸入 brew install dagger/tap/dagger，再照 README 的範例。",
+     "warn": "需要先裝 Docker 等容器執行環境",
+     "language": "Go",
+     "stars": 16714,
+     "gained": 2,
+     "since": "daily"
+    },
+    {
+     "repo": "woodpecker-ci/woodpecker",
+     "does": "輕量的開源 CI/CD 引擎，可以自己架來自動跑測試與部署，外掛多、設定檔簡單。",
+     "forWho": "想自架 CI、不想依賴雲端服務的團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，外掛可在 woodpecker-ci.org/plugins 瀏覽。",
+     "language": "Go",
+     "stars": 8424,
+     "gained": 7,
+     "since": "daily"
+    },
+    {
+     "repo": "modelcontextprotocol/swift-sdk",
+     "does": "官方的 Swift 版 MCP 開發套件，和 Apple 合作維護，讓 iPhone、Mac App 能做成 MCP 伺服器或用戶端。",
+     "forWho": "想讓自己的 Apple 平台 App 接上 AI 的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，用 Swift Package Manager 加入專案。",
+     "language": "Swift",
+     "stars": 1654,
+     "gained": 23,
+     "since": "daily"
+    },
+    {
+     "repo": "cube-js/cube",
+     "does": "資料語意層：把資料庫裡的指標定義集中管理，讓報表、儀表板和 AI 查詢都用同一套算法。",
+     "forWho": "負責公司報表與資料分析平台的人",
+     "tryIt": "照 README 用 docker run -p 4000:4000 啟動，再連上你的資料庫。",
+     "language": "Rust",
+     "stars": 21620,
+     "gained": 113,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "westpoint-io/mimik",
+     "does": "瀏覽器擴充加桌面 App，邊操作邊自動截圖、標註，最後變成一步一步的圖文教學。",
+     "forWho": "常要寫操作說明或教同事用系統的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 版 .exe。",
+     "language": "TypeScript",
+     "stars": 2709,
+     "gained": 261,
+     "since": "daily"
+    },
+    {
+     "repo": "abue-ammar/tinycast",
+     "does": "輕巧的 macOS 啟動器，按快捷鍵叫出搜尋列，開 App、找檔案、跑小指令都更快。",
+     "forWho": "想要比 Spotlight 更順手的 Mac 使用者",
+     "tryIt": "輸入 brew install --cask tinycast，或到 Releases 下載已公證的 DMG。",
+     "language": "Swift",
+     "stars": 10608,
+     "gained": 17,
+     "since": "daily"
+    },
+    {
+     "repo": "cynicalight/NeoRead",
+     "does": "本機優先的 EPUB 與 PDF 閱讀器，保留版面翻譯外文書和論文，還有本機 OCR、畫重點與附出處的 AI 問答。",
+     "forWho": "常讀外文書或論文的學生與研究者",
+     "tryIt": "到官網 neoread.app 或 GitHub Releases 下載 Mac 或 Windows 安裝包。",
+     "warn": "AI 翻譯與問答可能需要自備模型 API",
+     "language": "TypeScript",
+     "stars": 1020,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "CherryHQ/cherry-studio",
+     "does": "一個視窗接上多家 AI 模型的桌面工作台，聊天、知識庫、AI 助理和 MCP 工具都整合在一起，還有手機版。",
+     "forWho": "想在一個地方用遍各家 AI 的人",
+     "tryIt": "到 cherryai.com/download 下載桌面版，手機版在 cherryai.com/mobile。",
+     "warn": "多數模型需要自備 API 金鑰",
+     "language": "TypeScript",
+     "stars": 54572,
+     "gained": 39,
+     "since": "daily"
+    },
+    {
+     "repo": "rustyardorg/rustyard",
+     "does": "專收 Rust 寫的軟體的開源 App 商店，打名稱就能搜尋、安裝、乾淨移除，下載都會驗證檢查碼。",
+     "forWho": "喜歡試用新開源小工具的人",
+     "tryIt": "Windows 在 PowerShell 輸入 irm https://rustyard.store/install.ps1 | iex，不需系統管理員權限。",
+     "warn": "新專案，安裝前建議先看過安裝腳本",
+     "language": "Rust",
+     "stars": 647,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "opentoonz/opentoonz",
+     "does": "吉卜力工作室用過的 2D 動畫軟體開源版，能畫逐格動畫、上色、加特效，免費做完整動畫。",
+     "forWho": "想學 2D 手繪動畫的人",
+     "tryIt": "到官網 opentoonz.github.io 下載最新安裝檔。",
+     "language": "C++",
+     "stars": 8549,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "audacity/audacity",
+     "does": "老牌免費錄音與剪音軟體，錄 Podcast、剪掉雜音、調音量、轉檔都做得到。",
+     "forWho": "錄 Podcast 或要簡單剪聲音的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "C++",
+     "stars": 19382,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "ahujasid/mcp-for-blender",
+     "does": "讓 Claude 等 AI 直接操作 Blender 的外掛，用一句話建立物件、調材質燈光，甚至生成整個 3D 場景。",
+     "forWho": "想用講的做 3D 場景的 Blender 使用者",
+     "tryIt": "Mac 輸入 curl -LsSf https://www.mcp-for-blender.com/install.sh | sh，再照 README 設定。",
+     "warn": "AI 會在 Blender 裡執行程式碼，先存好檔",
+     "language": "Python",
+     "stars": 40095,
+     "gained": 197,
+     "since": "daily",
+     "demo": "neoK_WMq92g"
+    },
+    {
+     "repo": "pascalorg/editor",
+     "does": "在瀏覽器裡跑的開源 3D 建築設計軟體，可以畫平面、建模、做 BIM，也能讓 AI 代理幫你操作。",
+     "forWho": "做室內設計、建築或想自己畫格局的人",
+     "tryIt": "終端機輸入 npx @pascal-app/cli editor 在本機開啟編輯器。",
+     "language": "TypeScript",
+     "stars": 26394,
+     "gained": 58,
+     "since": "daily"
+    },
+    {
+     "repo": "Bndrwe/bob",
+     "does": "只有 1 MB 的 3D 建模、打光和路徑追蹤算圖工具，專門給 AI 代理用指令做出 3D 圖片。",
+     "forWho": "想讓 AI 幫忙產生 3D 渲染圖的人",
+     "tryIt": "到 GitHub Releases 下載最新版，或用 README 的 install.sh 一行安裝。",
+     "warn": "本週才建立的新專案",
+     "language": "Python",
+     "stars": 1147,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "GyulyVGC/sniffnet",
+     "does": "好看好懂的網路流量監控軟體，即時看到電腦連到哪些國家、哪些服務，流量異常還會提醒。",
+     "forWho": "想知道自己電腦偷偷連去哪裡的人",
+     "tryIt": "到 GitHub Releases 下載對應系統的安裝檔。",
+     "warn": "Windows 需要一併安裝 Npcap",
+     "language": "Rust",
+     "stars": 44049,
+     "gained": 42,
+     "since": "daily"
+    },
+    {
+     "repo": "cryptomator/cryptomator",
+     "does": "放上雲端前先在自己電腦加密檔案，Google Drive、Dropbox 等業者都看不到內容，用起來就像普通資料夾。",
+     "forWho": "重要文件放雲端又擔心隱私的人",
+     "tryIt": "到官網 cryptomator.org 下載 Windows、macOS 或 Linux 版。",
+     "warn": "忘記密碼又沒存復原金鑰，檔案就救不回來",
+     "language": "Java",
+     "stars": 16732,
+     "gained": 16,
+     "since": "daily"
+    },
+    {
+     "repo": "RocketChat/Rocket.Chat",
+     "does": "可以自己架的團隊聊天平台，像 Slack 一樣有頻道和私訊，資料全留在自己的主機上。",
+     "forWho": "想要自主掌控聊天資料的團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明架設，手機和桌面 App 可到 App Store 下載。",
+     "language": "TypeScript",
+     "stars": 46676,
+     "gained": 32,
+     "since": "daily"
+    },
+    {
+     "repo": "iflytek/skillhub",
+     "does": "科大訊飛開源的企業內部 AI 技能庫，可自架發布、管理版本，並用權限與稽核紀錄控管誰能用哪些技能。",
+     "forWho": "要在公司內部統一管理 AI 技能的人",
+     "tryIt": "照 README 的 Self-hosting 文件用 Docker Compose 部署。",
+     "language": "Java",
+     "stars": 5582,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "superplanehq/superplane",
+     "does": "開源的工作流程引擎，把建置、部署、通知等步驟串成自動化流程，打造自己的軟體產線。",
+     "forWho": "想自架自動化部署流程的工程團隊",
+     "tryIt": "照 README 用 Docker Compose 在一台 Linux 主機上啟動。",
+     "language": "Go",
+     "stars": 10599,
+     "gained": 221,
+     "since": "weekly"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "CherryHQ/cherry-studio",
+   "title": "Cherry Studio 從零開始：零程式碼接上 MCP 實戰",
+   "source": "龍龍AI實戰學院",
+   "yt": "eN9T-nA_a5s"
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "title": "免登入又支援中文的 Postman 替代品 Hoppscotch",
+   "source": "net walker 大內行者@StudyHost",
+   "yt": "9__FzOEAwU0"
+  },
+  {
+   "repo": "opentoonz/opentoonz",
+   "title": "免費動畫軟體 OpenToonz 基礎操作入門第一集",
+   "source": "J-Hee",
+   "yt": "NQTcTK6NDJI"
+  },
+  {
+   "repo": "ahujasid/mcp-for-blender",
+   "title": "用 Blender MCP 叫 Claude 建 3D 模型再放上網頁",
+   "source": "Wei Wei 前端教學",
+   "yt": "IC8OX9tjbsU"
+  },
+  {
+   "repo": "GyulyVGC/sniffnet",
+   "title": "免費開源 Sniffnet：看清電腦網路流量去哪了",
+   "source": "科技老柴",
+   "yt": "fK8yEE_SyIE"
+  },
+  {
+   "repo": "cryptomator/cryptomator",
+   "title": "官方教學：建立第一個 Cryptomator 加密保險箱（英文）",
+   "source": "Cryptomator",
+   "yt": "g9A0zihHZ14"
+  }
+ ]
+}
