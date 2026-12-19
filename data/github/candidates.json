@@ -1,11 +1,11 @@
 {
- "fetched": "2026-12-19T20:06:13.097Z",
+ "fetched": "2026-12-19T22:39:04.714Z",
  "repos": [
   {
    "repo": "google/GNM",
    "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
    "language": "Python",
-   "stars": 2770,
+   "stars": 2871,
    "gained": 329,
    "since": "daily",
    "readmeInstall": [
@@ -19,7 +19,7 @@
    "repo": "Leonxlnx/cinetic",
    "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
    "language": "TypeScript",
-   "stars": 5105,
+   "stars": 5217,
    "gained": 1319,
    "since": "daily",
    "readmeInstall": [
@@ -33,7 +33,7 @@
    "repo": "sickn33/agentic-awesome-skills",
    "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
    "language": "Python",
-   "stars": 52057,
+   "stars": 52115,
    "gained": 83,
    "since": "daily",
    "readmeInstall": [
@@ -47,7 +47,7 @@
    "repo": "HiveForensics-AI/knolo-core",
    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
    "language": "JavaScript",
-   "stars": 401,
+   "stars": 433,
    "gained": 12,
    "since": "daily",
    "readmeInstall": [
@@ -61,7 +61,7 @@
    "repo": "mattpocock/skills",
    "description": "Skills for Real Engineers. Straight from my .agents directory.",
    "language": "Shell",
-   "stars": 352919,
+   "stars": 353004,
    "gained": 1170,
    "since": "daily",
    "readmeInstall": [
@@ -74,7 +74,7 @@
    "repo": "commaai/openpilot",
    "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
    "language": "Python",
-   "stars": 66142,
+   "stars": 66176,
    "gained": 383,
    "since": "daily",
    "readmeInstall": [
@@ -103,7 +103,7 @@
    "repo": "fastrepl/anarlog",
    "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
    "language": "Rust",
-   "stars": 11003,
+   "stars": 11056,
    "gained": 598,
    "since": "daily",
    "readmeInstall": [
@@ -117,7 +117,7 @@
    "repo": "NVIDIA/physicsnemo",
    "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
    "language": "Python",
-   "stars": 4075,
+   "stars": 4104,
    "gained": 305,
    "since": "daily",
    "readmeInstall": [
@@ -131,7 +131,7 @@
    "repo": "antirez/ds4",
    "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
    "language": "C",
-   "stars": 24822,
+   "stars": 24842,
    "gained": 95,
    "since": "daily",
    "readmeInstall": [
@@ -145,7 +145,7 @@
    "repo": "0x4m4/hexstrike-ai",
    "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
    "language": "Python",
-   "stars": 15639,
+   "stars": 15699,
    "gained": 334,
    "since": "daily",
    "readmeInstall": [
@@ -166,7 +166,7 @@
    "repo": "seemoo-lab/openhaystack",
    "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
    "language": "Swift",
-   "stars": 14886,
+   "stars": 14921,
    "gained": 189,
    "since": "daily",
    "readmeInstall": [
@@ -180,7 +180,7 @@
    "repo": "immich-app/immich",
    "description": "High performance self-hosted photo and video management solution.",
    "language": "TypeScript",
-   "stars": 122209,
+   "stars": 122272,
    "gained": 197,
    "since": "daily",
    "readmeInstall": [
@@ -191,7 +191,7 @@
    "repo": "google-gemini/gemini-skills",
    "description": "Skills for the Gemini API, SDK and model/agent interactions",
    "language": "Python",
-   "stars": 7008,
+   "stars": 7052,
    "gained": 464,
    "since": "daily",
    "readmeInstall": [
@@ -205,7 +205,7 @@
    "repo": "HKUDS/Vibe-Trading",
    "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
    "language": "Python",
-   "stars": 40597,
+   "stars": 40655,
    "gained": 241,
    "since": "daily",
    "readmeInstall": [
@@ -219,7 +219,7 @@
    "repo": "BitterSecurity/Decepticon",
    "description": "Autonomous Hacking Agent for Red Team",
    "language": "Python",
-   "stars": 20485,
+   "stars": 20543,
    "gained": 8898,
    "since": "weekly",
    "readmeInstall": [
@@ -233,7 +233,7 @@
    "repo": "twobirdsfly/Hentai-Park",
    "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
    "language": "TypeScript",
-   "stars": 20404,
+   "stars": 20418,
    "gained": 12361,
    "since": "weekly",
    "readmeInstall": [
@@ -245,7 +245,7 @@
    "repo": "openai/plugins",
    "description": "OpenAI Plugins",
    "language": "JavaScript",
-   "stars": 12254,
+   "stars": 12260,
    "gained": 3250,
    "since": "weekly",
    "readmeInstall": [
@@ -258,7 +258,7 @@
    "repo": "mksglu/context-mode",
    "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "language": "JavaScript",
-   "stars": 42829,
+   "stars": 42874,
    "gained": 6346,
    "since": "weekly",
    "readmeInstall": [
@@ -279,7 +279,7 @@
    "repo": "shanraisshan/claude-code-best-practice",
    "description": "from vibe coding to agentic engineering - practice makes claude perfect",
    "language": "HTML",
-   "stars": 74043,
+   "stars": 74072,
    "gained": 3360,
    "since": "weekly",
    "readmeInstall": [
@@ -319,7 +319,7 @@
    "repo": "Ray-lea/Argus",
    "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
    "language": "Rust",
-   "stars": 27492,
+   "stars": 27574,
    "gained": 11510,
    "since": "weekly",
    "readmeInstall": [
@@ -331,7 +331,7 @@
    "repo": "langbot-app/LangBot",
    "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
    "language": "Python",
-   "stars": 26056,
+   "stars": 26077,
    "gained": 3197,
    "since": "weekly",
    "readmeInstall": [
@@ -345,7 +345,7 @@
    "repo": "magnitudedev/magnitude",
    "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
    "language": "Rust",
-   "stars": 22860,
+   "stars": 22911,
    "gained": 4978,
    "since": "weekly",
    "readmeInstall": [
@@ -359,7 +359,7 @@
    "repo": "NousResearch/hermes-agent",
    "description": "The agent that grows with you",
    "language": "Python",
-   "stars": 274532,
+   "stars": 274572,
    "gained": 3924,
    "since": "weekly",
    "readmeInstall": [
@@ -373,7 +373,7 @@
    "repo": "shiyu-coder/Kronos",
    "description": "Kronos: A Foundation Model for the Language of Financial Markets",
    "language": "Python",
-   "stars": 50282,
+   "stars": 50294,
    "gained": 1406,
    "since": "weekly",
    "readmeInstall": [
@@ -386,7 +386,7 @@
    "repo": "zed-industries/gpui",
    "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
    "language": "Rust",
-   "stars": 7973,
+   "stars": 7988,
    "gained": 2593,
    "since": "weekly",
    "readmeInstall": [
@@ -397,7 +397,7 @@
    "repo": "stablyai/orca",
    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
    "language": "TypeScript",
-   "stars": 196452,
+   "stars": 196594,
    "gained": 19242,
    "since": "weekly",
    "readmeInstall": [
@@ -411,7 +411,7 @@
    "repo": "DietrichGebert/ponytail",
    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "language": "JavaScript",
-   "stars": 216539,
+   "stars": 216597,
    "gained": 7072,
    "since": "weekly",
    "readmeInstall": [
@@ -424,7 +424,7 @@
    "repo": "jesdga95/basalt",
    "description": "Local inference engine optimized for NVIDIA Blackwell",
    "language": "C++",
-   "stars": 8581,
+   "stars": 8617,
    "gained": 2300,
    "since": "weekly",
    "readmeInstall": [
@@ -438,7 +438,7 @@
    "repo": "koala73/worldmonitor",
    "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
    "language": "TypeScript",
-   "stars": 95714,
+   "stars": 95731,
    "gained": 2963,
    "since": "weekly",
    "readmeInstall": [
@@ -452,7 +452,7 @@
    "repo": "BaaRai/ARTEX",
    "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
    "language": "Go",
-   "stars": 46734,
+   "stars": 46809,
    "gained": 38149,
    "since": "monthly",
    "readmeInstall": [
@@ -466,7 +466,7 @@
    "repo": "elementalsouls/Claude-BugHunter",
    "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
    "language": "Python",
-   "stars": 39667,
+   "stars": 39692,
    "gained": 29282,
    "since": "monthly",
    "readmeInstall": [
@@ -479,7 +479,7 @@
    "repo": "mvanhorn/last30days-skill",
    "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
    "language": "Python",
-   "stars": 85865,
+   "stars": 85894,
    "gained": 16343,
    "since": "monthly",
    "readmeInstall": [
@@ -493,7 +493,7 @@
    "repo": "HKUDS/CLI-Anything",
    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
    "language": "Python",
-   "stars": 74752,
+   "stars": 74770,
    "gained": 15466,
    "since": "monthly",
    "readmeInstall": [
@@ -507,7 +507,7 @@
    "repo": "pingdotgg/t3code",
    "description": "The best way to control Claude Code, Codex and more from any computer or phone",
    "language": "TypeScript",
-   "stars": 105659,
+   "stars": 105756,
    "gained": 40618,
    "since": "monthly",
    "readmeInstall": [
@@ -521,7 +521,7 @@
    "repo": "p-e-w/heretic",
    "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
    "language": "Python",
-   "stars": 47951,
+   "stars": 47970,
    "gained": 6113,
    "since": "monthly",
    "readmeInstall": [
@@ -534,7 +534,7 @@
    "repo": "google-labs-code/stitch-skills",
    "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
    "language": "TypeScript",
-   "stars": 18487,
+   "stars": 18493,
    "gained": 8274,
    "since": "monthly",
    "readmeInstall": [
@@ -548,7 +548,7 @@
    "repo": "cursor/plugins",
    "description": "Cursor plugin specification and official plugins",
    "language": "TypeScript",
-   "stars": 26402,
+   "stars": 26421,
    "gained": 9226,
    "since": "monthly",
    "readmeInstall": [
@@ -562,7 +562,7 @@
    "repo": "VoltAgent/awesome-design-md",
    "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
    "language": "",
-   "stars": 142818,
+   "stars": 142864,
    "gained": 14779,
    "since": "monthly"
   },
@@ -570,7 +570,7 @@
    "repo": "anthropics/skills",
    "description": "Public repository for Agent Skills",
    "language": "Python",
-   "stars": 209837,
+   "stars": 209872,
    "gained": 12830,
    "since": "monthly",
    "readmeInstall": [
@@ -583,7 +583,7 @@
    "repo": "obra/superpowers",
    "description": "An agentic skills framework & software development methodology that works.",
    "language": "Shell",
-   "stars": 340843,
+   "stars": 340879,
    "gained": 23336,
    "since": "monthly",
    "readmeInstall": [
@@ -597,7 +597,7 @@
    "repo": "kajisho5/ffmpeg-skill",
    "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
    "language": "Python",
-   "stars": 17872,
+   "stars": 17895,
    "gained": 9776,
    "since": "monthly",
    "readmeInstall": [
@@ -611,7 +611,7 @@
    "repo": "MengTo/Skills",
    "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
    "language": "HTML",
-   "stars": 11194,
+   "stars": 11229,
    "gained": 3180,
    "since": "monthly",
    "readmeInstall": [
@@ -622,7 +622,7 @@
    "repo": "jingyaogong/minimind",
    "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
    "language": "Python",
-   "stars": 77514,
+   "stars": 77519,
    "gained": 11298,
    "since": "monthly",
    "readmeInstall": [
@@ -636,7 +636,7 @@
    "repo": "LadybirdBrowser/ladybird",
    "description": "Truly independent web browser",
    "language": "Rust",
-   "stars": 72333,
+   "stars": 72351,
    "gained": 5331,
    "since": "monthly",
    "readmeInstall": [
@@ -647,7 +647,7 @@
    "repo": "FlashML-org/FreeToken",
    "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
    "language": "Python",
-   "stars": 18089,
+   "stars": 18092,
    "gained": 73,
    "since": "daily",
    "readmeInstall": [
@@ -661,7 +661,7 @@
    "repo": "openbq-org/OpenBB",
    "description": "Open Data Platform for analysts, quants and AI agents.",
    "language": "Python",
-   "stars": 76589,
+   "stars": 76599,
    "gained": 86,
    "since": "daily",
    "readmeInstall": [
@@ -675,7 +675,7 @@
    "repo": "Shubhamsaboo/awesome-llm-apps",
    "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
    "language": "Python",
-   "stars": 148579,
+   "stars": 148585,
    "gained": 126,
    "since": "daily",
    "readmeInstall": [
@@ -686,10 +686,24 @@
    ]
   },
   {
+   "repo": "Anil-matcha/open-skydive",
+   "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
+   "language": "Python",
+   "stars": 4255,
+   "gained": 129,
+   "since": "daily",
+   "readmeInstall": [
+    "1. Download `OpenSkydive-macOS.dmg` from the [latest release](../../releases/latest) and drag the app to Applications.",
+    "### Download and manage on-device speech models",
+    "In the macOS app, open **Settings > Voice**. Download a model, select **Use** to make it the speech-to-text provider, or remove it there. For an installed Windo",
+    ".\\.venv\\Scripts\\python.exe -m pip install -e \".[local-stt]\""
+   ]
+  },
+  {
    "repo": "CloakHQ/CloakBrowser",
    "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
    "language": "Python",
-   "stars": 36193,
+   "stars": 36197,
    "gained": 165,
    "since": "daily",
    "readmeInstall": [
@@ -703,7 +717,7 @@
    "repo": "ahujasid/mcp-for-blender",
    "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
    "language": "Python",
-   "stars": 40077,
+   "stars": 40093,
    "gained": 197,
    "since": "daily",
    "readmeInstall": [
@@ -744,7 +758,7 @@
    "repo": "rohitg00/ai-engineering-from-scratch",
    "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
    "language": "Python",
-   "stars": 83663,
+   "stars": 83673,
    "gained": 110,
    "since": "daily",
    "readmeInstall": [
@@ -772,7 +786,7 @@
    "repo": "future-agi/future-agi",
    "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
    "language": "Python",
-   "stars": 3384,
+   "stars": 3391,
    "gained": 677,
    "since": "weekly",
    "readmeInstall": [
@@ -793,7 +807,7 @@
    "repo": "openai/skills",
    "description": "Skills Catalog for Codex",
    "language": "Python",
-   "stars": 30502,
+   "stars": 30506,
    "gained": 1046,
    "since": "weekly",
    "readmeInstall": [
@@ -804,7 +818,7 @@
    "repo": "hindsightai/hindsight",
    "description": "Hindsight: Agent Memory That Learns",
    "language": "Python",
-   "stars": 75086,
+   "stars": 75103,
    "gained": 5110,
    "since": "weekly",
    "readmeInstall": [
@@ -818,7 +832,7 @@
    "repo": "Wan-Video/Wan2.2",
    "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
    "language": "Python",
-   "stars": 20325,
+   "stars": 20330,
    "gained": 687,
    "since": "weekly",
    "readmeInstall": [
@@ -844,7 +858,7 @@
    "repo": "wshobson/agents",
    "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
    "language": "Python",
-   "stars": 43953,
+   "stars": 43956,
    "gained": 490,
    "since": "weekly",
    "readmeInstall": [
@@ -858,7 +872,7 @@
    "repo": "RinDig/icm-architect",
    "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
    "language": "Python",
-   "stars": 13572,
+   "stars": 13591,
    "gained": 2218,
    "since": "weekly"
   },
@@ -866,7 +880,7 @@
    "repo": "NousResearch/hermes-agent-self-evolution",
    "description": "⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA",
    "language": "Python",
-   "stars": 6019,
+   "stars": 6020,
    "gained": 125,
    "since": "weekly",
    "readmeInstall": [
@@ -877,7 +891,7 @@
    "repo": "KKKKhazix/khazix-skills",
    "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
    "language": "Python",
-   "stars": 24263,
+   "stars": 24264,
    "gained": 860,
    "since": "weekly",
    "readmeInstall": [
@@ -891,7 +905,7 @@
    "repo": "pascalorg/editor",
    "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
    "language": "TypeScript",
-   "stars": 26392,
+   "stars": 26394,
    "gained": 58,
    "since": "daily",
    "readmeInstall": [
@@ -905,7 +919,7 @@
    "repo": "CodebuffAI/freebuff",
    "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
    "language": "TypeScript",
-   "stars": 14914,
+   "stars": 14921,
    "gained": 57,
    "since": "daily",
    "readmeInstall": [
@@ -919,7 +933,7 @@
    "repo": "yikart/AiToEarn",
    "description": "Let's use AI to Earn!",
    "language": "TypeScript",
-   "stars": 30491,
+   "stars": 30501,
    "gained": 248,
    "since": "daily",
    "readmeInstall": [
@@ -950,7 +964,7 @@
    "repo": "ag-ui-protocol/ag-ui",
    "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
    "language": "TypeScript",
-   "stars": 23125,
+   "stars": 23132,
    "gained": 105,
    "since": "daily",
    "readmeInstall": [
@@ -964,7 +978,7 @@
    "repo": "westpoint-io/mimik",
    "description": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
    "language": "TypeScript",
-   "stars": 2699,
+   "stars": 2707,
    "gained": 261,
    "since": "daily",
    "readmeInstall": [
@@ -977,7 +991,7 @@
    "repo": "hoppscotch/hoppscotch",
    "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
    "language": "TypeScript",
-   "stars": 81159,
+   "stars": 81164,
    "gained": 9,
    "since": "daily",
    "readmeInstall": [
@@ -989,7 +1003,7 @@
    "repo": "tobi/qmd",
    "description": "mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local",
    "language": "TypeScript",
-   "stars": 32143,
+   "stars": 32145,
    "gained": 22,
    "since": "daily",
    "readmeInstall": [
@@ -1003,7 +1017,7 @@
    "repo": "AienTech/dossier",
    "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
    "language": "TypeScript",
-   "stars": 6164,
+   "stars": 6170,
    "gained": 125,
    "since": "daily",
    "readmeInstall": [
@@ -1071,7 +1085,7 @@
    "repo": "MiniMax-AI/minimax-code",
    "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
    "language": "TypeScript",
-   "stars": 3923,
+   "stars": 3925,
    "gained": 641,
    "since": "weekly",
    "readmeInstall": [
@@ -1085,7 +1099,7 @@
    "repo": "KeygraphHQ/shannon",
    "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
    "language": "TypeScript",
-   "stars": 54909,
+   "stars": 54915,
    "gained": 1904,
    "since": "weekly",
    "readmeInstall": [
@@ -1099,7 +1113,7 @@
    "repo": "monid-ai/monid",
    "description": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
    "language": "TypeScript",
-   "stars": 6020,
+   "stars": 6022,
    "gained": 544,
    "since": "weekly"
   },
@@ -1107,7 +1121,7 @@
    "repo": "bookorbit/bookorbit",
    "description": "BookOrbit: Your Reading Space",
    "language": "TypeScript",
-   "stars": 8497,
+   "stars": 8504,
    "gained": 864,
    "since": "weekly",
    "readmeInstall": [
@@ -1121,7 +1135,7 @@
    "repo": "ArnasDon/wacrm",
    "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
    "language": "TypeScript",
-   "stars": 5013,
+   "stars": 5019,
    "gained": 612,
    "since": "weekly",
    "readmeInstall": [
@@ -1133,7 +1147,7 @@
    "repo": "heygen-com/hyperframes",
    "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
    "language": "TypeScript",
-   "stars": 110533,
+   "stars": 110573,
    "gained": 11533,
    "since": "weekly",
    "readmeInstall": [
@@ -1147,7 +1161,7 @@
    "repo": "anomalyco/models.dev",
    "description": "An open-source database of AI models.",
    "language": "TypeScript",
-   "stars": 7995,
+   "stars": 7998,
    "gained": 82,
    "since": "weekly"
   },
@@ -1155,7 +1169,7 @@
    "repo": "davidondrej/cloudroom",
    "description": "Cloud agents for any harness. Claude Code, Codex, Pi, and OpenCode run in isolated sandboxes, and live sessions move between your Mac and the cloud.",
    "language": "TypeScript",
-   "stars": 2795,
+   "stars": 2801,
    "gained": 337,
    "since": "weekly",
    "readmeInstall": [
@@ -1168,7 +1182,7 @@
    "repo": "spin311/epic-free-games-claim",
    "description": "Browser extension that automatically claims free games from the Epic Games Store, Steam, GOG, IndieGala and Prime Gaming. Chrome & Firefox. Free and open source (GPL-3.0).",
    "language": "TypeScript",
-   "stars": 2161,
+   "stars": 2172,
    "gained": 1234,
    "since": "weekly",
    "readmeInstall": [
@@ -1180,7 +1194,7 @@
    "repo": "garrytan/gstack",
    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
    "language": "TypeScript",
-   "stars": 144993,
+   "stars": 145002,
    "gained": 1358,
    "since": "weekly",
    "readmeInstall": [
@@ -1193,7 +1207,7 @@
    "repo": "arjun988/blender-skills",
    "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
    "language": "TypeScript",
-   "stars": 8666,
+   "stars": 8673,
    "gained": 1727,
    "since": "weekly",
    "readmeInstall": [
@@ -1205,7 +1219,7 @@
    "repo": "paperclipai/paperclip",
    "description": "The open-source app everyone uses to manage agents at work",
    "language": "TypeScript",
-   "stars": 123088,
+   "stars": 123102,
    "gained": 1885,
    "since": "weekly",
    "readmeInstall": [
@@ -1219,7 +1233,7 @@
    "repo": "Leonxlnx/taste-skill",
    "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
    "language": "JavaScript",
-   "stars": 131326,
+   "stars": 131353,
    "gained": 438,
    "since": "daily",
    "readmeInstall": [
@@ -1233,7 +1247,7 @@
    "repo": "nodejs/node",
    "description": "Node.js JavaScript runtime ✨🐢🚀✨",
    "language": "JavaScript",
-   "stars": 122620,
+   "stars": 122623,
    "gained": 48,
    "since": "daily",
    "readmeInstall": [
@@ -1247,7 +1261,7 @@
    "repo": "Neet-Nestor/Telegram-Media-Downloader",
    "description": "A script allowing you to download images and videos from Telegram web even if the group restricts downloading.",
    "language": "JavaScript",
-   "stars": 7118,
+   "stars": 7119,
    "gained": 27,
    "since": "daily",
    "readmeInstall": [
@@ -1275,7 +1289,7 @@
    "repo": "chinese-poetry/chinese-poetry",
    "description": "The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库, 唐宋两朝近一万四千古诗人, 接近5.5万首唐诗加26万宋诗. 两宋时期1564位词人，21050首词。",
    "language": "JavaScript",
-   "stars": 54879,
+   "stars": 54880,
    "gained": 17,
    "since": "daily"
   },
@@ -1283,7 +1297,7 @@
    "repo": "helloyanis/age-verification-bypass",
    "description": "Extension to bypass age verification on some websites",
    "language": "JavaScript",
-   "stars": 1799,
+   "stars": 1805,
    "gained": 121,
    "since": "daily",
    "readmeInstall": [
@@ -1297,7 +1311,7 @@
    "repo": "asgeirtj/system_prompts_leaks",
    "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily.",
    "language": "JavaScript",
-   "stars": 74916,
+   "stars": 74919,
    "gained": 50,
    "since": "daily"
   },
@@ -1305,7 +1319,7 @@
    "repo": "tt-a1i/archify",
    "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "language": "JavaScript",
-   "stars": 112362,
+   "stars": 112399,
    "gained": 4421,
    "since": "weekly",
    "readmeInstall": [
@@ -1319,7 +1333,7 @@
    "repo": "cloudflare/security-audit-skill",
    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
    "language": "JavaScript",
-   "stars": 88979,
+   "stars": 88995,
    "gained": 4118,
    "since": "weekly",
    "readmeInstall": [
@@ -1330,7 +1344,7 @@
    "repo": "juliangarnier/anime",
    "description": "JavaScript animation engine",
    "language": "JavaScript",
-   "stars": 76167,
+   "stars": 76172,
    "gained": 472,
    "since": "weekly",
    "readmeInstall": [
@@ -1364,7 +1378,7 @@
    "repo": "maboloshi/github-chinese",
    "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
    "language": "JavaScript",
-   "stars": 41547,
+   "stars": 41551,
    "gained": 977,
    "since": "weekly"
   },
@@ -1372,7 +1386,7 @@
    "repo": "mozilla-firefox/firefox",
    "description": "The official repository of Mozilla's Firefox web browser.",
    "language": "JavaScript",
-   "stars": 14195,
+   "stars": 14196,
    "gained": 95,
    "since": "weekly",
    "readmeInstall": [
@@ -1383,7 +1397,7 @@
    "repo": "aquasecurity/trivy",
    "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
    "language": "Go",
-   "stars": 41211,
+   "stars": 41215,
    "gained": 242,
    "since": "daily",
    "readmeInstall": [
@@ -1397,7 +1411,7 @@
    "repo": "mudler/LocalAI",
    "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
    "language": "Go",
-   "stars": 50970,
+   "stars": 50973,
    "gained": 27,
    "since": "daily",
    "readmeInstall": [
@@ -1411,7 +1425,7 @@
    "repo": "betterleaks/betterleaks",
    "description": "Find leaked secrets everywhere.",
    "language": "Go",
-   "stars": 3580,
+   "stars": 3585,
    "gained": 128,
    "since": "daily",
    "readmeInstall": [
@@ -1425,7 +1439,7 @@
    "repo": "Armur-Ai/Pentest-Swarm-AI",
    "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
    "language": "Go",
-   "stars": 3742,
+   "stars": 3745,
    "gained": 113,
    "since": "daily",
    "readmeInstall": [
@@ -1454,7 +1468,7 @@
    "repo": "HuskerMinion/techo5",
    "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
    "language": "Go",
-   "stars": 1272,
+   "stars": 1278,
    "gained": 42,
    "since": "daily",
    "readmeInstall": [
@@ -1468,7 +1482,7 @@
    "repo": "agentscope-ai/AgentTeams",
    "description": "An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.",
    "language": "Go",
-   "stars": 6372,
+   "stars": 6373,
    "gained": 14,
    "since": "daily",
    "readmeInstall": [
@@ -1482,7 +1496,7 @@
    "repo": "krishnassh/gophertube",
    "description": "A modern terminal user interface for searching and watching YouTube videos using mpv and chafa.",
    "language": "Go",
-   "stars": 1017,
+   "stars": 1018,
    "gained": 117,
    "since": "daily",
    "readmeInstall": [
@@ -1496,7 +1510,7 @@
    "repo": "eugenioenko/ttt",
    "description": "TTT Editor (Terminal Text Tool): A real alternative to VS Code, Zed, and Sublime that runs in your terminal. A TUI that feels like GUI. Single binary, zero config.",
    "language": "Go",
-   "stars": 1411,
+   "stars": 1415,
    "gained": 13,
    "since": "daily",
    "readmeInstall": [
@@ -1510,7 +1524,7 @@
    "repo": "vxcontrol/pentagi",
    "description": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
    "language": "Go",
-   "stars": 36562,
+   "stars": 36566,
    "gained": 76,
    "since": "daily",
    "readmeInstall": [
@@ -1531,8 +1545,8 @@
    "repo": "meshery/meshery",
    "description": "Meshery, the cloud native manager",
    "language": "Go",
-   "stars": 12560,
-   "gained": 17,
+   "stars": 12562,
+   "gained": 18,
    "since": "daily",
    "readmeInstall": [
     "curl -L https://meshery.io/install | bash -"
@@ -1554,7 +1568,7 @@
    "repo": "JuliusBrussee/caveman",
    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
    "language": "Go",
-   "stars": 127639,
+   "stars": 127655,
    "gained": 193,
    "since": "daily",
    "readmeInstall": [
@@ -1575,7 +1589,7 @@
    "repo": "yetone/magpie",
    "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
    "language": "Go",
-   "stars": 50475,
+   "stars": 50485,
    "gained": 274,
    "since": "daily",
    "readmeInstall": [
@@ -1602,7 +1616,7 @@
    "repo": "MHSanaei/3x-ui",
    "description": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
    "language": "Go",
-   "stars": 51889,
+   "stars": 51888,
    "gained": 54,
    "since": "daily",
    "readmeInstall": [
@@ -1616,7 +1630,7 @@
    "repo": "chu0119/Pojun",
    "description": "AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版",
    "language": "Go",
-   "stars": 915,
+   "stars": 916,
    "gained": 6,
    "since": "daily",
    "readmeInstall": [
@@ -1630,7 +1644,7 @@
    "repo": "skydive-project/skydive",
    "description": "An open source real-time network topology and protocols analyzer",
    "language": "Go",
-   "stars": 3122,
+   "stars": 3128,
    "gained": 33,
    "since": "daily",
    "readmeInstall": [
@@ -1644,7 +1658,7 @@
    "repo": "QuantumNous/new-api",
    "description": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting.",
    "language": "Go",
-   "stars": 53782,
+   "stars": 53783,
    "gained": 48,
    "since": "daily",
    "readmeInstall": [
@@ -1672,7 +1686,7 @@
    "repo": "dagger/dagger",
    "description": "Automation engine to build, test and ship any codebase. Runs locally, in CI, or directly in the cloud",
    "language": "Go",
-   "stars": 16713,
+   "stars": 16714,
    "gained": 2,
    "since": "daily",
    "readmeInstall": [
@@ -1708,7 +1722,7 @@
    "repo": "HelixDB/helix-foundry",
    "description": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
    "language": "Go",
-   "stars": 2726,
+   "stars": 2727,
    "gained": 238,
    "since": "weekly",
    "readmeInstall": [
@@ -1722,7 +1736,7 @@
    "repo": "abhinavxd/libredesk",
    "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
    "language": "Go",
-   "stars": 5472,
+   "stars": 5477,
    "gained": 1930,
    "since": "weekly",
    "readmeInstall": [
@@ -1736,7 +1750,7 @@
    "repo": "weave-os/router",
    "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
    "language": "Go",
-   "stars": 6521,
+   "stars": 6522,
    "gained": 622,
    "since": "weekly",
    "readmeInstall": [
@@ -1750,7 +1764,7 @@
    "repo": "sundowndev/phoneinfoga",
    "description": "Information gathering framework for phone numbers",
    "language": "Go",
-   "stars": 19020,
+   "stars": 19022,
    "gained": 183,
    "since": "weekly"
   },
@@ -1758,7 +1772,7 @@
    "repo": "vshulcz/deja-vu",
    "description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
    "language": "Go",
-   "stars": 1953,
+   "stars": 1954,
    "gained": 163,
    "since": "weekly",
    "readmeInstall": [
@@ -1772,7 +1786,7 @@
    "repo": "d2lang/d2",
    "description": "D2 is a modern diagram scripting language that turns text to diagrams.",
    "language": "Go",
-   "stars": 26255,
+   "stars": 26256,
    "gained": 159,
    "since": "weekly",
    "readmeInstall": [
@@ -1800,7 +1814,7 @@
    "repo": "pocket-id/pocket-id",
    "description": "The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.",
    "language": "Go",
-   "stars": 11082,
+   "stars": 11083,
    "gained": 279,
    "since": "weekly"
   },
@@ -1819,7 +1833,7 @@
    "repo": "charmbracelet/crush",
    "description": "Glamourous agentic coding for all 💘",
    "language": "Go",
-   "stars": 29776,
+   "stars": 29777,
    "gained": 412,
    "since": "weekly",
    "readmeInstall": [
@@ -1833,7 +1847,7 @@
    "repo": "netbirdio/netbird",
    "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
    "language": "Go",
-   "stars": 31930,
+   "stars": 31932,
    "gained": 208,
    "since": "weekly",
    "readmeInstall": [
@@ -1866,7 +1880,7 @@
    "repo": "GoogleCloudPlatform/scion",
    "description": "",
    "language": "Go",
-   "stars": 2232,
+   "stars": 2234,
    "gained": 50,
    "since": "weekly",
    "readmeInstall": [
@@ -1885,7 +1899,7 @@
    "repo": "mostlygeek/llama-swap",
    "description": "Reliable model swapping for any local AI server. Chosen by thousands of users. Batteries included. If we don't have it, you probably don't need it.",
    "language": "Go",
-   "stars": 6544,
+   "stars": 6547,
    "gained": 87,
    "since": "weekly",
    "readmeInstall": [
@@ -1913,7 +1927,7 @@
    "repo": "anomalyco/opencode",
    "description": "The open source coding agent.",
    "language": "Rust",
-   "stars": 234489,
+   "stars": 234516,
    "gained": 337,
    "since": "daily",
    "readmeInstall": [
@@ -1927,7 +1941,7 @@
    "repo": "cube-js/cube",
    "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
    "language": "Rust",
-   "stars": 21607,
+   "stars": 21619,
    "gained": 113,
    "since": "daily",
    "readmeInstall": [
@@ -1945,7 +1959,7 @@
    "repo": "ardia-browser/ardia",
    "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
    "language": "Rust",
-   "stars": 4897,
+   "stars": 4910,
    "gained": 122,
    "since": "daily",
    "readmeInstall": [
@@ -1959,7 +1973,7 @@
    "repo": "longbridge/nsh",
    "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
    "language": "Rust",
-   "stars": 5194,
+   "stars": 5204,
    "gained": 124,
    "since": "daily",
    "readmeInstall": [
@@ -1973,7 +1987,7 @@
    "repo": "degenview/degenview",
    "description": "Open-source TradingView alternative with Pine Script & MT5 support",
    "language": "Rust",
-   "stars": 559,
+   "stars": 562,
    "gained": 50,
    "since": "daily",
    "readmeInstall": [
@@ -1987,7 +2001,7 @@
    "repo": "FortoGraphy/prism-download-manager",
    "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
    "language": "Rust",
-   "stars": 5858,
+   "stars": 5875,
    "gained": 236,
    "since": "daily",
    "readmeInstall": [
@@ -2008,7 +2022,7 @@
    "repo": "huggingface/tokenizers",
    "description": "💥 Fast State-of-the-Art Tokenizers optimized for Research and Production",
    "language": "Rust",
-   "stars": 11437,
+   "stars": 11439,
    "gained": 14,
    "since": "daily",
    "readmeInstall": [
@@ -2020,7 +2034,7 @@
    "repo": "GyulyVGC/sniffnet",
    "description": "Comfortably monitor your network traffic 🕵️‍♂️",
    "language": "Rust",
-   "stars": 44045,
+   "stars": 44049,
    "gained": 42,
    "since": "daily",
    "readmeInstall": [
@@ -2032,7 +2046,7 @@
    "repo": "horizon-rust/horizon",
    "description": "Minecraft 26.3 rewritten in Rust.",
    "language": "Rust",
-   "stars": 15339,
+   "stars": 15348,
    "gained": 3257,
    "since": "weekly",
    "readmeInstall": [
@@ -2043,7 +2057,7 @@
    "repo": "AlexsJones/llmfit",
    "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
    "language": "Rust",
-   "stars": 41651,
+   "stars": 41662,
    "gained": 1813,
    "since": "weekly",
    "readmeInstall": [
@@ -2057,7 +2071,7 @@
    "repo": "flectar/mail",
    "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
    "language": "Rust",
-   "stars": 5115,
+   "stars": 5117,
    "gained": 1112,
    "since": "weekly",
    "readmeInstall": [
@@ -2071,7 +2085,7 @@
    "repo": "openai/codex",
    "description": "Coding agent that runs in your terminal",
    "language": "Rust",
-   "stars": 139187,
+   "stars": 139194,
    "gained": 1253,
    "since": "weekly",
    "readmeInstall": [
@@ -2085,7 +2099,7 @@
    "repo": "steelbrain/reims-vgpu",
    "description": "reims-vgpu is an experimental virtual GPU for macOS guests",
    "language": "Rust",
-   "stars": 1328,
+   "stars": 1329,
    "gained": 171,
    "since": "weekly",
    "readmeInstall": [
@@ -2099,7 +2113,7 @@
    "repo": "longbridge/gpui-kit",
    "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
    "language": "Rust",
-   "stars": 23528,
+   "stars": 23532,
    "gained": 1175,
    "since": "weekly",
    "readmeInstall": [
@@ -2127,7 +2141,7 @@
    "repo": "GeorgeXie2333/usque-app",
    "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
    "language": "Rust",
-   "stars": 1896,
+   "stars": 1898,
    "gained": 915,
    "since": "weekly",
    "readmeInstall": [
@@ -2141,7 +2155,7 @@
    "repo": "NORMAL-EX/LetRecovery",
    "description": "一款免费开源的 Windows 系统重装工具",
    "language": "Rust",
-   "stars": 3963,
+   "stars": 3969,
    "gained": 904,
    "since": "weekly",
    "readmeInstall": [
@@ -2163,7 +2177,7 @@
    "repo": "onehumanbeing/esp32-iphone-agent",
    "description": "Manina AI: let an AI model use a real iPhone with a $7 ESP32: AirPlay eyes, USB HID hands, any OpenAI-compatible vision model. No Mac, no developer account, no jailbreak.",
    "language": "Swift",
-   "stars": 6284,
+   "stars": 6286,
    "gained": 26,
    "since": "daily",
    "readmeInstall": [
@@ -2189,7 +2203,7 @@
    "repo": "abue-ammar/tinycast",
    "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
    "language": "Swift",
-   "stars": 10606,
+   "stars": 10608,
    "gained": 17,
    "since": "daily",
    "readmeInstall": [
@@ -2203,7 +2217,7 @@
    "repo": "ronitsingh10/FineTune",
    "description": "FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, and 10-band EQ. Free and open-source alternative to SoundSource.",
    "language": "Swift",
-   "stars": 10528,
+   "stars": 10529,
    "gained": 4,
    "since": "daily",
    "readmeInstall": [
@@ -2215,7 +2229,7 @@
    "repo": "xtool-org/xtool",
    "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
    "language": "Swift",
-   "stars": 19014,
+   "stars": 19024,
    "gained": 1613,
    "since": "weekly"
   },
@@ -2223,7 +2237,7 @@
    "repo": "jaywcjlove/awesome-mac",
    "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
    "language": "Swift",
-   "stars": 121319,
+   "stars": 121325,
    "gained": 648,
    "since": "weekly",
    "readmeInstall": [
@@ -2279,7 +2293,7 @@
    "repo": "Beingpax/VoiceInk",
    "description": "The best open-source alternative to Superwhisper & Wispr Flow. Voice-to-text app for macOS with no subscription",
    "language": "Swift",
-   "stars": 7413,
+   "stars": 7414,
    "gained": 68,
    "since": "weekly",
    "readmeInstall": [
@@ -2292,7 +2306,7 @@
    "repo": "simular-ai/Agent-S",
    "description": "Agent S: the state-of-the-art open source computer use agents",
    "language": "Swift",
-   "stars": 13252,
+   "stars": 13253,
    "gained": 81,
    "since": "weekly",
    "readmeInstall": [
@@ -2306,7 +2320,7 @@
    "repo": "uzairansaruzi/hermex",
    "description": "Native iPhone app for your Hermes agent",
    "language": "Swift",
-   "stars": 2304,
+   "stars": 2305,
    "gained": 124,
    "since": "weekly",
    "readmeInstall": [
@@ -2320,7 +2334,7 @@
    "repo": "FluidInference/FluidAudio",
    "description": "Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.",
    "language": "Swift",
-   "stars": 3433,
+   "stars": 3435,
    "gained": 33,
    "since": "weekly",
    "readmeInstall": [
@@ -2363,7 +2377,7 @@
    "repo": "thejaustin/ShizukuPlus",
    "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
    "language": "Kotlin",
-   "stars": 2204,
+   "stars": 2207,
    "gained": 14,
    "since": "daily",
    "readmeInstall": [
@@ -2391,7 +2405,7 @@
    "repo": "subhra74/xdm",
    "description": "Fast, reliable download accelerator and video downloader since 2013",
    "language": "Kotlin",
-   "stars": 9332,
+   "stars": 9334,
    "gained": 72,
    "since": "daily",
    "readmeInstall": [
@@ -2428,7 +2442,7 @@
    "repo": "rushiranpise/Shizuku-Next",
    "description": "A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.",
    "language": "Kotlin",
-   "stars": 3999,
+   "stars": 4003,
    "gained": 77,
    "since": "daily",
    "readmeInstall": [
@@ -2474,7 +2488,7 @@
    "repo": "gkd-kit/gkd",
    "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
    "language": "Kotlin",
-   "stars": 46603,
+   "stars": 46604,
    "gained": 42,
    "since": "daily",
    "readmeInstall": [
@@ -2493,7 +2507,7 @@
    "repo": "sudiptacmd/homedroid",
    "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
    "language": "Kotlin",
-   "stars": 4160,
+   "stars": 4166,
    "gained": 1324,
    "since": "weekly",
    "readmeInstall": [
@@ -2507,7 +2521,7 @@
    "repo": "realidkroo/Mochy-Music",
    "description": "A modern, cool, sleek music player. made with <3",
    "language": "Kotlin",
-   "stars": 9137,
+   "stars": 9165,
    "gained": 2536,
    "since": "weekly",
    "readmeInstall": [
@@ -2521,7 +2535,7 @@
    "repo": "RikkaApps/Shizuku",
    "description": "Using system APIs directly with adb/root privileges from normal apps through a Java process started with app_process.",
    "language": "Kotlin",
-   "stars": 37217,
+   "stars": 37230,
    "gained": 981,
    "since": "weekly",
    "readmeInstall": [
@@ -2532,7 +2546,7 @@
    "repo": "d4rken-org/sdmaid-se",
    "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
    "language": "Kotlin",
-   "stars": 8723,
+   "stars": 8724,
    "gained": 244,
    "since": "weekly",
    "readmeInstall": [
@@ -2546,7 +2560,7 @@
    "repo": "tiann/KernelSU",
    "description": "A Kernel based root solution for Android",
    "language": "Kotlin",
-   "stars": 22297,
+   "stars": 22305,
    "gained": 522,
    "since": "weekly"
   },
@@ -2554,7 +2568,7 @@
    "repo": "maxrave-dev/SimpMusic",
    "description": "A cross-platform music app using YouTube Music for backend",
    "language": "Kotlin",
-   "stars": 14930,
+   "stars": 14941,
    "gained": 359,
    "since": "weekly",
    "readmeInstall": [
@@ -2568,7 +2582,7 @@
    "repo": "kushagrasinghx/BitChord",
    "description": "BitChord - A modern YouTube music client with clean aesthetics inspired from Apple Music",
    "language": "Kotlin",
-   "stars": 8917,
+   "stars": 8921,
    "gained": 500,
    "since": "weekly",
    "readmeInstall": [
@@ -2582,7 +2596,7 @@
    "repo": "MorpheApp/morphe-manager",
    "description": "Morphe app patcher for Android",
    "language": "Kotlin",
-   "stars": 11771,
+   "stars": 11778,
    "gained": 280,
    "since": "weekly",
    "readmeInstall": [
@@ -2596,7 +2610,7 @@
    "repo": "pppscn/SmsForwarder",
    "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
    "language": "Kotlin",
-   "stars": 29687,
+   "stars": 29688,
    "gained": 195,
    "since": "weekly",
    "readmeInstall": [
@@ -2608,7 +2622,7 @@
    "repo": "justshivv/Opentune",
    "description": "A free, open-source Android music app with no ads, synced lyrics, background playback, and customisable themes.",
    "language": "Kotlin",
-   "stars": 1509,
+   "stars": 1512,
    "gained": 418,
    "since": "weekly",
    "readmeInstall": [
@@ -2633,7 +2647,7 @@
    "repo": "Mahmud0808/TeleDrive",
    "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
    "language": "Kotlin",
-   "stars": 1057,
+   "stars": 1081,
    "gained": 175,
    "since": "weekly",
    "readmeInstall": [
@@ -2660,7 +2674,7 @@
    "repo": "ossu/computer-science",
    "description": "🎓 Path to a free self-taught education in Computer Science!",
    "language": "HTML",
-   "stars": 213750,
+   "stars": 213755,
    "gained": 1230,
    "since": "weekly"
   },
@@ -2694,7 +2708,7 @@
    "repo": "Sushegaad/Claude-Skills-Governance-Risk-and-Compliance",
    "description": "Claude Skills for Governance, Risk, & Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India's DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA/CPRA, and others. Benchmark 94% (with skills) vs 51% (without skills). Updated Monthly.",
    "language": "HTML",
-   "stars": 1209,
+   "stars": 1210,
    "gained": 46,
    "since": "weekly",
    "readmeInstall": [
@@ -2728,7 +2742,7 @@
    "repo": "ripienaar/free-for-dev",
    "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
    "language": "HTML",
-   "stars": 146032,
+   "stars": 146045,
    "gained": 643,
    "since": "weekly",
    "readmeInstall": [
@@ -2791,7 +2805,7 @@
    "repo": "project-chip/connectedhomeip",
    "description": "Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.",
    "language": "C++",
-   "stars": 9043,
+   "stars": 9044,
    "gained": 7,
    "since": "daily",
    "readmeInstall": [
@@ -2802,7 +2816,7 @@
    "repo": "mw00/project-maya",
    "description": "Run GLM-5.3 (744B), DeepSeek-V4.1-Flash-1214 (748B), Inkling 2 Small (594B), MiniMax-M3.1-Flash (428B), GLM-5.3-Flash (321B), Hy4-Flash (220B), Ling-3.2-air (128B), Mistral 5 Nano (95B), Qwen4-35B-A3B (35B) and Inkling 2 Mini (26B) on your own GPUs - from 8 GB of VRAM, NVIDIA, AMD and Intel Arc, one dashboard, OpenAI- and Anthropic-compatible API.",
    "language": "C++",
-   "stars": 4265,
+   "stars": 4272,
    "gained": 49,
    "since": "daily",
    "readmeInstall": [
@@ -2816,7 +2830,7 @@
    "repo": "deepseek-ai/3FS",
    "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
    "language": "C++",
-   "stars": 10885,
+   "stars": 10886,
    "gained": 191,
    "since": "daily",
    "readmeInstall": [
@@ -2830,7 +2844,7 @@
    "repo": "Inginnng/EditHere",
    "description": "EditHere — 截图、写下意见、直接调整布局，把修改意图一次交给 AI。",
    "language": "C++",
-   "stars": 2198,
+   "stars": 2199,
    "gained": 32,
    "since": "daily",
    "readmeInstall": [
@@ -2844,7 +2858,7 @@
    "repo": "opentoonz/opentoonz",
    "description": "OpenToonz - An open-source full-featured 2D animation creation software",
    "language": "C++",
-   "stars": 8546,
+   "stars": 8549,
    "gained": 18,
    "since": "daily",
    "readmeInstall": [
@@ -2870,7 +2884,7 @@
    "repo": "tensorflow/tensorflow",
    "description": "An Open Source Machine Learning Framework for Everyone",
    "language": "C++",
-   "stars": 200266,
+   "stars": 200271,
    "gained": 42,
    "since": "daily",
    "readmeInstall": [
@@ -2882,7 +2896,7 @@
    "repo": "assimp/assimp",
    "description": "The official Open-Asset-Importer-Library Repository. Loads 40+ 3D-file-formats into one unified and clean data structure.",
    "language": "C++",
-   "stars": 13397,
+   "stars": 13399,
    "gained": 3,
    "since": "daily"
   },
@@ -2890,7 +2904,7 @@
    "repo": "ocornut/imgui",
    "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies",
    "language": "C++",
-   "stars": 77544,
+   "stars": 77546,
    "gained": 22,
    "since": "daily"
   },
@@ -2898,7 +2912,7 @@
    "repo": "harry7557558/spirula-studio",
    "description": "Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.",
    "language": "C++",
-   "stars": 2974,
+   "stars": 2975,
    "gained": 23,
    "since": "daily",
    "readmeInstall": [
@@ -2923,7 +2937,7 @@
    "repo": "MrNeRF/LichtFeld-Studio",
    "description": "Train, inspect, edit, automate, and export 3D Gaussian Splatting scenes from a single native application.",
    "language": "C++",
-   "stars": 4191,
+   "stars": 4192,
    "gained": 24,
    "since": "daily",
    "readmeInstall": [
@@ -2964,7 +2978,7 @@
    "repo": "react/react-native",
    "description": "A framework for building native applications using React",
    "language": "C++",
-   "stars": 127169,
+   "stars": 127170,
    "gained": 9,
    "since": "daily",
    "readmeInstall": [
@@ -3004,7 +3018,7 @@
    "repo": "jrouwe/JoltPhysics",
    "description": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
    "language": "C++",
-   "stars": 13310,
+   "stars": 13315,
    "gained": 247,
    "since": "weekly",
    "readmeVideos": [
@@ -3019,7 +3033,7 @@
    "repo": "Niko1221/Strata",
    "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
    "language": "C++",
-   "stars": 66318,
+   "stars": 66361,
    "gained": 5480,
    "since": "weekly",
    "readmeInstall": [
@@ -3076,7 +3090,7 @@
    "repo": "hrydgard/ppsspp",
    "description": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
    "language": "C++",
-   "stars": 15328,
+   "stars": 15332,
    "gained": 163,
    "since": "weekly",
    "readmeInstall": [
@@ -3090,7 +3104,7 @@
    "repo": "ClickHouse/ClickHouse",
    "description": "ClickHouse® is a real-time analytics database management system",
    "language": "C++",
-   "stars": 51610,
+   "stars": 51613,
    "gained": 199,
    "since": "weekly",
    "readmeVideos": [
@@ -3120,7 +3134,7 @@
    "repo": "incoai/splash",
    "description": "A local inference engine for Apple silicon, built around the model.",
    "language": "C++",
-   "stars": 4495,
+   "stars": 4499,
    "gained": 489,
    "since": "weekly",
    "readmeInstall": [
@@ -3134,7 +3148,7 @@
    "repo": "qbittorrent/qBittorrent",
    "description": "qBittorrent BitTorrent client",
    "language": "C++",
-   "stars": 42867,
+   "stars": 42868,
    "gained": 492,
    "since": "weekly",
    "readmeInstall": [
@@ -3146,7 +3160,7 @@
    "repo": "recastnavigation/recastnavigation",
    "description": "Industry-standard navigation-mesh toolset for games",
    "language": "C++",
-   "stars": 8830,
+   "stars": 8833,
    "gained": 169,
    "since": "weekly"
   },
@@ -3154,7 +3168,7 @@
    "repo": "imputnet/helium",
    "description": "Private, fast, and honest web browser",
    "language": "C++",
-   "stars": 24036,
+   "stars": 24044,
    "gained": 377,
    "since": "weekly",
    "readmeInstall": [
@@ -3168,7 +3182,7 @@
    "repo": "unitycatalog/unitycatalog",
    "description": "Open, Multi-modal Catalog for Data & AI",
    "language": "Java",
-   "stars": 4209,
+   "stars": 4219,
    "gained": 383,
    "since": "daily",
    "readmeInstall": [
@@ -3180,7 +3194,7 @@
    "repo": "hxreborn/morphe-patches",
    "description": "🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED themes, ad removal and premium unlocks for 200+ apps with Morphe.",
    "language": "Java",
-   "stars": 790,
+   "stars": 791,
    "gained": 59,
    "since": "daily",
    "readmeInstall": [
@@ -3193,7 +3207,7 @@
    "repo": "aleixrodriala/newtube",
    "description": "SmartTube for phones, unofficial: an open-source YouTube client for Android. Background play, PiP, SponsorBlock, DeArrow, save for offline, code sign-in.",
    "language": "Java",
-   "stars": 1261,
+   "stars": 1262,
    "gained": 11,
    "since": "daily",
    "readmeInstall": [
@@ -3207,7 +3221,7 @@
    "repo": "keycloak/keycloak",
    "description": "Open Source Identity and Access Management For Modern Applications and Services",
    "language": "Java",
-   "stars": 38457,
+   "stars": 38458,
    "gained": 14,
    "since": "daily",
    "readmeInstall": [
@@ -3219,7 +3233,7 @@
    "repo": "spring-projects/spring-boot",
    "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
    "language": "Java",
-   "stars": 82014,
+   "stars": 82016,
    "gained": 20,
    "since": "daily"
   },
@@ -3235,7 +3249,7 @@
    "repo": "halo-dev/halo",
    "description": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
    "language": "Java",
-   "stars": 40748,
+   "stars": 40751,
    "gained": 20,
    "since": "daily",
    "readmeInstall": [
@@ -3288,7 +3302,7 @@
    "repo": "tlaplus/tlaplus",
    "description": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
    "language": "Java",
-   "stars": 3459,
+   "stars": 3461,
    "gained": 23,
    "since": "daily",
    "readmeInstall": [
@@ -3301,7 +3315,7 @@
    "repo": "google/adk-java",
    "description": "An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
    "language": "Java",
-   "stars": 1813,
+   "stars": 1814,
    "gained": 0,
    "since": "daily"
   },
@@ -3309,7 +3323,7 @@
    "repo": "DependencyTrack/dependency-track",
    "description": "Dependency-Track is an intelligent Component Analysis platform that allows organizations to identify and reduce risk in the software supply chain.",
    "language": "Java",
-   "stars": 4639,
+   "stars": 4640,
    "gained": 3,
    "since": "daily",
    "readmeInstall": [
@@ -3320,7 +3334,7 @@
    "repo": "HMCL-dev/HMCL",
    "description": "A Minecraft Launcher which is multi-functional, cross-platform and popular",
    "language": "Java",
-   "stars": 11250,
+   "stars": 11249,
    "gained": 14,
    "since": "daily"
   },
@@ -3340,7 +3354,7 @@
    "repo": "cryptomator/cryptomator",
    "description": "Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud storage, ensuring privacy and control over your data.",
    "language": "Java",
-   "stars": 16729,
+   "stars": 16732,
    "gained": 16,
    "since": "daily",
    "readmeInstall": [
@@ -3362,7 +3376,7 @@
    "repo": "microg/GmsCore",
    "description": "Free implementation of Play Services",
    "language": "Java",
-   "stars": 15809,
+   "stars": 15810,
    "gained": 125,
    "since": "weekly",
    "readmeInstall": [
@@ -3374,7 +3388,7 @@
    "repo": "zalexdev/strykerapp",
    "description": "Magic tool for pentest from your android device!",
    "language": "Java",
-   "stars": 2477,
+   "stars": 2478,
    "gained": 185,
    "since": "weekly",
    "readmeInstall": [
@@ -3385,7 +3399,7 @@
    "repo": "termux/termux-app",
    "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
    "language": "Java",
-   "stars": 67434,
+   "stars": 67437,
    "gained": 601,
    "since": "weekly",
    "readmeInstall": [
@@ -3399,7 +3413,7 @@
    "repo": "PaperMC/Paper",
    "description": "The most widely used, high performance Minecraft server that aims to fix gameplay and mechanics inconsistencies",
    "language": "Java",
-   "stars": 12907,
+   "stars": 12908,
    "gained": 39,
    "since": "weekly",
    "readmeInstall": [
@@ -3424,7 +3438,7 @@
    "repo": "iluwatar/java-design-patterns",
    "description": "Design patterns implemented in Java",
    "language": "Java",
-   "stars": 94983,
+   "stars": 94984,
    "gained": 100,
    "since": "weekly"
   },
@@ -3446,7 +3460,7 @@
    "repo": "ghorbelhamdi/buddy-android",
    "description": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI) or Grok use your phone for you — read the screen, tap, type. Runs on your own plan, open source, no root, no adb, no PC.",
    "language": "Java",
-   "stars": 566,
+   "stars": 568,
    "gained": 117,
    "since": "weekly",
    "readmeInstall": [
@@ -3479,7 +3493,7 @@
    "repo": "TeamNewPipe/NewPipe",
    "description": "A libre lightweight streaming front-end for Android.",
    "language": "Java",
-   "stars": 41500,
+   "stars": 41504,
    "gained": 172,
    "since": "weekly"
   },
@@ -3487,7 +3501,7 @@
    "repo": "TheAlgorithms/Java",
    "description": "All Algorithms implemented in Java",
    "language": "Java",
-   "stars": 67598,
+   "stars": 67600,
    "gained": 117,
    "since": "weekly"
   },
@@ -3524,7 +3538,7 @@
    "repo": "walidboulanouar/freefall",
    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
    "language": "Python",
-   "stars": 33468,
+   "stars": 33662,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3538,7 +3552,7 @@
    "repo": "anthropics/rattle",
    "description": "",
    "language": "Rust",
-   "stars": 19808,
+   "stars": 20541,
    "gained": 0,
    "since": "new"
   },
@@ -3546,7 +3560,7 @@
    "repo": "saadkamal/opensky",
    "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
    "language": "JavaScript",
-   "stars": 6134,
+   "stars": 6164,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3560,7 +3574,7 @@
    "repo": "jonathanmuller/NoModem",
    "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
    "language": "C",
-   "stars": 4936,
+   "stars": 5228,
    "gained": 0,
    "since": "new"
   },
@@ -3568,7 +3582,7 @@
    "repo": "azakhary/humanoit",
    "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
    "language": "JavaScript",
-   "stars": 3972,
+   "stars": 4061,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3581,7 +3595,7 @@
    "repo": "lymvista/DeskDive",
    "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
    "language": "Rust",
-   "stars": 3918,
+   "stars": 3973,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3595,7 +3609,7 @@
    "repo": "anomalyco/blood",
    "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
    "language": "",
-   "stars": 2558,
+   "stars": 2572,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3609,7 +3623,7 @@
    "repo": "SirilLM/siri-llm",
    "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
    "language": "JavaScript",
-   "stars": 2235,
+   "stars": 2238,
    "gained": 0,
    "since": "new"
   },
@@ -3617,7 +3631,7 @@
    "repo": "nexu-io/opentv",
    "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
    "language": "TypeScript",
-   "stars": 1609,
+   "stars": 1615,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3648,10 +3662,22 @@
    ]
   },
   {
+   "repo": "the-shop/mitnc",
+   "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "language": "",
+   "stars": 1349,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "Copy [`LICENSE`](LICENSE) into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing `L",
+    "curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o \"$tmp\" && \\"
+   ]
+  },
+  {
    "repo": "51bodila/101-percent-of-astra-6.3",
    "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
    "language": "PowerShell",
-   "stars": 1255,
+   "stars": 1265,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3663,7 +3689,7 @@
    "repo": "cayden970207/nb3-pixel-character-craft",
    "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
    "language": "Python",
-   "stars": 1245,
+   "stars": 1248,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3677,15 +3703,29 @@
    "repo": "zhenbai123/GPT-code-video-skills",
    "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
    "language": "Python",
-   "stars": 1166,
+   "stars": 1168,
    "gained": 0,
    "since": "new"
+  },
+  {
+   "repo": "Bndrwe/bob",
+   "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+   "language": "Python",
+   "stars": 1130,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "**[Download the latest release](https://github.com/bndrwe/bob/releases/latest)** or [install in one",
+    "curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh",
+    "To download the binary by hand, take it from the",
+    "[latest release](https://github.com/bndrwe/bob/releases/latest). Each new binary on `main` is"
+   ]
   },
   {
    "repo": "yushu-ing/MacOverseas",
    "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
    "language": "Swift",
-   "stars": 1103,
+   "stars": 1108,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3696,17 +3736,30 @@
    ]
   },
   {
-   "repo": "heartchameleonneedle/Lossless-Scaling-2026",
-   "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-   "language": "HTML",
-   "stars": 1007,
+   "repo": "web-casa/divemakeup",
+   "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+   "language": "Go",
+   "stars": 1021,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
-    "# Download Lossless Scaling Desktop App",
-    "# [Download the latest version](https://&#0103;&#105;&#X74;&#0100;&#x6f;&#X77;n&#0108;o&#097;d.&#108;i&#0118;&#x65;/&#x4c;&#111;&#x73;&#x73;&#X6C;e&#X73;s-&#x53",
-    "* Download the zip archive, extract the folder, and run the file named `setup` to start the program",
-    "Using the program means unpacking the zip and running the file named `setup`, while a later build is another archive downloaded and started the same way."
+    "Downloads ·",
+    "| **4-Step Cinematic Onboarding & 1+3 AI Setup** | **`720×596` Deep-Dive Gauge** linear 4-stage onboarding: `Welcome` (simulated preview & 3s offline Sandbox CT",
+    "| **10-Platform Key Registry & CLI Bridges (`!mas && !msstore`)** | Unified transactional **10-platform API key registry** (`Bailian/DashScope`, `Google Gemini`",
+    "`v0.6.0` launched the **Desktop Skills Ecosystem** at **[`dive.makeup/skills`](https://dive.makeup/skills)** — **13 official Apache-2.0, read-only (`guide_only`"
+   ]
+  },
+  {
+   "repo": "TiElixir/blender-anything",
+   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+   "language": "Python",
+   "stars": 1008,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "You need [Blender 5](https://www.blender.org/download/), [ffmpeg](https://ffmpeg.org/download.html) and Python 3.10 or newer.",
+    "/plugin marketplace add TiElixir/blender-anything",
+    "/plugin install blender-anything@blender-anything"
    ]
   },
   {
@@ -3723,33 +3776,6 @@
    ]
   },
   {
-   "repo": "TiElixir/blender-anything",
-   "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "language": "Python",
-   "stars": 1002,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "You need [Blender 5](https://www.blender.org/download/), [ffmpeg](https://ffmpeg.org/download.html) and Python 3.10 or newer.",
-    "/plugin marketplace add TiElixir/blender-anything",
-    "/plugin install blender-anything@blender-anything"
-   ]
-  },
-  {
-   "repo": "web-casa/divemakeup",
-   "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-   "language": "Go",
-   "stars": 1001,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "Downloads ·",
-    "`v0.6.0` launches the **Desktop Skills Ecosystem** at **[`dive.makeup/skills`](https://dive.makeup/skills)** — **13 official Apache-2.0, read-only (`guide_only`",
-    "| **Channel-Isolated Store Packaging** | Cleanly separated store build tags: **`-tags=mygo_appstore,mas`** (Mac App Store with **0-SPI gate**) and **`-tags=msst",
-    "| **5-Backend Local Engine: AMD Lemonade & Apple oMLX (`v0.5.3`)** | Unified **`Built-in | Ollama | LM Studio | Lemonade (:13305, auto /v1 -> /api/v1) | oMLX (:"
-   ]
-  },
-  {
    "repo": "IA-pour-adultes/ai-best-video-tool",
    "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
    "language": "",
@@ -3758,17 +3784,17 @@
    "since": "new"
   },
   {
-   "repo": "Bndrwe/bob",
-   "description": "3D modeling, lighting and path-tracing engine built for AI agents. One 1.02 MB file. Up to 497x faster than Blender.",
+   "repo": "emberian/swarmholler",
+   "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
    "language": "Python",
-   "stars": 976,
+   "stars": 963,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
-    "**[Download the latest release](https://github.com/bndrwe/bob/releases/latest)** or [install in one",
-    "curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh",
-    "To download the binary by hand, take it from the",
-    "[latest release](https://github.com/bndrwe/bob/releases/latest). Every new build on `main` is"
+    "That asks OpenAlex where to find the [corner.py paper](https://doi.org/10.21105/joss.00024) and saves a PDF in `downloads/`.",
+    "To try offline search, build the starter catalog. Our first build put 11.86 million records in a 1.71 GiB SQLite file. Allow about 11 GiB free during the build,",
+    ".venv/bin/python -m pip install duckdb==2.0.1",
+    "## Why does a 200 kB paper need a 639 MB download?"
    ]
   },
   {
@@ -3788,7 +3814,7 @@
    "repo": "xzx34/PaperDraw",
    "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
    "language": "Python",
-   "stars": 948,
+   "stars": 953,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3799,7 +3825,7 @@
    "repo": "lovisdotio/cloud-lab",
    "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
    "language": "JavaScript",
-   "stars": 933,
+   "stars": 934,
    "gained": 0,
    "since": "new"
   },
@@ -3833,7 +3859,7 @@
    "repo": "vanwayplus/open_solved_jepa",
    "description": "Open 'Solved JEPA'",
    "language": "Python",
-   "stars": 867,
+   "stars": 868,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3844,7 +3870,7 @@
    "repo": "huizhi-ai/AI-IAM",
    "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
    "language": "Java",
-   "stars": 820,
+   "stars": 822,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3852,24 +3878,10 @@
    ]
   },
   {
-   "repo": "emberian/swarmholler",
-   "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-   "language": "Python",
-   "stars": 798,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "That asks OpenAlex where to find the [corner.py paper](https://doi.org/10.21105/joss.00024) and saves a PDF in `downloads/`.",
-    "To try offline search, build the starter catalog. Our first build put 11.86 million records in a 1.71 GiB SQLite file. Allow about 11 GiB free during the build,",
-    ".venv/bin/python -m pip install duckdb==2.0.1",
-    "## Why does a 200 kB paper need a 639 MB download?"
-   ]
-  },
-  {
    "repo": "naklecha/caramel-2",
    "description": "Caramel-2, a voice model that runs on your MacBook",
    "language": "Python",
-   "stars": 782,
+   "stars": 786,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3880,22 +3892,10 @@
    ]
   },
   {
-   "repo": "the-shop/mitnc",
-   "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-   "language": "",
-   "stars": 781,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "Copy [`LICENSE`](LICENSE) into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing `L",
-    "curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o \"$tmp\" && \\"
-   ]
-  },
-  {
    "repo": "flowith-ai/awesome-gpt-6.3-astra",
    "description": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
    "language": "JavaScript",
-   "stars": 775,
+   "stars": 777,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3913,7 +3913,7 @@
    "repo": "IdentityCop/car-negotiation-skill",
    "description": "",
    "language": "",
-   "stars": 773,
+   "stars": 777,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3932,7 +3932,7 @@
    "repo": "ds-kimi/keytremor",
    "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
    "language": "Python",
-   "stars": 752,
+   "stars": 753,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3968,7 +3968,7 @@
    "repo": "jd-opensource/AnyDive",
    "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
    "language": "Python",
-   "stars": 652,
+   "stars": 653,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3982,7 +3982,7 @@
    "repo": "rustyardorg/rustyard",
    "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
    "language": "Rust",
-   "stars": 611,
+   "stars": 640,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -3996,7 +3996,7 @@
    "repo": "fundotinc/joyride",
    "description": "Skydive foreground prototype for stock Android",
    "language": "Kotlin",
-   "stars": 600,
+   "stars": 611,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4008,7 +4008,7 @@
    "repo": "facebookincubator/origami-oss",
    "description": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
    "language": "Objective-C++",
-   "stars": 599,
+   "stars": 602,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4054,7 +4054,7 @@
    "since": "new",
    "readmeInstall": [
     "Download &nbsp;·&nbsp;",
-    "**Status: v0.3.18.** iCode Dive is a realtime-only computer-use harness: one realtime model (Qwen-Omni-Realtime or Gemini Live) handles microphone audio, spoken",
+    "**Status: v0.3.19.** iCode Dive is a realtime-only computer-use harness: one realtime model (Qwen-Omni-Realtime or Gemini Live) handles microphone audio, spoken",
     "- **Auto update** — packaged builds check GitHub Releases in the background every 6 hours and offer **Download update** / **Restart & install** in **Settings → ",
     "Download the latest release for Windows, Linux or macOS from GitHub Releases. The `release.yml` workflow builds Windows NSIS, Linux AppImage and macOS DMG (x64/"
    ]
@@ -4063,7 +4063,7 @@
    "repo": "voyager-so/physika",
    "description": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake",
    "language": "Python",
-   "stars": 524,
+   "stars": 530,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4091,7 +4091,7 @@
    "repo": "DanielOu1208/stardive",
    "description": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
    "language": "Swift",
-   "stars": 517,
+   "stars": 521,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4102,24 +4102,10 @@
    ]
   },
   {
-   "repo": "os6/nocamera",
-   "description": "read the color of anything you hold to your macbook's screen, with the camera off",
-   "language": "Swift",
-   "stars": 513,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "curl -fsSL a90.com/nocamera | sh",
-    "Downloads the latest release to a temporary folder, runs it, and deletes the folder when you quit. It installs",
-    "curl -fsSL a90.com/nocamera",
-    "Or download the ZIP from GitHub, unzip it, and run `sh nocamera.sh` in that folder. Run this way, it builds the"
-   ]
-  },
-  {
    "repo": "RitOnchain/awesome-free-fable",
    "description": "Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step setup for llama.cpp, VS Code and OpenCode. No API key.",
    "language": "Python",
-   "stars": 512,
+   "stars": 515,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4127,6 +4113,20 @@
     "- ✈️ **Works offline** once downloaded",
     "bash scripts/download.sh Q4_K_M q8 # model + engram table into ./models",
     "On Windows, use `.\\scripts\\download.ps1` and `.\\scripts\\start.ps1` with the same arguments. New to all this? Follow the steps below."
+   ]
+  },
+  {
+   "repo": "os6/nocamera",
+   "description": "read the color of anything you hold to your macbook's screen, with the camera off",
+   "language": "Swift",
+   "stars": 515,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "curl -fsSL a90.com/nocamera | sh",
+    "Downloads the latest release to a temporary folder, runs it, and deletes the folder when you quit. It installs",
+    "curl -fsSL a90.com/nocamera",
+    "Or download the ZIP from GitHub, unzip it, and run `sh nocamera.sh` in that folder. Run this way, it builds the"
    ]
   },
   {
@@ -4168,7 +4168,7 @@
    "repo": "teee000/Roll-JEPA",
    "description": "Roll-JEPA achieves 96.7% success across 40 jointly trained LIBERO tasks with a 20M-parameter policy trained in just 2 hours on a single RTX 5090.",
    "language": "Python",
-   "stars": 488,
+   "stars": 489,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4176,10 +4176,23 @@
    ]
   },
   {
+   "repo": "Dreamulworship/Lossless-Scaling-2026",
+   "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+   "language": "HTML",
+   "stars": 487,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "# Download Lossless Scaling Desktop App",
+    "Download Lossless Scaling latest version",
+    "A later build is published as a new archive you download the same way. Windows can repeat the unsigned-file warning for a file that was just downloaded. A later"
+   ]
+  },
+  {
    "repo": "felixpy/tailfin",
    "description": "A WebGPU flight simulator for the browser. Explore Earth, change the weather, and share your favorite flights.",
    "language": "TypeScript",
-   "stars": 480,
+   "stars": 483,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4203,10 +4216,24 @@
    ]
   },
   {
+   "repo": "EschatiaLabs/localdive",
+   "description": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npx localdive, Homebrew or Scoop.",
+   "language": "Python",
+   "stars": 471,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "npx localdive",
+    "npm install -g localdive",
+    "brew install eschatialabs/tap/localdive",
+    "Homebrew and Scoop install uv for you. The npm launcher needs uv or pipx on `PATH` and links to the uv installation page when both are missing."
+   ]
+  },
+  {
    "repo": "KhairallahA/awesome-free-ai",
    "description": "Curated factory of every free AI service: 142 verified free services, 94 free LLM APIs & 110 model endpoints that cost $0",
    "language": "Python",
-   "stars": 460,
+   "stars": 470,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4218,7 +4245,7 @@
    "repo": "tangerineturtle1/Faceship",
    "description": "",
    "language": "Rust",
-   "stars": 445,
+   "stars": 447,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4237,6 +4264,17 @@
    "since": "new"
   },
   {
+   "repo": "alesha-pro/weird-silicon",
+   "description": "Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads.",
+   "language": "Python",
+   "stars": 443,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "On Linux x86-64 with AVX2, also verify live `4-KiB` MMU page-table adapter switching in 2 seconds without downloading `Qwen3-8B`:"
+   ]
+  },
+  {
    "repo": "ampm801031-ux/ninebot-tft-miui-firmware",
    "description": "九号 TFT 仪表 2.5.15「米系」主题固件归档",
    "language": "Python",
@@ -4248,31 +4286,6 @@
     "> **⬇ 直接下载（Release）**：[`miosflasher_v1.6.1.apk`](https://github.com/ampm801031-ux/ninebot-tft-miui-firmware/releases/download/v1.6.1/miosflasher_v1.6.1.apk)",
     "> ｜ [Release 说明页](https://github.com/ampm801031-ux/ninebot-tft-miui-firmware/releases/tag/v1.6.1)",
     "1. **装软件**：安装 [`apk/miosflasher.apk`](apk/miosflasher.apk)（[Release 直链下载](https://github.com/ampm801031-ux/ninebot-tft-miui-firmware/releases/download/v1.6.1/mi"
-   ]
-  },
-  {
-   "repo": "EschatiaLabs/localdive",
-   "description": "The #1 fully local, free and open source alternative to OpenAI Skydive. Talk to your computer and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows and Linux. Install with npx localdive, Homebrew or Scoop.",
-   "language": "Python",
-   "stars": 441,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "npx localdive",
-    "npm install -g localdive",
-    "brew install eschatialabs/tap/localdive",
-    "Homebrew and Scoop install uv for you. The npm launcher needs uv or pipx on `PATH` and links to the uv installation page when both are missing."
-   ]
-  },
-  {
-   "repo": "alesha-pro/weird-silicon",
-   "description": "Weird-silicon AI experiments: neural nets inside H.264 decoders, Linux MMU page-table fine-tuning, 0-VRAM GPU SASS LOP3.LUT nets, GF(2) CRC32 code resurrection, and 7.4 kbps zero-client-AI talking heads.",
-   "language": "Python",
-   "stars": 431,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "On Linux x86-64 with AVX2, also verify live `4-KiB` MMU page-table adapter switching in 2 seconds without downloading `Qwen3-8B`:"
    ]
   },
   {
@@ -4290,7 +4303,7 @@
    "repo": "Valen-Team/open-skydive",
    "description": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
    "language": "JavaScript",
-   "stars": 419,
+   "stars": 423,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4315,18 +4328,10 @@
    ]
   },
   {
-   "repo": "joranemla/hotd0g-files",
-   "description": "A hotd0g file browser for iOS 15-27.",
-   "language": "Objective-C",
-   "stars": 410,
-   "gained": 0,
-   "since": "new"
-  },
-  {
    "repo": "challmy/Sharkode",
    "description": "用手机接手电脑上的 Codex 和 Cursor，查看进度、语音回复、远程操作。Control desktop AI coding sessions from your phone or tablet. Personal, non-commercial use only.",
    "language": "Swift",
-   "stars": 409,
+   "stars": 412,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4335,6 +4340,14 @@
     "go install \"golang.org/x/mobile/cmd/gobind@$mobile\"",
     "(cd Windows && GOOS=windows GOARCH=amd64 go build -o ../build/host.exe .)"
    ]
+  },
+  {
+   "repo": "joranemla/hotd0g-files",
+   "description": "A hotd0g file browser for iOS 15-27.",
+   "language": "Objective-C",
+   "stars": 410,
+   "gained": 0,
+   "since": "new"
   },
   {
    "repo": "ZSeven-W/craft-flow",
@@ -4394,318 +4407,22 @@
    ]
   },
   {
-   "repo": "wesbos/freshbos",
-   "description": "Self-hosted invoicing and accounting software for Freshbooks refugees ",
-   "language": "TypeScript",
-   "stars": 392,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "pnpm install",
-    "pnpm install"
-   ]
-  },
-  {
-   "repo": "Joshi-polina/arturia-efx-motions",
-   "description": "Arturia Efx Motions is a motion-based effects plugin for Windows DAWs. Includes multi-effects morphing, LFO-driven modulation and beat-synced rhythmic processing.",
+   "repo": "Web-lake/clo-enterprise-2026",
+   "description": "Clo Enterprise 2026 is an enterprise document management suite for Windows. Supports audit trails, role-based permissions and PDF export.",
    "language": "Rust",
-   "stars": 385,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "arkadyteam/tracktion-hyperion",
-   "description": "Tracktion Hyperion is a polyspectral synthesizer plugin for Windows DAWs. Includes spectral resynthesis, additive waveform editing and multi-layer modulation routing.",
-   "language": "Rust",
-   "stars": 385,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "High-old-link/clip-studio-tabmate",
-   "description": "For digital illustrators using pen displays, Clip Studio Tabmate is the Windows shortcut remote that maps brush, zoom, and undo controls to hardware buttons.",
-   "language": "Rust",
-   "stars": 382,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "bobbybell93/cyberlink-director-suite-365",
-   "description": "Cyberlink Director Suite 365 is an all-in-one video and photo editing suite for Windows. Includes PowerDirector, PhotoDirector, AudioDirector and ColorDirector with 360-degree editing, multi-cam and keyframe controls.",
-   "language": "Rust",
-   "stars": 382,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "Teamcode96/autodesk-docs",
-   "description": "Autodesk Docs; cloud document management for construction teams; drawing sets, version control and review workflows. Project and field teams on Windows desktop and web.",
-   "language": "Rust",
-   "stars": 382,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "SvetlanaZheng3950/foundry-colorway-2",
-   "description": "For designers building color systems, Foundry Colorway 2 is the app that generates accessible palettes and exports them to CSS, JSON, and design tokens.",
-   "language": "Rust",
-   "stars": 381,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "sarika-app/audio-imperia-nucleus-lite",
-   "description": "Audio Imperia Nucleus Lite; orchestral sample library for the Windows desktop; compact string, brass and woodwind sections, cinematic percussion and hybrid textures. Film and game composers.",
-   "language": "Rust",
-   "stars": 381,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "💻 Download for Windows 10/11",
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "shan-sanchez/eastwest-voices-of-soul",
-   "description": "Eastwest Voices Of Soul is a soul and gospel vocal sample library for music production on Windows. Includes lead vocal phrases, ad-lib and harmony multisamples, and word-building patches.",
-   "language": "Rust",
-   "stars": 381,
+   "stars": 395,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
     "## Recent releases",
-    "Before upgrading, back up `%APPDATA%\\Eastwest\\VoicesOfSoul` and note your current content folder path. Run the 2026.2 installer, point it at the existing conten"
+    "* Immutable audit trails recording every view, edit, download, and permission change with user and timestamp."
    ]
   },
   {
-   "repo": "firecommitsky9/cross-dj-pro",
-   "description": "Cross Dj Pro brings Mixvibes' DJ mixing software to the Windows desktop, built around dual decks, a beat-synced mixer, and live loop and cue controls for club and home sets.",
+   "repo": "Okihu71/tracktion-waveform-13-free",
+   "description": "Edits multitrack audio with recording, MIDI and mixing tools in the Windows desktop DAW Tracktion Waveform 13 Free.",
    "language": "Rust",
-   "stars": 381,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases",
-    "Cross DJ Pro is a product of Mixvibes. Windows is a trademark of Microsoft Corporation. Controller brand names and file format names mentioned here belong to th"
-   ]
-  },
-  {
-   "repo": "Vladimirowens349/loom-enterprise",
-   "description": "Loom Enterprise is a screen recording and async video tool for Windows teams. Supports instant capture, viewer analytics and threaded video replies.",
-   "language": "Rust",
-   "stars": 381,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "RadhaHu/magix-samplitude-pro-x8-suite",
-   "description": "Magix Samplitude Pro X8 Suite; hybrid audio production DAW for the Windows desktop; object-based editing, analog modeling suite and spatial audio mixing, mastering and multitrack recording.",
-   "language": "Rust",
-   "stars": 381,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "Laur403/ujam-virtual-bassist-rowdy-2",
-   "description": "Plays fingerstyle and pick bass lines driven by MIDI patterns in the Windows plugin Ujam Virtual Bassist Rowdy 2.",
-   "language": "Rust",
-   "stars": 381,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "qford1991/reason-studios-friktion",
-   "description": "Reason Studios Friktion models bowed string physical behavior for Windows composers, with per-string excitation control and a resonance body editor for realistic string ensemble tones.",
-   "language": "Rust",
-   "stars": 381,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases",
-    "Reason Studios and Friktion are trademarks of Reason Studios AB. This page documents Windows builds and is not affiliated with or endorsed by Reason Studios AB."
-   ]
-  },
-  {
-   "repo": "Hill-rain8674/pixel-fx-designer",
-   "description": "Pixel Fx Designer; node-based pixel shader editor for the Windows desktop; live shader previews, layered effect graphs and exportable sprite frames. Game artists and indie developers.",
-   "language": "Rust",
-   "stars": 381,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases",
-    "Version 2026.3 opens the .pfxgraph format from 2025.x releases, but graphs saved with the new layer groups are written in format v6, which older builds refuse t"
-   ]
-  },
-  {
-   "repo": "wojcikhao41/keyshot-enterprise-2024",
-   "description": "For product designers and rendering artists, Keyshot Enterprise 2024 is the Windows app that renders CAD models into photorealistic images and animations.",
-   "language": "Rust",
-   "stars": 381,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "aminaferreira/nemetschek-allplan-2026",
-   "description": "Nemetschek Allplan 2026 is BIM design software that lets architects model buildings and produce coordinated drawings for construction.",
-   "language": "Rust",
-   "stars": 381,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "olga-alekseev/output-analog-strings",
-   "description": "Output Analog Strings is a virtual instrument for Kontakt that layers analog string recordings with synth oscillators and modulation for cinematic pads and leads.",
-   "language": "Rust",
-   "stars": 381,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases",
-    "Version 2026.3 drops the 32-bit standalone host and moves user settings from the old ProgramData folder to the per-user AppData location. Patches saved as .oasb"
-   ]
-  },
-  {
-   "repo": "ifeanyiward/on1-sky-swap-ai",
-   "description": "Replaces skies in photos and relights the foreground to match using AI segmentation in the Windows app On1 Sky Swap Ai.",
-   "language": "Rust",
-   "stars": 380,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "Saurabhdesign6/ardour-8",
-   "description": "Edits and mixes professional multitrack audio with flexible routing and plugin support in the Windows desktop DAW Ardour 8.",
-   "language": "Rust",
-   "stars": 380,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "* Updated the bundled LV2 and VST3 build toolchains to the current stable releases, with smaller plugin cache files.",
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
-   "description": "Spitfire Audio BBC Symphony Orchestra Pro; orchestral sample library for Windows music production; full symphonic sections, articulations and mic positions, multi-mic mixing presets. Composers and film scoring teams.",
-   "language": "Rust",
-   "stars": 380,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "⬇️ Download and Install",
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "Butlergerald04/eastwest-ministry-of-rock-2",
-   "description": "For film and game composers, Eastwest Ministry Of Rock 2 is the Windows virtual instrument library that provides multitrack rock guitar, bass, and drum kits for scoring sessions.",
-   "language": "Rust",
-   "stars": 380,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "SyncDeploySea/toontrack-rock-foundry-sdx",
-   "description": "Toontrack Rock Foundry Sdx; drum sample expansion for the Windows desktop; raw room kits, processed shell layers and mixer presets. Rock and metal producers.",
-   "language": "Rust",
-   "stars": 380,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "zainabnguyen/e-on-vue-xstream",
-   "description": "E On Vue Xstream from E-on Software is a landscape generation suite for Windows artists, with procedural terrain modeling and atmospheric rendering for environmental scenes.",
-   "language": "Rust",
-   "stars": 380,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases",
-    "The 2026 releases change how scene files are stored: `.vue` files now embed plant ecosystem data and atmosphere layers rather than referencing external librarie"
-   ]
-  },
-  {
-   "repo": "Labrainflux/epic-games-realitycapture",
-   "description": "Epic Games RealityCapture is a photogrammetry and 3D reconstruction tool for Windows. Supports aerial drone image processing, laser scan registration and textured mesh export.",
-   "language": "Rust",
-   "stars": 380,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "Peoliveira5720/arturia-v-collection-11",
-   "description": "Arturia V Collection 11 is a suite of virtual analog synthesizer and keyboard emulations that lets producers play classic instrument sounds inside their DAW.",
-   "language": "Rust",
-   "stars": 380,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases",
-    "* Manage downloads, updates, and offline license activation through Arturia Software Center."
-   ]
-  },
-  {
-   "repo": "mergesun2005/arturia-efx-fragments",
-   "description": "For sound designers and electronic musicians, Arturia Efx Fragments is the granular effect plugin that reshapes samples into evolving textures and rhythmic grains.",
-   "language": "Rust",
-   "stars": 380,
-   "gained": 0,
-   "since": "new",
-   "readmeInstall": [
-    "## Recent releases"
-   ]
-  },
-  {
-   "repo": "Tingsokolov/unity-muse",
-   "description": "Unity Muse is an AI assistant for Unity that generates textures, animations, and code from text prompts inside the editor.",
-   "language": "Rust",
-   "stars": 380,
+   "stars": 394,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
@@ -4716,13 +4433,311 @@
    "repo": "Limaramon/reason-studios-reason",
    "description": "Reason is a modular DAW for Windows that lets producers build virtual racks of instruments and effects and route them into a mix.",
    "language": "Rust",
-   "stars": 380,
+   "stars": 394,
    "gained": 0,
    "since": "new",
    "readmeInstall": [
     "## Recent releases",
     "Songs saved in earlier 15.x releases open in 2026.x with their mixer, device and automation data intact. The main visible change is that the ReWire bridge has b",
     "Before upgrading, copy the `Reason` folder under `Documents` to a separate drive so your songs and patches have a known backup. Run the 2026.2 installer from th"
+   ]
+  },
+  {
+   "repo": "qford1991/reason-studios-friktion",
+   "description": "Reason Studios Friktion models bowed string physical behavior for Windows composers, with per-string excitation control and a resonance body editor for realistic string ensemble tones.",
+   "language": "Rust",
+   "stars": 393,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases",
+    "Reason Studios and Friktion are trademarks of Reason Studios AB. This page documents Windows builds and is not affiliated with or endorsed by Reason Studios AB."
+   ]
+  },
+  {
+   "repo": "wesbos/freshbos",
+   "description": "Self-hosted invoicing and accounting software for Freshbooks refugees ",
+   "language": "TypeScript",
+   "stars": 393,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "pnpm install",
+    "pnpm install"
+   ]
+  },
+  {
+   "repo": "firecommitsky9/cross-dj-pro",
+   "description": "Cross Dj Pro brings Mixvibes' DJ mixing software to the Windows desktop, built around dual decks, a beat-synced mixer, and live loop and cue controls for club and home sets.",
+   "language": "Rust",
+   "stars": 392,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases",
+    "Cross DJ Pro is a product of Mixvibes. Windows is a trademark of Microsoft Corporation. Controller brand names and file format names mentioned here belong to th"
+   ]
+  },
+  {
+   "repo": "RadhaHu/magix-samplitude-pro-x8-suite",
+   "description": "Magix Samplitude Pro X8 Suite; hybrid audio production DAW for the Windows desktop; object-based editing, analog modeling suite and spatial audio mixing, mastering and multitrack recording.",
+   "language": "Rust",
+   "stars": 392,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "Daniel-dutta/topaz-jpeg-to-raw-ai",
+   "description": "Topaz Jpeg To Raw Ai is an image converter that turns JPEG photos into RAW files for editing on Windows.",
+   "language": "Rust",
+   "stars": 392,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "arkadyteam/tracktion-hyperion",
+   "description": "Tracktion Hyperion is a polyspectral synthesizer plugin for Windows DAWs. Includes spectral resynthesis, additive waveform editing and multi-layer modulation routing.",
+   "language": "Rust",
+   "stars": 392,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "blackdesign58/presonus-studio-one-7-artist",
+   "description": "For home studio producers, PreSonus Studio One 7 Artist is the Windows DAW that records, arranges, and mixes multitrack audio and MIDI projects.",
+   "language": "Rust",
+   "stars": 392,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "aminaferreira/nemetschek-allplan-2026",
+   "description": "Nemetschek Allplan 2026 is BIM design software that lets architects model buildings and produce coordinated drawings for construction.",
+   "language": "Rust",
+   "stars": 392,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "Dutta-yogesh/movavi-video-converter-2025-premium",
+   "description": "Movavi Video Converter 2025 Premium is a video conversion app for Windows. Supports 180+ input formats, batch conversion and lossless codec trimming.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "Danielapatel57/phase-one-capture-one-pro-25",
+   "description": "Phase One Capture One Pro 25 is a RAW photo editor and tethered capture tool for Windows. Supports tethered shooting, session-based workflow and color grading with layers.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases",
+    "Tether support covers the current Phase One IQ line plus the supported Canon, Nikon, Sony, Fujifilm, and Leica bodies listed in the camera support page. Newer b"
+   ]
+  },
+  {
+   "repo": "ksenia1993/beatsource-dj",
+   "description": "Beatsource DJ gives working DJs a streaming library and catalog browsing in one app, installed on Windows for track prep and live sets.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "sdkbranchteam/algoriddim-djay-pro-ai-windows",
+   "description": "Algoriddim djay Pro AI is a DJ mixing application for Windows. Includes neural mix stem separation, multi-deck mixing and beat-matched looping.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "📥 Download for Windows 10/11",
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "sameerpowell/ecamm-live-windows",
+   "description": "Ecamm Live for Windows is live streaming software that lets you produce and broadcast shows with webcams, screen capture, and audio directly from your desktop.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "🚀 Download and Install",
+    "## Recent releases",
+    "Guest links created in 2025 releases remain valid until their configured expiry. New invites created in 2026.3.1 can be set to expire after a fixed duration fro"
+   ]
+  },
+  {
+   "repo": "sdk-snow/spitfire-audio-bbc-symphony-orchestra-pro",
+   "description": "Spitfire Audio BBC Symphony Orchestra Pro; orchestral sample library for Windows music production; full symphonic sections, articulations and mic positions, multi-mic mixing presets. Composers and film scoring teams.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "⬇️ Download and Install",
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "High-old-link/clip-studio-tabmate",
+   "description": "For digital illustrators using pen displays, Clip Studio Tabmate is the Windows shortcut remote that maps brush, zoom, and undo controls to hardware buttons.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "SyncDeploySea/toontrack-rock-foundry-sdx",
+   "description": "Toontrack Rock Foundry Sdx; drum sample expansion for the Windows desktop; raw room kits, processed shell layers and mixer presets. Rock and metal producers.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "Laur403/ujam-virtual-bassist-rowdy-2",
+   "description": "Plays fingerstyle and pick bass lines driven by MIDI patterns in the Windows plugin Ujam Virtual Bassist Rowdy 2.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "Teamcode96/autodesk-docs",
+   "description": "Autodesk Docs; cloud document management for construction teams; drawing sets, version control and review workflows. Project and field teams on Windows desktop and web.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "WindLabs66/vienna-symphonic-library-vienna-instruments-pro",
+   "description": "Vienna Instruments Pro is a sample player and virtual instrument engine for Windows. Supports custom instrument matrix editing, real-time cell crossfading and multi-timbral patch management.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "Codjua59/vmix-hd",
+   "description": "Vmix HD is a live production and streaming suite for Windows, built for multi-camera switching with real-time video mixing and built-in recording.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "best-deep-sand-402/topaz-gigapixel-ai-7",
+   "description": "Topaz Gigapixel AI 7 is Topaz Labs' image upscaling software for Windows, rebuilding low-resolution photos at higher pixel counts with detail recovery and batch processing.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases",
+    "Version 7 replaces the per-image model dropdown with a unified model selector and moves the old Sharpen AI bridge out of the Filters menu, so sharpening now hap",
+    "Before upgrading, back up your version 6 presets by copying the contents of `%APPDATA%\\Topaz Labs LLC\\Gigapixel AI\\` to a separate folder. After installing vers",
+    "Topaz Gigapixel AI is a product of Topaz Labs LLC. Windows is a trademark of Microsoft Corporation. Model names, version numbers, and release dates listed here "
+   ]
+  },
+  {
+   "repo": "Bmorgan2006/motu-machfive-3",
+   "description": "Streams and shapes multi-gigabyte sample libraries with time-stretching and pitch tools in the Windows sampler Motu Machfive 3.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "songjerry1994/orchestral-tools-metropolis-ark-2",
+   "description": "Orchestral Tools Metropolis Ark 2 is a cinematic orchestra sample library for Windows composers. Includes low strings, brass ensembles and choir recordings for dark epic scoring.",
+   "language": "Rust",
+   "stars": 391,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases",
+    "Metropolis Ark 2 is a sample library from Orchestral Tools. Windows, VST and VST3 are trademarks of their respective owners. Sample content, patch names and lib"
+   ]
+  },
+  {
+   "repo": "fadiegorov1/tracktion-f-em",
+   "description": "Tracktion F Em is the company's FM synthesis instrument for Windows producers, combining operator-level control with a modulated feedback architecture for building metallic and percussive sounds.",
+   "language": "Rust",
+   "stars": 390,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "vega8965/foundry-ocula-5",
+   "description": "Runs GPU and CUDA workloads through containers and resource policies in the Windows deployment of Foundry Ocula 5.",
+   "language": "Rust",
+   "stars": 390,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
+   ]
+  },
+  {
+   "repo": "tc3lik/tracktion-biotek-3",
+   "description": "Tracktion Biotek 3 is a software synthesizer that combines sample playback with subtractive and FM synthesis for sound design.",
+   "language": "Rust",
+   "stars": 390,
+   "gained": 0,
+   "since": "new",
+   "readmeInstall": [
+    "## Recent releases"
    ]
   }
  ]
