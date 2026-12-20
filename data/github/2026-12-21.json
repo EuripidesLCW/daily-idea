@@ -1,0 +1,443 @@
+{
+ "date": "2026-12-21",
+ "generated": "2026-12-20T23:06:40.971Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "thedotmack/claude-mem",
+     "does": "幫 Claude Code、Codex 等 AI 寫程式工具記住每次做過的事，自動壓縮成筆記，下次開新對話時把相關內容帶回來，不用重講一次。",
+     "forWho": "常跟 AI 寫程式、受不了它每次都失憶的人",
+     "tryIt": "終端機輸入 npx claude-mem install，或在 Claude Code 用 /plugin marketplace add 加入。",
+     "warn": "匿名使用統計預設開啟，可用 npx claude-mem telemetry disable 關掉",
+     "language": "TypeScript",
+     "stars": 123601,
+     "gained": 146,
+     "since": "daily"
+    },
+    {
+     "repo": "cline/cline",
+     "does": "開源的 AI 寫程式代理，可以裝成 VS Code 擴充、命令列工具或 SDK，會自己讀檔、改檔、跑指令，每一步讓你確認。",
+     "forWho": "想在編輯器裡讓 AI 幫忙改程式的開發者",
+     "tryIt": "終端機輸入 npm i -g cline 使用命令列版；也可下載 macOS、Windows 版本。",
+     "warn": "需要自備 AI 模型的 API 金鑰，用量依供應商計費",
+     "language": "TypeScript",
+     "stars": 72263,
+     "gained": 27,
+     "since": "daily"
+    },
+    {
+     "repo": "1jehuang/jcode",
+     "does": "用 Rust 寫的 AI 寫程式代理執行環境，主打速度快、能同時跑多個代理分工處理大型開發工作。",
+     "forWho": "想同時開好幾個 AI 代理寫程式的進階開發者",
+     "tryIt": "終端機輸入 curl -fsSL https://jcode.sh/install | bash，之後可用 jcode update 更新。",
+     "warn": "需要自備 AI 模型帳號或 API 金鑰",
+     "language": "Rust",
+     "stars": 23033,
+     "gained": 180,
+     "since": "daily"
+    },
+    {
+     "repo": "mistralai/mistral-vibe",
+     "does": "Mistral 官方出的精簡命令列 AI 寫程式代理，在終端機裡用對話方式讀懂專案、修改程式。",
+     "forWho": "想試試 Claude Code 以外選擇的開發者",
+     "tryIt": "終端機輸入 curl -LsSf https://mistral.ai/vibe/install.sh | bash 安裝。",
+     "warn": "需要 Mistral 帳號或 API 金鑰",
+     "language": "Python",
+     "stars": 5684,
+     "gained": 8,
+     "since": "daily"
+    },
+    {
+     "repo": "zzet/gortex",
+     "does": "在本機建立程式碼關係圖，讓 Claude Code、Codex、Cursor 等代理一次查到函式、呼叫者與修改影響範圍，省下大量 token。",
+     "forWho": "專案很大、AI 代理常常讀太多檔案的人",
+     "tryIt": "終端機輸入 curl -fsSL https://get.gortex.dev | sh，建議先照 README 驗證下載檔。",
+     "language": "Go",
+     "stars": 2992,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "supermemoryai/supermemory",
+     "does": "給 AI 應用用的記憶引擎與 App，把對話和資料存起來、需要時快速找回，可以完全在自己電腦上跑。",
+     "forWho": "在做 AI 聊天或代理、需要長期記憶功能的開發者",
+     "tryIt": "終端機輸入 curl -fsSL https://supermemory.ai/install | bash；寫程式可用 npm install supermemory。",
+     "warn": "舊版 /v3、/v4 介面 2026 年 12 月 31 日停用，舊專案要遷移",
+     "language": "TypeScript",
+     "stars": 32268,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "google-gemini/gemini-api-cli",
+     "does": "Google 官方的實驗性命令列工具，直接在終端機呼叫 Gemini API 問問題、測試模型與參數。",
+     "forWho": "想在終端機快速試 Gemini 模型的開發者",
+     "tryIt": "終端機輸入 go install github.com/google-gemini/gemini-api-cli/cmd/gemini-api@latest。",
+     "warn": "還是實驗版，需要 Gemini API 金鑰",
+     "language": "Go",
+     "stars": 5520,
+     "gained": 129,
+     "since": "daily"
+    },
+    {
+     "repo": "web-casa/divemakeup",
+     "does": "約 30 MB 的開源桌面 AI 助理，可以即時語音對話，還能在螢幕上畫標註指引你操作，預設只讀不動你的電腦。",
+     "forWho": "想要會看螢幕、用語音教你操作電腦的 AI 助理的人",
+     "tryIt": "照 GitHub 頁面 README 的下載說明，只從官方 GitHub 下載。",
+     "warn": "需自備 AI 金鑰；README 提醒仿冒網域可能藏惡意程式",
+     "language": "Go",
+     "stars": 1180,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "livekit/agents",
+     "does": "打造即時語音 AI 代理的框架，串起語音辨識、大型語言模型和語音合成，做出能即時對話的客服或助理。",
+     "forWho": "想做會講話、能即時回應的語音 AI 的開發者",
+     "tryIt": "終端機輸入 pip install \"livekit-agents[openai,deepgram,cartesia]\"，再跑 README 的 basic_agent 範例。",
+     "warn": "範例需要 OpenAI、Deepgram 等服務的 API 金鑰",
+     "language": "Python",
+     "stars": 15890,
+     "gained": 85,
+     "since": "daily"
+    },
+    {
+     "repo": "apple-aiml-research/ml-flito",
+     "does": "Apple 研究團隊公開的圖片轉 3D 模型，一張照片就能快速生成 3D 物件，可在 Mac 或顯示卡上跑。",
+     "forWho": "對 AI 生成 3D 有興趣的研究者與創作者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明下載模型權重；在 Mac 上需先執行 xcodebuild -downloadComponent MetalToolchain。",
+     "warn": "研究用程式，需要效能好的 Apple Silicon Mac 或獨立顯示卡",
+     "language": "Python",
+     "stars": 401,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "NousResearch/hermes-agent-self-evolution",
+     "does": "讓 AI 代理自我改進的研究工具組，自動演化技能、工具說明和提示詞，再用保留題目檢查有沒有真的變好。",
+     "forWho": "在研究 AI 代理怎麼自我優化的人",
+     "tryIt": "下載原始碼後在資料夾裡輸入 python -m pip install -e \".[dev]\"。",
+     "warn": "研究工具，主要搭配 Hermes Agent 使用",
+     "language": "Python",
+     "stars": 6026,
+     "gained": 135,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "oven-sh/bun",
+     "does": "一個執行檔就包含 JavaScript 執行環境、打包、測試和套件管理，速度很快，大部分 Node.js 專案可以直接換用。",
+     "forWho": "寫 JavaScript 或 TypeScript、想讓工具跑更快的人",
+     "tryIt": "終端機輸入 curl -fsSL https://bun.com/install | bash，或 npm install -g bun、brew install bun。",
+     "language": "Rust",
+     "stars": 97468,
+     "gained": 56,
+     "since": "daily"
+    },
+    {
+     "repo": "pytest-dev/pytest",
+     "does": "Python 最常用的測試框架，幾行就能寫出小測試，也撐得起大型專案的完整測試。",
+     "forWho": "寫 Python、想開始幫程式加測試的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "Python",
+     "stars": 14955,
+     "gained": 23,
+     "since": "daily"
+    },
+    {
+     "repo": "gohugoio/hugo",
+     "does": "超快的靜態網站產生器，用 Markdown 寫文章就能做出部落格、文件站或作品集，幾秒內產生整個網站。",
+     "forWho": "想自己架部落格或文件網站的人",
+     "tryIt": "到 GitHub Releases 下載預先編好的執行檔，或用 go install github.com/gohugoio/hugo@latest。",
+     "language": "Go",
+     "stars": 90789,
+     "gained": 11,
+     "since": "daily"
+    },
+    {
+     "repo": "dagucloud/dagu",
+     "does": "可自架的排程與流程工具，用 YAML 把腳本、SSH 指令、容器串成工作流程，一個執行檔、不需資料庫，可取代 cron。",
+     "forWho": "有一堆定時腳本要管、覺得 Airflow 太重的人",
+     "tryIt": "終端機輸入 brew install dagu；Windows 到 GitHub Releases 下載 dagu-windows-amd64-setup.exe。",
+     "language": "Go",
+     "stars": 4875,
+     "gained": 8,
+     "since": "daily"
+    },
+    {
+     "repo": "assistant-ui/assistant-ui",
+     "does": "用 React 做 AI 聊天介面的元件庫，打字串流、訊息列表、工具呼叫畫面都幫你做好。",
+     "forWho": "想在網站裡加 AI 聊天視窗的前端工程師",
+     "tryIt": "新專案輸入 npx assistant-ui@latest create；既有專案輸入 npx assistant-ui@latest init。",
+     "language": "TypeScript",
+     "stars": 13703,
+     "gained": 4,
+     "since": "daily",
+     "demo": "ZW56UHlqTCQ"
+    },
+    {
+     "repo": "rough-stuff/rough",
+     "does": "小巧的 JavaScript 繪圖函式庫，畫出來的線條、圖形像手繪草稿，適合做有溫度的圖表與插圖。",
+     "forWho": "想讓網頁圖形看起來像手繪的前端開發者",
+     "tryIt": "終端機輸入 npm install --save roughjs。",
+     "language": "HTML",
+     "stars": 21653,
+     "gained": 10,
+     "since": "daily"
+    },
+    {
+     "repo": "tlaplus/tlaplus",
+     "does": "TLA+ 規格語言的模型檢查器與編輯器，先把系統設計寫成規格，自動找出並行或分散式設計的漏洞。",
+     "forWho": "在設計分散式系統、怕有隱藏競態問題的工程師",
+     "tryIt": "到 GitHub Releases 下載 TLA+ Toolbox，或下載 tla2tools.jar 在命令列使用。",
+     "warn": "需要先學 TLA+ 規格寫法，入門門檻較高",
+     "language": "Java",
+     "stars": 3475,
+     "gained": 15,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "shadijhade/glint",
+     "does": "Windows 的快速檔案總管，開資料夾幾乎瞬間、顯示每個資料夾大小、全磁碟即時搜尋，還有雙窗格和磁碟用量圖。",
+     "forWho": "覺得 Windows 檔案總管太慢的人",
+     "tryIt": "到 GitHub Releases 下載 Glint-setup.exe 安裝，不需要系統管理員權限；也可用 winget。",
+     "warn": "只支援 Windows",
+     "language": "Rust",
+     "stars": 390,
+     "gained": 73,
+     "since": "daily"
+    },
+    {
+     "repo": "DayuanJiang/PecoFence",
+     "does": "免費開源的桌面整理工具，把 Windows 桌面圖示收進半透明分區，可自動收納最近下載的檔案。",
+     "forWho": "桌面圖示亂成一團的 Windows 使用者",
+     "tryIt": "照 GitHub 頁面 README 的說明，可從 Microsoft Store 或下載免安裝 ZIP 版。",
+     "warn": "只支援 Windows 10 與 11",
+     "language": "Rust",
+     "stars": 1661,
+     "gained": 36,
+     "since": "daily"
+    },
+    {
+     "repo": "cristipufu/strata-files",
+     "does": "Mac 上用鍵盤就能飛快操作的檔案管理器，可取代 Finder，有即時搜尋、資料夾大小、雙窗格和壓縮檔瀏覽。",
+     "forWho": "覺得 Finder 不夠用的 Mac 使用者",
+     "tryIt": "終端機輸入 brew install strata-files。",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 688,
+     "gained": 84,
+     "since": "daily"
+    },
+    {
+     "repo": "TranslucentTB/TranslucentTB",
+     "does": "讓 Windows 工作列變透明或毛玻璃效果的小工具，佔用資源很少，桌面看起來更清爽。",
+     "forWho": "想美化 Windows 桌面的人",
+     "tryIt": "到 Microsoft Store 免費下載，或到 GitHub Releases 下載 TranslucentTB.appinstaller。",
+     "warn": "只支援 Windows",
+     "language": "C++",
+     "stars": 21244,
+     "gained": 15,
+     "since": "daily"
+    },
+    {
+     "repo": "strelov1/freehire",
+     "does": "免費開源的科技業職缺搜尋引擎，直接爬公司官網徵才頁，有網頁版、瀏覽器擴充和 API。",
+     "forWho": "在找軟體或科技業工作的人",
+     "tryIt": "照 GitHub 頁面 README 的說明使用網頁版或 CLI；想自架用 Docker Compose。",
+     "language": "Go",
+     "stars": 4073,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "aliumutidiz/frame-rust",
+     "does": "輕量的 Windows 動態桌布引擎，支援影片、網頁、Live2D 角色和 Wallpaper Engine 場景，吃的記憶體與顯示卡資源少。",
+     "forWho": "想要動態桌布又怕拖慢電腦的人",
+     "tryIt": "到 GitHub Releases 下載 frame-rust 的 msi 安裝檔或免安裝 zip，執行 frame-rust.exe。",
+     "warn": "新專案，只支援 Windows 10 與 11",
+     "language": "Rust",
+     "stars": 733,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "qier222/YesPlayMusic",
+     "does": "漂亮的開源桌面音樂播放器，支援 macOS、Windows、Linux，可以裝外掛擴充音樂來源與功能。",
+     "forWho": "想要好看又乾淨的電腦音樂播放器的人",
+     "tryIt": "到 GitHub Releases 下載對應系統的安裝檔，例如 Apple Silicon Mac 用 .dmg。",
+     "language": "Go",
+     "stars": 34123,
+     "gained": 17,
+     "since": "daily"
+    },
+    {
+     "repo": "synfig/synfig",
+     "does": "免費開源的 2D 動畫軟體，用向量和骨架做動畫，不必一張張手繪每一格。",
+     "forWho": "想做 2D 動畫又不想買付費軟體的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "C++",
+     "stars": 2565,
+     "gained": 10,
+     "since": "daily"
+    },
+    {
+     "repo": "ZimengXiong/PancakeSlicer",
+     "does": "以 OrcaSlicer 為核心的 3D 列印切片軟體，有網頁介面可以架在自己主機，還支援非平面切片。",
+     "forWho": "有 3D 印表機、想在任何裝置上切片的人",
+     "tryIt": "到 GitHub Releases 下載 Windows、macOS 或 Linux 版；自架則輸入 docker compose up -d。",
+     "language": "C++",
+     "stars": 1234,
+     "gained": 20,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "Varun7009/Obsidian-Music",
+     "does": "設計精美的 Android 本機音樂播放器，掃描手機裡的音樂資料夾，有播放清單、喜愛歌曲和歌曲資訊。",
+     "forWho": "手機裡存了很多音樂檔的 Android 使用者",
+     "tryIt": "到 GitHub Releases 下載 ObsidianMusic 的 APK 安裝。",
+     "warn": "從 GitHub 安裝 APK 需允許安裝未知來源 App",
+     "language": "Kotlin",
+     "stars": 590,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "jellyfin/jellyfin-androidtv",
+     "does": "Jellyfin 的 Android TV 官方用戶端，在電視上看自己影音伺服器裡的影片和音樂。",
+     "forWho": "已經架 Jellyfin、想用電視看片的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需要先有自己的 Jellyfin 伺服器",
+     "language": "Kotlin",
+     "stars": 4836,
+     "gained": 2,
+     "since": "daily"
+    },
+    {
+     "repo": "ZalithLauncher/ZalithLauncher2",
+     "does": "在 Android 手機或平板上執行 Minecraft Java 版的啟動器，可以玩電腦版的模組和地圖。",
+     "forWho": "想在手機上玩 Minecraft Java 版的玩家",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需要自己擁有正版 Minecraft Java 版帳號，手機效能要夠",
+     "language": "Kotlin",
+     "stars": 2477,
+     "gained": 6,
+     "since": "daily"
+    },
+    {
+     "repo": "droidrun/mobilerun-portal",
+     "does": "mobilerun 框架的 Android 端 App，讓 AI 用自然語言指令幫你操作手機。",
+     "forWho": "想研究 AI 自動操作 Android 手機的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需搭配 mobilerun 框架，會取得操作手機畫面的權限",
+     "language": "Kotlin",
+     "stars": 510,
+     "gained": 11,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "navidrome/navidrome",
+     "does": "自架的個人音樂串流服務，把自己的音樂收藏放上主機，手機和電腦隨時用網頁或 App 聽。",
+     "forWho": "有大量音樂檔、想打造私人 Spotify 的人",
+     "tryIt": "到 GitHub Releases 下載，照 README 的安裝說明設定。",
+     "warn": "需要一台能長時間開著的主機或 NAS",
+     "language": "Go",
+     "stars": 25442,
+     "gained": 20,
+     "since": "daily"
+    },
+    {
+     "repo": "Silo-Server/silo-server",
+     "does": "自架的影音串流伺服器，有網頁介面、影片轉檔，相容 Jellyfin 的 App，用 Docker 就能架起來。",
+     "forWho": "想在家架影音伺服器的人",
+     "tryIt": "照 README 準備 Docker Compose 2.24 以上，輸入 docker compose up -d。",
+     "warn": "需要自己的主機，轉檔吃 CPU",
+     "language": "Go",
+     "stars": 1483,
+     "gained": 19,
+     "since": "daily"
+    },
+    {
+     "repo": "skizzophrenic/SquachWatch-CYD",
+     "does": "裝在便宜「黃色螢幕」ESP32 開發板上的韌體，用遊戲化方式偵測身邊的追蹤器、智慧眼鏡和車牌辨識攝影機。",
+     "forWho": "在意隱私、喜歡玩硬體的人",
+     "tryIt": "照 GitHub 頁面 README 的說明下載韌體並燒錄到 Cheap Yellow Display 開發板。",
+     "warn": "需要購買對應的開發板硬體",
+     "language": "C++",
+     "stars": 663,
+     "gained": 6,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "thedotmack/claude-mem",
+   "title": "claude-mem 讓 Claude Code 開新對話也記得上次做到哪",
+   "source": "AI懶人報",
+   "yt": "Cprlqv5lm4E"
+  },
+  {
+   "repo": "TranslucentTB/TranslucentTB",
+   "title": "一分鐘看 TranslucentTB 把工作列變透明",
+   "source": "Ted 泰德",
+   "yt": "XR_Ix1g54GE"
+  },
+  {
+   "repo": "gohugoio/hugo",
+   "title": "在 Windows 安裝 Hugo，開始架自己的網站",
+   "source": "The walking fish 步行魚",
+   "yt": "m7ELwr_lDb4"
+  },
+  {
+   "repo": "navidrome/navidrome",
+   "title": "用 Docker 架 Navidrome 私人音樂串流，搭配播放器聽歌",
+   "source": "蓬莱岛主",
+   "yt": "X1mPoPfePhU"
+  },
+  {
+   "repo": "cline/cline",
+   "title": "從零安裝設定 Cline，在 VS Code 裡讓 AI 寫程式（英文）",
+   "source": "Web Tech Knowledge",
+   "yt": "YPcXFZq3Sis"
+  },
+  {
+   "repo": "oven-sh/bun",
+   "title": "Bun 是什麼？快速了解這個全能 JavaScript 工具（英文）",
+   "source": "MongoDB",
+   "yt": "dxhoGbfJDSc"
+  }
+ ]
+}
