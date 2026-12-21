@@ -1,0 +1,460 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-21T23:07:41.861Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "NVIDIA/NOCA",
+     "does": "NVIDIA 開源的電腦操作代理，可以讓 AI 在隔離的目標機器上幫你點桌面、開瀏覽器、下終端機指令，也有 CLI 可用",
+     "forWho": "想研究 AI 自動操作電腦的開發者",
+     "tryIt": "到 NVIDIA/NOCA 的 GitHub Releases 下載服務封裝檔，再照 README 設定 OpenShell",
+     "warn": "會實際操作電腦，建議只在隔離的測試機上跑；需要自備模型服務",
+     "language": "Python",
+     "stars": 6195,
+     "gained": 3053,
+     "since": "daily"
+    },
+    {
+     "repo": "github/github-mcp-server",
+     "does": "GitHub 官方的 MCP 伺服器，讓 Claude Code、Copilot 等 AI 直接讀 issue、PR、Actions 執行紀錄，幫你查錯或管理 repo",
+     "forWho": "每天用 GitHub、想讓 AI 幫忙處理專案的人",
+     "tryIt": "裝好 Docker 後，用 claude mcp add github 指令接上 ghcr.io/github/github-mcp-server 映像（完整指令見 README）",
+     "warn": "需要 GitHub 個人存取權杖，權限給多大 AI 就能改多少東西",
+     "language": "Go",
+     "stars": 35454,
+     "gained": 30,
+     "since": "daily"
+    },
+    {
+     "repo": "zeroclaw-labs/zeroclaw",
+     "does": "用 Rust 寫的輕量 AI 個人助理底層，體積小、跑得快，模型和通訊管道都能自由替換，任何系統都能部署",
+     "forWho": "想自己養一個常駐 AI 助理的人",
+     "tryIt": "終端機執行 README 的一行安裝指令：curl -fsSL 下載 zeroclaw 的 install.sh 再交給 sh 執行",
+     "warn": "需要自備 AI 模型的 API 金鑰或本地模型；會自動執行任務，先看清楚權限設定",
+     "language": "Rust",
+     "stars": 33867,
+     "gained": 27,
+     "since": "daily"
+    },
+    {
+     "repo": "AryaBandhu/jiwa",
+     "does": "說一聲「Hey Jiwa」就能用語音叫電腦開 App、按按鈕、排視窗，支援英文和印地語，是開源的語音電腦助理",
+     "forWho": "想用講的操作 Windows 或 Mac 的人",
+     "tryIt": "到 GitHub Releases 下載 Windows portable ZIP，解壓後執行，按 Ctrl + Space 叫出浮動列",
+     "warn": "這週剛建立的新專案，不支援中文語音；會控制你的滑鼠和視窗",
+     "language": "JavaScript",
+     "stars": 400,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "scenario-labs/skills",
+     "does": "一組給 AI 代理用的技能包，讓 Claude Code 等工具挑對模型產生圖片、影片、音效和 3D，花錢前先估價，還能維持角色一致",
+     "forWho": "想讓 AI 代理幫忙做美術素材的人",
+     "tryIt": "終端機輸入 npx skills add scenario-labs/skills",
+     "warn": "要透過 Scenario 的付費服務生成，會扣點數",
+     "language": "Python",
+     "stars": 5638,
+     "gained": 102,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "henjicc/say-it",
+     "does": "免費開源的 AI 語音輸入工具，可以本地離線或線上聽寫並自動潤稿，還有懸浮球、選取文字改寫和字幕校對",
+     "forWho": "打字慢、想用講的寫文章的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 的 SayIt-x64-setup.exe 或 Mac 的 SayIt-arm64.dmg 安裝，首次開啟照引導選模型",
+     "warn": "介面是簡體中文；Mac 版只支援 Apple 晶片、macOS 15.5 以上",
+     "language": "Rust",
+     "stars": 550,
+     "gained": 86,
+     "since": "daily"
+    },
+    {
+     "repo": "IPADS-SAI/Mobiinfer-Android",
+     "does": "讓 350 億參數等級的 MoE 大模型完全在手機上跑，利用高通 NPU 並從快閃記憶體邊讀邊算，不用連網",
+     "forWho": "想在手機上離線跑大模型的玩家",
+     "tryIt": "到 GitHub Releases 下載 APK 安裝，打開 App 的「模型管理」選推薦模型下載",
+     "warn": "只支援高通晶片的 Android 手機，模型檔很大，要先留好儲存空間",
+     "language": "C++",
+     "stars": 751,
+     "gained": 269,
+     "since": "daily"
+    },
+    {
+     "repo": "facebookresearch/DeFormer",
+     "does": "Meta 研究團隊開源的音樂分軌模型，能把一首歌拆成人聲、鼓、貝斯等不同音軌",
+     "forWho": "做翻唱、混音或研究音訊 AI 的人",
+     "tryIt": "照 GitHub 頁面 README，從 Hugging Face 下載模型檢查點後執行",
+     "warn": "研究用程式碼，需要會用 Python；這週剛公開",
+     "language": "Python",
+     "stars": 584,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "microsoft/onnxruntime",
+     "does": "微軟的 AI 模型執行引擎，讓同一個 ONNX 模型在 Windows、Mac、手機、瀏覽器上都跑得快，很多 App 的 AI 功能底層都靠它",
+     "forWho": "要把 AI 模型放進自己產品的開發者",
+     "tryIt": "到 GitHub Releases 下載對應平台的版本，或照 README 用套件管理器安裝",
+     "language": "C++",
+     "stars": 243,
+     "gained": 69,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "benbjohnson/litestream",
+     "does": "把 SQLite 資料庫即時串流備份到 S3 等雲端儲存，機器掛了也能還原，小型網站不必另外架資料庫伺服器",
+     "forWho": "用 SQLite 跑小網站或服務的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Go",
+     "stars": 14835,
+     "gained": 5,
+     "since": "daily"
+    },
+    {
+     "repo": "dromara/fast-request",
+     "does": "IntelliJ IDEA 裡的 API 測試外掛，像內建一個 Postman，能直接從程式碼產生請求、送出並看回應",
+     "forWho": "用 IDEA 寫 Java 後端 API 的人",
+     "tryIt": "在 IDEA 的外掛市集搜尋 Restful Fast Request 安裝",
+     "warn": "部分進階功能需要付費授權",
+     "language": "Java",
+     "stars": 578,
+     "gained": 20,
+     "since": "daily"
+    },
+    {
+     "repo": "l0ng-ai/openidea",
+     "does": "用 Rust 重寫、操作習慣跟 IntelliJ IDEA 一樣的編輯器，內建除錯、Git、終端機、資料庫與 HTTP 工具，開起來更快",
+     "forWho": "喜歡 IDEA 但嫌它太吃資源的工程師",
+     "tryIt": "Mac 終端機輸入 brew install --cask l0ng-ai/tap/openidea，或到官網下載",
+     "language": "TypeScript",
+     "stars": 16169,
+     "gained": 1488,
+     "since": "weekly"
+    },
+    {
+     "repo": "tesseract-ocr/tesseract",
+     "does": "老牌開源文字辨識引擎，能把圖片或掃描檔裡的字轉成文字，支援繁體中文等上百種語言",
+     "forWho": "要把掃描文件、截圖變成文字的人",
+     "tryIt": "到 GitHub Releases 頁面找最新版本，或照 README 的安裝說明",
+     "language": "C++",
+     "stars": 78027,
+     "gained": 30,
+     "since": "daily"
+    },
+    {
+     "repo": "jo-duchan/tapflow",
+     "does": "把 Mac 上的 iOS 和 Android 模擬器畫面串流給整個團隊，PM 或設計師不用裝開發工具也能用瀏覽器點著測",
+     "forWho": "要讓團隊一起測手機 App 的開發者",
+     "tryIt": "終端機輸入 npm install -g tapflow，中繼站可用 docker run 啟動 tapflow/tapflow:latest",
+     "warn": "iOS 模擬器需要在 Mac 上執行",
+     "language": "TypeScript",
+     "stars": 2584,
+     "gained": 25,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "Mintplex-Labs/anything-llm",
+     "does": "把文件丟進去就能跟它聊天的桌面 AI 工作區，可接本地模型或雲端模型，也能跑 AI 代理，資料可以留在自己電腦",
+     "forWho": "想打造私人文件問答助理的人",
+     "tryIt": "到官網下載 Mac、Windows 或 Linux 的桌面版安裝",
+     "language": "JavaScript",
+     "stars": 69474,
+     "gained": 286,
+     "since": "weekly",
+     "demo": "f95rGD9trL0"
+    },
+    {
+     "repo": "ClassicOldSong/Apollo",
+     "does": "把電腦畫面串流到平板或手機玩遊戲、遠端操作，會自動配合接收裝置的解析度，畫面不變形",
+     "forWho": "想躺在沙發用平板玩電腦遊戲的人",
+     "tryIt": "到 GitHub Releases 下載安裝，或用 WinGet 安裝；手機端搭配 Moonlight 類的串流 App",
+     "warn": "主機端只支援 Windows",
+     "language": "C++",
+     "stars": 12132,
+     "gained": 20,
+     "since": "daily"
+    },
+    {
+     "repo": "simbasjungles/free-my-tv",
+     "does": "換掉 Google TV、LG、三星電視的首頁，拿掉廣告推薦，顯示熱門內容和天氣，不喜歡一鍵還原",
+     "forWho": "受不了電視首頁塞滿廣告的人",
+     "tryIt": "到 GitHub Releases 下載 APK，用 adb 安裝到電視",
+     "warn": "需要開電視的開發者模式；部分功能要自己申請 TMDB 金鑰",
+     "language": "Java",
+     "stars": 7287,
+     "gained": 18,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "invoke-ai/InvokeAI",
+     "does": "專業向的 AI 繪圖與影片工作室，有畫布、圖層、局部重繪和節點流程，可以在自己電腦上跑各種生成模型",
+     "forWho": "想認真用 AI 做插畫和設計的人",
+     "tryIt": "到 GitHub Releases 的 latest release 下載安裝程式",
+     "warn": "本地跑建議要有獨立顯示卡",
+     "language": "TypeScript",
+     "stars": 29433,
+     "gained": 33,
+     "since": "daily"
+    },
+    {
+     "repo": "defold/defold",
+     "does": "完全免費的遊戲引擎，一套專案就能輸出桌面、手機、網頁和主機遊戲，用 Lua 寫程式，打包出來的遊戲很小",
+     "forWho": "想做 2D 手機或網頁小遊戲的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，下載 Defold 編輯器",
+     "language": "C++",
+     "stars": 6535,
+     "gained": 3,
+     "since": "daily"
+    },
+    {
+     "repo": "op7418/guizang-social-card-skill",
+     "does": "Claude Code／Codex 技能，幫你產生小紅書多圖輪播和公眾號封面，有 28 種版型、10 種主題，輸出成 PNG",
+     "forWho": "經營社群、常要做圖文卡片的人",
+     "tryIt": "終端機輸入 README 的 npx skills add 指令，網址填本專案、加上 --skill guizang-social-card-skill",
+     "warn": "需要 Claude Code 或 Codex；版型以簡體中文平台為主",
+     "language": "HTML",
+     "stars": 8606,
+     "gained": 23,
+     "since": "daily"
+    },
+    {
+     "repo": "lcy362/agnes-video-generator",
+     "does": "開源自架的 AI 影片產生器，用文字或圖片做出 4~12 秒 720P 短片和多鏡頭故事，附免費配音與字幕",
+     "forWho": "想免訂閱試做 AI 短影片的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，有免安裝的網頁版和可下載版",
+     "warn": "背後用 Agnes AI 的服務生成，需連網",
+     "language": "Python",
+     "stars": 1249,
+     "gained": 75,
+     "since": "daily"
+    },
+    {
+     "repo": "Jakubantalik/transitions.dev",
+     "does": "一套 43 種以上的網頁介面轉場動畫，可以一行指令加進專案，也有給 AI 寫程式工具用的技能",
+     "forWho": "想讓網頁動畫更順的前端與設計師",
+     "tryIt": "終端機輸入 npx transitions-dev add --free 一次加入所有免費轉場",
+     "warn": "部分轉場需要登入帳號或付費",
+     "language": "HTML",
+     "stars": 7128,
+     "gained": 103,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "tanujnotes/Olauncher",
+     "does": "極簡的 Android 桌面，只留文字清單、沒有圖示和廣告，讓你少滑手機，還有每日桌布",
+     "forWho": "想減少手機螢幕時間的人",
+     "tryIt": "在 Play 商店或 F-Droid 搜尋 Olauncher 安裝",
+     "language": "Kotlin",
+     "stars": 4082,
+     "gained": 5,
+     "since": "daily"
+    },
+    {
+     "repo": "meshtastic/Meshtastic-Android",
+     "does": "Meshtastic 的 Android App，搭配便宜的 LoRa 無線模組，沒有網路和基地台也能互傳文字訊息和位置",
+     "forWho": "登山、防災想準備離線通訊的人",
+     "tryIt": "在 Google Play 安裝，或到 GitHub Releases 下載 APK",
+     "warn": "需要另外買 Meshtastic 相容的 LoRa 裝置",
+     "language": "Kotlin",
+     "stars": 1998,
+     "gained": 2,
+     "since": "daily"
+    },
+    {
+     "repo": "xororz/local-dream",
+     "does": "在 Android 手機上離線跑 Stable Diffusion 畫圖，高通 Snapdragon 手機可用 NPU 加速，其他手機用 CPU／GPU",
+     "forWho": "想在手機上離線玩 AI 繪圖的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "非高通晶片會比較慢，模型檔要佔不少空間",
+     "language": "Kotlin",
+     "stars": 4417,
+     "gained": 6,
+     "since": "daily"
+    },
+    {
+     "repo": "udhaykumarbala/cleanyourtv-app",
+     "does": "用手機幫 Android TV 大掃除，停用不需要的預裝程式讓電視變順，不用電腦、也不會真的刪掉 App",
+     "forWho": "覺得 Android 電視越來越卡的人",
+     "tryIt": "到 GitHub Releases 下載 APK 安裝到手機，再照畫面連線電視",
+     "warn": "需要開啟電視的開發者選項與網路偵錯",
+     "language": "Kotlin",
+     "stars": 2891,
+     "gained": 21,
+     "since": "daily"
+    },
+    {
+     "repo": "termux/termux-x11",
+     "does": "Termux 的圖形介面外掛，讓 Android 手機或平板跑完整的 Linux 桌面和視窗程式",
+     "forWho": "想把平板當 Linux 電腦用的玩家",
+     "tryIt": "到 GitHub 的 nightly release 下載 APK，再在 Termux 輸入 pkg i x11-repo 安裝套件",
+     "warn": "要搭配從 GitHub 安裝的 Termux；需要一些 Linux 基礎",
+     "language": "Java",
+     "stars": 5396,
+     "gained": 7,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "Pouzor/homelable",
+     "does": "自架的家用伺服器網路地圖，把你家的主機、NAS、路由器畫成互動圖，並即時顯示誰在線、誰掛了",
+     "forWho": "家裡有 NAS 或多台主機的人",
+     "tryIt": "照 GitHub 頁面 README 用 docker compose 啟動",
+     "language": "TypeScript",
+     "stars": 6005,
+     "gained": 100,
+     "since": "daily"
+    },
+    {
+     "repo": "shellus/phonelink",
+     "does": "把閒置的 Android 手機變成電話閘道，在電腦瀏覽器裡就能接打電話、收發簡訊",
+     "forWho": "想用電腦處理第二支門號的人",
+     "tryIt": "到 GitHub Releases 下載預建安裝包，伺服器端用 README 提供的 docker-compose.yml 啟動",
+     "warn": "這週剛建立的新專案，介面是簡體中文；手機要一直插電連網",
+     "language": "Java",
+     "stars": 431,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "NVIDIA/garak",
+     "does": "NVIDIA 開源的大型語言模型弱點掃描器，自動測試你的聊天機器人會不會被提示注入、洩漏資料或亂講話",
+     "forWho": "在產品裡導入 AI 聊天功能的開發者",
+     "tryIt": "終端機輸入 python -m pip install -U garak",
+     "warn": "只能掃描自己有權限測試的模型，呼叫雲端模型會產生 API 費用",
+     "language": "Python",
+     "stars": 11837,
+     "gained": 647,
+     "since": "daily"
+    },
+    {
+     "repo": "microsoft/agent-governance-toolkit",
+     "does": "微軟的 AI 代理管控工具組，替代理加上權限政策、身分驗證、沙盒執行和監控，防止 AI 亂動不該動的東西",
+     "forWho": "要讓 AI 代理上線的團隊",
+     "tryIt": "終端機輸入 pip install \"agent-governance-toolkit[full]\"，Claude Code 也能用 /plugin 安裝",
+     "language": "Python",
+     "stars": 6819,
+     "gained": 128,
+     "since": "daily"
+    },
+    {
+     "repo": "Azure/Azure-Sentinel",
+     "does": "微軟雲端資安監控平台 Sentinel 的官方範本庫，收錄偵測規則、查詢語法和自動化劇本，幫企業找出可疑活動",
+     "forWho": "負責公司資安監控的 IT 人員",
+     "tryIt": "照 GitHub 頁面 README 的說明，把需要的規則匯入自己的 Sentinel",
+     "warn": "需要 Azure 訂閱，屬企業級服務",
+     "language": "HTML",
+     "stars": 6305,
+     "gained": 18,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "KhairallahA/awesome-free-ai",
+     "does": "整理 140 多個真的免費的 AI 服務，包含 94 個免費 LLM API 和本地工具，標示哪些永遠免費、哪些有額度",
+     "forWho": "想零成本玩 AI 的學生與開發者",
+     "tryIt": "打開 GitHub 頁面直接瀏覽表格，挑需要的服務點進去",
+     "language": "Python",
+     "stars": 533,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "mnfst/awesome-free-llm-apis",
+     "does": "收集長期提供免費額度的大型語言模型 API，列出各家的模型、限制和申請方式，方便做小專案時省錢",
+     "forWho": "做 AI 小專案、預算有限的開發者",
+     "tryIt": "打開 GitHub 頁面瀏覽清單，到各服務官網申請自己的金鑰",
+     "warn": "免費額度隨時可能調整，使用前看清楚各家條款",
+     "language": "JavaScript",
+     "stars": 15620,
+     "gained": 58,
+     "since": "daily"
+    },
+    {
+     "repo": "Sudhendra/pretrain-index",
+     "does": "整理大型語言模型「預訓練」相關知識的資料庫，用 Markdown 串起上千篇資料來源與關聯圖，還有 API 和 MCP 可查",
+     "forWho": "想搞懂大模型怎麼訓練的研究者",
+     "tryIt": "打開 GitHub 頁面直接讀 Markdown 文件，或 clone 後執行 npm install 跑本地版",
+     "warn": "這週剛建立的新專案，內容偏專業",
+     "language": "TypeScript",
+     "stars": 1631,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "Mintplex-Labs/anything-llm",
+   "title": "免寫程式也能架！AnythingLLM 搭 Ollama 打造私人知識庫",
+   "source": "盛哥快樂AI之路",
+   "yt": "xgq-n_4lwRc"
+  },
+  {
+   "repo": "github/github-mcp-server",
+   "title": "讓 Copilot 代理模式接上 GitHub MCP Server 實戰",
+   "source": "Duran 技術冶煉廠",
+   "yt": "c1ZvgYa8m-k"
+  },
+  {
+   "repo": "meshtastic/Meshtastic-Android",
+   "title": "會傳 LINE 就會用：Meshtastic 離線通訊超入門",
+   "source": "黑熊學院 Kuma Academy",
+   "yt": "Tbs5Hg38S48"
+  },
+  {
+   "repo": "defold/defold",
+   "title": "Defold 遊戲引擎速成課，從介面到做出第一個遊戲（英文）",
+   "source": "Gamefromscratch",
+   "yt": "VFh2mfqmiRU"
+  },
+  {
+   "repo": "tanujnotes/Olauncher",
+   "title": "把手機桌面變極簡：Olauncher 實際上手看看（英文）",
+   "source": "TheHopelessGeek",
+   "yt": "aSLa86WRSMI"
+  },
+  {
+   "repo": "invoke-ai/InvokeAI",
+   "title": "InvokeAI 新手教學：介面導覽與第一張 AI 圖（英文）",
+   "source": "How to Hippo 🦛",
+   "yt": "nPLic0gmep8"
+  }
+ ]
+}
