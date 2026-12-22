@@ -1,0 +1,466 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-22T23:06:49.447Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "vercel-labs/skills",
+     "does": "Vercel 做的 AI 技能管理指令 npx skills，一行就能把別人寫好的 Agent Skills 裝進 Claude Code、Cursor 等工具，也能搜尋現成技能",
+     "forWho": "想幫 AI 寫程式助理加新本事的人",
+     "tryIt": "終端機輸入 npx skills find 搜尋技能，或 npx skills add vercel-labs/agent-skills 安裝範例技能包",
+     "warn": "安裝的技能會讓 AI 照著執行，先看清楚內容再裝",
+     "language": "TypeScript",
+     "stars": 44704,
+     "gained": 117,
+     "since": "daily"
+    },
+    {
+     "repo": "K-Dense-AI/scientific-agent-skills",
+     "does": "177 個給科學研究用的 AI 技能，涵蓋生物、化學、醫學與藥物開發，還串好 100 多個科學資料庫，讓 AI 幫你查文獻、整理資料、規劃實驗",
+     "forWho": "做研究、想讓 AI 當研究助理的人",
+     "tryIt": "終端機輸入 npx skills add K-Dense-AI/scientific-agent-skills，再到 Claude Code 或 Cursor 裡使用",
+     "language": "Python",
+     "stars": 61386,
+     "gained": 154,
+     "since": "daily",
+     "demo": "ZxbnDaD_FVg"
+    },
+    {
+     "repo": "wheresryan22/anatomy",
+     "does": "讓 AI 畫出機器或複雜系統的立體剖面插圖，例如引擎、相機的內部構造，輸出精緻的 SVG，還能加 3D 互動效果",
+     "forWho": "要做說明圖、教材或簡報的人",
+     "tryIt": "終端機輸入 npx skills add wheresryan22/anatomy -g -a claude-code，不用 API 金鑰",
+     "language": "JavaScript",
+     "stars": 32654,
+     "gained": 299,
+     "since": "daily"
+    },
+    {
+     "repo": "aoci-spec/aoci-code",
+     "does": "替整個程式碼庫和資料庫結構建一份會跟著 Git 版本更新的地圖，Claude Code、Codex、Cursor 動手改程式前先讀它，比較不會改錯地方",
+     "forWho": "大型專案裡用 AI 寫程式的開發者",
+     "tryIt": "到 GitHub Releases 下載對應系統的壓縮檔，解壓後把 aoci 放到固定路徑，再照 README 接上 AI 工具",
+     "language": "Go",
+     "stars": 3399,
+     "gained": 17,
+     "since": "daily"
+    },
+    {
+     "repo": "HiveForensics-AI/knolo-core",
+     "does": "把資料打包成可驗證的「知識映像檔」，用 MCP 掛在本機給 AI 代理讀，還能證明 AI 回答時到底用了哪些資料，不需要向量資料庫",
+     "forWho": "想讓多個 AI 代理共用同一份知識的開發者",
+     "tryIt": "終端機輸入 npx create-knolo-app my-knowledge-app 建立範例專案",
+     "language": "JavaScript",
+     "stars": 1348,
+     "gained": 266,
+     "since": "daily"
+    },
+    {
+     "repo": "loperdev/wingsuit",
+     "does": "Mac 上的開源語音助理，對電腦說話它就幫你操作 App、處理事情，可接 Claude、OpenAI、OpenRouter 或本機模型，內建免費離線語音",
+     "forWho": "想用講的來操作 Mac 的人",
+     "tryIt": "到 GitHub Releases 下載 Wingsuit.dmg，打開後拖進「應用程式」資料夾",
+     "warn": "只支援 Mac，會實際操作你的電腦；用雲端模型要自備 API 金鑰",
+     "language": "Swift",
+     "stars": 564,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "elie222/rakazo",
+     "does": "開源的 AI 聊天機器人平台，可以自選模型和執行程式的沙盒環境，有網頁版、桌面版、iPhone App，也能自己架在主機上",
+     "forWho": "想自己掌控 AI 助理用哪個模型的人",
+     "tryIt": "直接用官方網頁版或 iPhone App；要自架就照 README 用 Docker Compose 安裝腳本",
+     "warn": "自架需要有 Docker 的主機，模型要自備金鑰",
+     "language": "TypeScript",
+     "stars": 12413,
+     "gained": 102,
+     "since": "daily"
+    },
+    {
+     "repo": "brijr/gui",
+     "does": "讓你的 AI 代理幫你設計真正能用的介面，在桌面 App 裡邊看畫面邊叫 AI 改，做出來的是實際程式碼而不是圖片",
+     "forWho": "想快速做出 App 或網頁畫面的人",
+     "tryIt": "到 usegui.com/download 下載 Mac 或 Windows 版，Mac 也可用 brew install --cask brijr/gui/gui",
+     "language": "TypeScript",
+     "stars": 793,
+     "gained": 81,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "QwenLM/Qwen3-TTS",
+     "does": "阿里巴巴 Qwen 團隊開源的語音合成模型，聲音自然、能邊生成邊播放，還能用文字描述設計新聲音，或用幾秒錄音複製某人的聲音",
+     "forWho": "想幫影片配音或做語音功能的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，載入模型時會自動下載權重",
+     "warn": "複製他人聲音前要取得本人同意；建議有獨立顯示卡",
+     "language": "Python",
+     "stars": 15379,
+     "gained": 79,
+     "since": "daily"
+    },
+    {
+     "repo": "ml-explore/mlx",
+     "does": "Apple 開發的運算框架，專為 M 系列晶片設計，讓你在 Mac 上直接跑和訓練 AI 模型，速度比一般做法快",
+     "forWho": "想在 Mac 上跑本地 AI 的開發者",
+     "tryIt": "終端機輸入 pip install mlx；沒有 Mac 也可用 pip install mlx[cpu]",
+     "warn": "效能優勢主要在 Apple Silicon 的 Mac",
+     "language": "C++",
+     "stars": 29591,
+     "gained": 11,
+     "since": "daily"
+    },
+    {
+     "repo": "NVIDIA/TensorRT-LLM",
+     "does": "NVIDIA 的大型語言模型加速工具，用 Python 就能把模型最佳化，在 NVIDIA 顯示卡上跑得更快、更省資源",
+     "forWho": "要自己部署 AI 模型服務的工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要 NVIDIA 顯示卡",
+     "language": "Python",
+     "stars": 15342,
+     "gained": 10,
+     "since": "daily"
+    },
+    {
+     "repo": "MiG-NJU/MiniSkydive",
+     "does": "南京大學團隊的研究專案，做出能「邊聽邊說」的全雙工 AI 代理，可以一邊跟你即時對話、一邊操作電腦",
+     "forWho": "關注即時語音 AI 代理研究的人",
+     "tryIt": "到 GitHub 頁面下載 macOS 的 .dmg（Apple Silicon 或 Intel 版）",
+     "warn": "macOS 版最完整，其他系統還是預覽版；會操作電腦",
+     "language": "Python",
+     "stars": 672,
+     "gained": 0,
+     "since": "new",
+     "demo": "8TUHeB0NAtU"
+    },
+    {
+     "repo": "AlibabaResearch/SparkDiffusion",
+     "does": "阿里巴巴研究團隊的影片生成加速技術，號稱讓 Wan 影片模型快上百倍，還能在單張 RTX 5090 上即時串流生成有聲影片",
+     "forWho": "研究 AI 影片生成的人",
+     "tryIt": "pip install -r requirements.txt 安裝套件，再另外下載 checkpoint 並設定 DIT_PATH",
+     "warn": "需要高階 NVIDIA 顯示卡",
+     "language": "Python",
+     "stars": 449,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Taichu-AI/ZDTaichu5.1-4B",
+     "does": "40 億參數的多模態模型，專門理解真實世界的畫面，並規劃機器人等長時間的實體動作",
+     "forWho": "研究機器人或具身 AI 的人",
+     "tryIt": "pip install -U huggingface_hub 後，照 README 從 Hugging Face 下載模型權重",
+     "warn": "需要獨立顯示卡",
+     "language": "Python",
+     "stars": 451,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "izulin/thinmatmul",
+     "does": "一篇數學研究：宣稱在 O(N²) 時間內完成「細長矩陣」的乘法，附論文和用 Lean 寫的嚴格證明",
+     "forWho": "對演算法和數學證明有興趣的人",
+     "tryIt": "照 GitHub 頁面 README 閱讀論文與 Lean 證明",
+     "language": "Lean",
+     "stars": 617,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "vitejs/vite",
+     "does": "現在最熱門的前端開發工具，存檔後網頁幾乎瞬間更新，React、Vue 等專案都能用它開發和打包",
+     "forWho": "做網頁前端的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "TypeScript",
+     "stars": 84767,
+     "gained": 158,
+     "since": "daily"
+    },
+    {
+     "repo": "twbs/bootstrap",
+     "does": "最多人用的網頁 CSS 框架，內建按鈕、表單、格線排版等元件，快速做出手機電腦都好看的網頁，目前推出 6.0 預覽版",
+     "forWho": "想快速做出整齊網頁的人",
+     "tryIt": "終端機輸入 npm install bootstrap@6.0.0-alpha.2，或到 GitHub 下載最新版壓縮檔",
+     "warn": "6.0 還是 alpha 預覽版，正式專案先用穩定版",
+     "language": "JavaScript",
+     "stars": 175369,
+     "gained": 16,
+     "since": "daily"
+    },
+    {
+     "repo": "mrdoob/three.js",
+     "does": "網頁 3D 繪圖的標準函式庫，用 JavaScript 就能在瀏覽器裡做 3D 場景、產品展示和小遊戲",
+     "forWho": "想在網頁上做 3D 效果的人",
+     "tryIt": "到 GitHub Releases 下載，或照 README 用 npm 安裝",
+     "language": "JavaScript",
+     "stars": 122121,
+     "gained": 167,
+     "since": "daily"
+    },
+    {
+     "repo": "wezterm/wezterm",
+     "does": "用 Rust 寫、靠顯示卡加速的終端機程式，跨 Windows、Mac、Linux，內建分割視窗和分頁，可以取代 tmux",
+     "forWho": "整天開終端機工作的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Rust",
+     "stars": 30039,
+     "gained": 47,
+     "since": "daily"
+    },
+    {
+     "repo": "anomalyco/rune",
+     "does": "新的原生 UI 框架，用來做不靠網頁技術的桌面應用程式介面，這週星數大漲",
+     "forWho": "想做輕量桌面程式的 Rust 開發者",
+     "tryIt": "終端機輸入 cargo install --git https://github.com/anomalyco/rune --rev rune-cli",
+     "warn": "需要先裝好 Rust；Windows 要另外設定 MSYS2",
+     "language": "Rust",
+     "stars": 14012,
+     "gained": 3009,
+     "since": "weekly"
+    },
+    {
+     "repo": "openai/jillclimb",
+     "does": "OpenAI 發布的實驗性 JavaScript 引擎，全部用安全的 Rust 寫成、不依賴外部套件，還能存下執行狀態的版本快照",
+     "forWho": "對程式語言引擎有興趣的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "實驗性專案，不適合正式使用",
+     "language": "Rust",
+     "stars": 783,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "experientiallabs/experiential",
+     "does": "開源的 AI 模型閘道，一個入口接自己的金鑰、自架模型和上千個市集模型，會分析用量幫你省錢、推薦更適合的模型",
+     "forWho": "同時用很多 AI 模型的開發團隊",
+     "tryIt": "終端機輸入 pip install experiential；Apple Silicon Mac 和 Linux 有桌面測試版",
+     "language": "Python",
+     "stars": 25517,
+     "gained": 2154,
+     "since": "weekly"
+    },
+    {
+     "repo": "apache/arrow",
+     "does": "資料分析領域通用的欄式資料格式和工具組，讓 Python、R、Java 等不同程式之間交換大量資料又快又不用轉檔",
+     "forWho": "處理大量資料的資料工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "C++",
+     "stars": 17469,
+     "gained": 7,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "readest/readest",
+     "does": "免費開源的電子書閱讀器，支援 EPUB、PDF 等格式，能畫重點、寫筆記、朗讀，閱讀進度在手機、平板、電腦之間同步",
+     "forWho": "常在不同裝置看電子書的人",
+     "tryIt": "iPhone、iPad、Mac 到 App Store 搜尋 Readest 安裝，其他系統照 README 的下載區",
+     "language": "TypeScript",
+     "stars": 27628,
+     "gained": 53,
+     "since": "daily"
+    },
+    {
+     "repo": "t8y2/motty",
+     "does": "把 SSH、SFTP 傳檔、連接埠轉送、VNC／RDP 遠端桌面和 AI 助理全放在同一個視窗的桌面程式",
+     "forWho": "常要連線管理多台主機的人",
+     "tryIt": "到 GitHub Releases 下載，Mac 選 .dmg，Windows 選 .exe 安裝檔或免安裝 .zip",
+     "language": "Go",
+     "stars": 5258,
+     "gained": 973,
+     "since": "weekly"
+    },
+    {
+     "repo": "qeude/Defi",
+     "does": "Mac 的視窗排列工具，視窗會自動整齊並排，像捲軸一樣左右滑動切換，不用再手動拉視窗大小",
+     "forWho": "同時開很多視窗工作的 Mac 使用者",
+     "tryIt": "終端機輸入 brew install --cask qeude/tap/defi，或到 GitHub Releases 下載 DMG",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 361,
+     "gained": 14,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "storytold/effectcraft",
+     "does": "從零用 Rust 打造的開源動態圖像與合成軟體，可以做片頭、字卡動畫和特效合成，類似 After Effects 的用途",
+     "forWho": "想做影片動畫特效又不想付訂閱費的人",
+     "tryIt": "到 GitHub Releases 下載對應系統的安裝檔",
+     "language": "Rust",
+     "stars": 10094,
+     "gained": 42,
+     "since": "daily"
+    },
+    {
+     "repo": "ZSeven-W/op-studio",
+     "does": "內建 AI 的開源向量設計工具，能畫介面、做原型，還能編輯 3D 場景並匯出 GLB，也內建 MCP 讓 AI 幫你改圖",
+     "forWho": "做 UI 設計或 3D 素材的人",
+     "tryIt": "Mac 終端機輸入 brew install --cask op-studio；Windows、Linux 到 GitHub Releases 下載",
+     "language": "Rust",
+     "stars": 7864,
+     "gained": 59,
+     "since": "daily"
+    },
+    {
+     "repo": "chatfire-AI/huobao-drama",
+     "does": "一句話生成整部短劇的 AI 平台，從寫劇本、分鏡、角色到合成影片一條龍自動完成",
+     "forWho": "想試試用 AI 做短影音劇的人",
+     "tryIt": "照 README 進 backend 與 frontend 資料夾分別執行 npm install 後啟動",
+     "warn": "需要串接 AI 生成服務，可能產生費用；介面以簡體中文為主",
+     "language": "TypeScript",
+     "stars": 18605,
+     "gained": 28,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "niedev/RTranslator",
+     "does": "Android 上的即時口譯 App，兩個人各說各的語言就能對話翻譯，模型下載後完全在手機上離線運作",
+     "forWho": "出國旅行或要跟外國人溝通的人",
+     "tryIt": "到 GitHub Releases 下載最新 APK 安裝，第一次開啟會下載約 1.2GB 模型",
+     "warn": "只有 Android；模型很大，建議用 Wi-Fi 下載",
+     "language": "Java",
+     "stars": 10837,
+     "gained": 5,
+     "since": "daily"
+    },
+    {
+     "repo": "anilbeesetti/nextplayer",
+     "does": "Android 原生影片播放器，沒有廣告，支援多種格式，會記住每部影片看到哪裡，也能線上找字幕",
+     "forWho": "在手機上看自己影片檔的人",
+     "tryIt": "到 F-Droid 搜尋 Next Player 安裝，或從 GitHub Releases 下載",
+     "warn": "只有 Android",
+     "language": "Kotlin",
+     "stars": 5019,
+     "gained": 34,
+     "since": "daily"
+    },
+    {
+     "repo": "RetroMusicPlayer/RetroMusicPlayer",
+     "does": "Material You 風格的 Android 音樂播放器，介面漂亮，專門播放手機裡自己存的音樂",
+     "forWho": "手機裡有自己音樂檔的人",
+     "tryIt": "到 Google Play、F-Droid 下載，或從 GitHub Releases 取得",
+     "warn": "只有 Android",
+     "language": "Kotlin",
+     "stars": 5451,
+     "gained": 2,
+     "since": "daily"
+    },
+    {
+     "repo": "nextcloud/android",
+     "does": "Nextcloud 私有雲的官方 Android App，自動備份照片、同步檔案，資料放在自己或信任的伺服器上",
+     "forWho": "用 Nextcloud 取代 Google 雲端的人",
+     "tryIt": "到 Google Play 或 F-Droid 下載 Nextcloud",
+     "warn": "需要先有 Nextcloud 伺服器帳號",
+     "language": "Kotlin",
+     "stars": 5809,
+     "gained": 5,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "dani-garcia/vaultwarden",
+     "does": "輕量的 Bitwarden 相容伺服器，自己架密碼管理服務，直接用官方 Bitwarden App 和瀏覽器外掛連線，小主機也跑得動",
+     "forWho": "想自己保管全家密碼的人",
+     "tryIt": "照 README 用 docker run 或 Docker Compose 啟動 vaultwarden 容器",
+     "warn": "非官方專案；自架就要自己負責備份與 HTTPS 安全設定",
+     "language": "Rust",
+     "stars": 73110,
+     "gained": 82,
+     "since": "daily"
+    },
+    {
+     "repo": "crowdsecurity/crowdsec",
+     "does": "開源的入侵偵測與防護系統，分析主機紀錄找出暴力破解等攻擊，並共用社群回報的惡意 IP 黑名單自動封鎖",
+     "forWho": "自己管伺服器、想擋掉惡意流量的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Go",
+     "stars": 16260,
+     "gained": 20,
+     "since": "daily"
+    },
+    {
+     "repo": "semaphoreui/semaphore",
+     "does": "Ansible、Terraform、PowerShell 等自動化工具的網頁操作介面，用點的就能執行腳本、排程、看紀錄",
+     "forWho": "管理多台伺服器的系統管理員",
+     "tryIt": "照 README 用 docker run -p 3000:3000 啟動，再用瀏覽器開 3000 埠",
+     "language": "Go",
+     "stars": 14608,
+     "gained": 14,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "QwenLM/Qwen3-TTS",
+   "title": "Qwen3 TTS 七種情境實測：不只複製聲音還能設計聲線",
+   "source": "AI老腊肉",
+   "yt": "_P0yftg2GqU"
+  },
+  {
+   "repo": "niedev/RTranslator",
+   "title": "免費離線口譯 App 實測：跟外國人即時對話翻譯",
+   "source": "不一样的强哥",
+   "yt": "QPMPDtg7bNw"
+  },
+  {
+   "repo": "wezterm/wezterm",
+   "title": "從零打造漂亮又順手的 WezTerm 終端機設定",
+   "source": "song Qian",
+   "yt": "sS5g40K00do"
+  },
+  {
+   "repo": "dani-garcia/vaultwarden",
+   "title": "一步步自架 Vaultwarden 密碼管理服務（英文）",
+   "source": "Tony Teaches Tech",
+   "yt": "GnStr1h7EOI"
+  },
+  {
+   "repo": "readest/readest",
+   "title": "跨平台電子書閱讀器 Readest 功能導覽（英文）",
+   "source": "Linux Quick Tips",
+   "yt": "0m81J2iVmAw"
+  },
+  {
+   "repo": "crowdsecurity/crowdsec",
+   "title": "官方示範：用 CrowdSec 保護你的線上服務（英文）",
+   "source": "CrowdSec",
+   "yt": "VwXiMLUhdXQ"
+  },
+  {
+   "repo": "semaphoreui/semaphore",
+   "title": "Semaphore UI 快速上手：安裝到排程第一個任務（英文）",
+   "source": "Semaphore UI",
+   "yt": "LVKwud2Wno4"
+  }
+ ]
+}
