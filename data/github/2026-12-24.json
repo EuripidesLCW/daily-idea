@@ -1,0 +1,408 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-23T23:08:06.094Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "kalil0321/reverse-api-engineer",
+     "does": "讓 AI 代理實際瀏覽網站、錄下網路請求，再寫出有型別的 API 用戶端程式，不必手動翻 DevTools；支援 Claude Code、Codex、Cursor。",
+     "forWho": "想把網站資料串進自己程式或自動化流程的人",
+     "tryIt": "終端機輸入 uv tool install reverse-api-engineer，或 pip install reverse-api-engineer。",
+     "warn": "要自備 AI 模型的 API 或訂閱；請只用在你有權使用的網站，並遵守網站條款。",
+     "language": "Python",
+     "stars": 8524,
+     "gained": 851,
+     "since": "daily"
+    },
+    {
+     "repo": "sirkirby/unifi-mcp",
+     "does": "把 UniFi 的網路、監視器 Protect、門禁 Access 做成 MCP 伺服器，讓 Claude 或 Codex 用對話查看裝置狀態、找網路問題、調整設定。",
+     "forWho": "家裡或公司用 UniFi 設備、想用 AI 管網路的人",
+     "tryIt": "終端機輸入 npx unifi-mcp-worker connect 設定連線；Codex 使用者可在 /plugins 安裝 unifi-network。",
+     "warn": "AI 能直接改網路設定，權限很大，建議先用唯讀帳號試。",
+     "language": "Python",
+     "stars": 1483,
+     "gained": 34,
+     "since": "daily"
+    },
+    {
+     "repo": "PycKamil/skyfall",
+     "does": "在 Mac 本機執行的電腦操作代理，用 Gemma 模型看懂你的螢幕，提出下一步該點哪裡、打什麼，畫面資料不上傳雲端。",
+     "forWho": "想試 AI 幫忙操作電腦、又在意隱私的 Mac 使用者",
+     "tryIt": "到 GitHub 頁面的 Download for macOS 下載，首次設定時會再下載約 3.2 GB 的 Gemma 模型。",
+     "warn": "Alpha 版，只支援 Apple 晶片與 macOS 27 以上。",
+     "language": "Swift",
+     "stars": 1794,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "starixs/StarDive",
+     "does": "用中文說話就能控制 Mac 或 Windows：請它指出按鈕在哪、先預演步驟，或授權它幫你點擊和打字，針對中文語音辨識做了優化。",
+     "forWho": "想用講中文操作電腦、打字不方便的人",
+     "tryIt": "到 GitHub 頁面依系統下載 Mac 版 DMG 或 Windows 版 EXE，安裝後登入帳號使用。",
+     "warn": "使用中國的雲端模型並按積分計費，會看你的螢幕並能代為點擊，請留意隱私。",
+     "language": "Python",
+     "stars": 541,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "ftooling/fcode",
+     "does": "用 Rust 寫的 AI 寫程式代理工具，有命令列、終端機介面和桌面版，支援 MCP，還能用 /swarm 讓多個代理同時分工。",
+     "forWho": "想找輕快、不靠 Node.js 的 AI 寫程式工具的人",
+     "tryIt": "Mac 可在終端機輸入 brew install ftooling/tap/fcode；Windows 有桌面版安裝檔。",
+     "warn": "需要自行設定 AI 模型的 API 金鑰。",
+     "language": "Rust",
+     "stars": 349,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "ndragun92/gamedev-craft",
+     "does": "一組給 AI 寫程式代理用的遊戲開發技能與準則，整理真實上架遊戲的經驗，讓 Claude Code 或 Codex 寫遊戲時少走冤枉路。",
+     "forWho": "用 AI 協助做遊戲、想讓它少犯新手錯的人",
+     "tryIt": "下載或 clone 這個 repo，打開想用的技能讀說明，再把 skills/ 裡那個資料夾整個複製到你的 AI 工具技能目錄。",
+     "language": "Python",
+     "stars": 336,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "zhu-j-faceonlive/Chotu-TTS",
+     "does": "只有約 1 MB 的串流文字轉語音模型，單一 CPU 核心就能跑出約 100 倍即時速度，可離線在 Python 或瀏覽器裡執行。",
+     "forWho": "想幫 AI 語音助理或小裝置加上離線語音的人",
+     "tryIt": "clone 下來後輸入 pip install -r requirements.txt 安裝套件，要當服務跑再裝 pip install fastapi uvicorn。",
+     "warn": "README 以英文語音為主，中文效果請自行測試。",
+     "language": "JavaScript",
+     "stars": 413,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "erfanzar/inferrax",
+     "does": "專為 Apple 晶片打造的 Rust 與 Metal 大型語言模型推論引擎，號稱約 23 GiB 記憶體就能跑 95B 的 MoE 模型。",
+     "forWho": "想在 Mac 本機跑大型開源模型的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "只支援 Apple 晶片 Mac，記憶體越大越好。",
+     "language": "Rust",
+     "stars": 316,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "V3sr/chonk.cpp",
+     "does": "替 llama.cpp 加上的 CUDA 擴充，把 MoE 模型常用的專家快取在顯示卡記憶體，並讓資料搬運和推論同時進行，跑大模型更快。",
+     "forWho": "用 NVIDIA 顯示卡在本機跑 MoE 模型的人",
+     "tryIt": "到 GitHub Releases 下載 v2.1.0，或照 README 用 curl 下載 install.sh 安裝。",
+     "warn": "需要 NVIDIA 顯示卡、CUDA 驅動與支援 AVX2 的 x86-64 CPU。",
+     "language": "Python",
+     "stars": 345,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "houlong-xiong/Harmonic-Reasoning",
+     "does": "機器人視覺語言動作模型的研究程式碼，讓機器人邊思考邊動作，不用等想完才行動，反應更即時。",
+     "forWho": "研究機器人學習或 VLA 模型的人",
+     "tryIt": "clone 後輸入 GIT_LFS_SKIP_SMUDGE=1 uv sync 安裝，再用 uv run 執行 scripts 裡的範例。",
+     "warn": "研究用程式，需要 GPU 與機器人資料集。",
+     "language": "Python",
+     "stars": 444,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "ubaada/kimodo-qwen-adapter",
+     "does": "讓 NVIDIA 的 kimodo 動作生成模型改用小小的 Qwen 0.6B 理解文字，下載量從約 16 GB 降到約 1.27 GB，用文字就能生成 3D 人物動畫。",
+     "forWho": "想用文字生成 3D 角色動作的人",
+     "tryIt": "照 README 用 pip install -r requirements.txt 安裝套件與 kimodo，再執行推論和骨架重新綁定的腳本。",
+     "warn": "需要 NVIDIA 顯示卡。",
+     "language": "Python",
+     "stars": 373,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "fabio-rovai/open-ontologies",
+     "does": "管理正式環境的知識本體（ontology）變更：先規劃、再套用、可回滾，附影響範圍報告和可重新驗證的證明，也能當 MCP 給 Claude 用。",
+     "forWho": "維護知識圖譜或資料語意模型的工程師",
+     "tryIt": "到 GitHub Releases 下載執行檔或用 Docker 映像；接 Claude 用 claude mcp add 指令加入。",
+     "language": "Rust",
+     "stars": 3564,
+     "gained": 38,
+     "since": "daily"
+    },
+    {
+     "repo": "google/adk-java",
+     "does": "Google 出的 Java 版 AI 代理開發工具包，用程式碼定義代理、工具和流程，並能評估與部署。",
+     "forWho": "想用 Java 寫 AI 代理的後端工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "通常要搭配 Gemini 等模型的 API 金鑰。",
+     "language": "Java",
+     "stars": 1830,
+     "gained": 2,
+     "since": "daily"
+    },
+    {
+     "repo": "agentscope-ai/agentscope-java",
+     "does": "打造能長時間執行、分散式的正式環境 AI 代理的 Java 框架，最新版支援 OpenAI Responses API 和 Anthropic 提示快取。",
+     "forWho": "要在企業 Java 系統裡放 AI 代理的工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需要自備 AI 模型的 API 金鑰。",
+     "language": "Java",
+     "stars": 6720,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "sudo-kw/wasmshake",
+     "does": "幫 WebAssembly 檔案做 tree-shaking，刪掉用不到的程式碼讓檔案變小，並提供 Vite、Rollup、esbuild 等打包工具外掛。",
+     "forWho": "網頁專案用到 WebAssembly、想縮小檔案的人",
+     "tryIt": "在專案裡輸入 npm i -D wasmshake，用法看 repo 裡的 guide.md。",
+     "language": "Odin",
+     "stars": 369,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "ktiays/UiUi",
+     "does": "仿 iOS UIKit 寫法的 C++20 跨平台介面框架，內建畫面、控制項、導覽、手勢、彈簧動畫和毛玻璃材質，可輸出 iOS、macOS、Android 和網頁。",
+     "forWho": "想用 C++ 一套程式做多平台介面的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "C++",
+     "stars": 428,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "elalish/manifold",
+     "does": "處理 3D 網格布林運算（聯集、差集、交集）的幾何函式庫，特點是結果不會破面，已被多款 CAD 與 3D 列印工具採用。",
+     "forWho": "開發 CAD、3D 列印或建模工具的工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "C++",
+     "stars": 2543,
+     "gained": 38,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "taylorotwell/tables",
+     "does": "像 Apple 備忘錄一樣簡潔的 Mac 原生試算表 App，打開就能列清單、算數字，還能接上 Claude 或 Codex 讓 AI 幫你填表。",
+     "forWho": "覺得 Excel 太重、只想快速記表格的 Mac 使用者",
+     "tryIt": "到 GitHub 頁面下載 Tables.zip，解壓縮後拖進「應用程式」資料夾。",
+     "warn": "只支援 macOS。",
+     "language": "Rust",
+     "stars": 323,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "nishant-Tiwari24/notype",
+     "does": "免費、注重隱私的語音聽寫工具，按下快捷鍵說話，文字就直接打進你正在用的 App。",
+     "forWho": "想用講的代替打字的 Mac 或 Linux 使用者",
+     "tryIt": "到 GitHub 頁面下載 Notype.dmg，拖進「應用程式」，第一次要按右鍵選「打開」；Linux 下載 .deb 用 sudo apt install 安裝。",
+     "language": "Swift",
+     "stars": 328,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "voice-cursor/open-voice-cursor",
+     "does": "開源的 Mac 語音控制工具，用說話操作電腦、輸入文字，主打反應快速。",
+     "forWho": "想動口不動手操作 Mac 的人",
+     "tryIt": "到 GitHub Releases 下載 Open Voice Cursor，打開磁碟映像檔後把 App 拖進「應用程式」。",
+     "warn": "需要開啟麥克風與輔助使用權限，v0.1.0 剛推出。",
+     "language": "Swift",
+     "stars": 413,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "freestylefly/WeChatBridge",
+     "does": "把自己的微信聊天紀錄一鍵轉到 AI 代理或 Obsidian 筆記，方便整理重點、搜尋和存檔。",
+     "forWho": "常用微信溝通、想把對話整理成筆記的人",
+     "tryIt": "Mac 版打開 DMG，把「微信流」拖進「應用程式」；Windows 版解壓後照目錄說明執行；另有 Android 測試版。",
+     "warn": "會讀取你的聊天紀錄，轉給雲端 AI 前請先想清楚隱私。",
+     "language": "Kotlin",
+     "stars": 2985,
+     "gained": 21,
+     "since": "daily"
+    },
+    {
+     "repo": "storytold/boxcraft",
+     "does": "用 Rust 寫的虛擬機管理工具，選好系統就能從 ISO 下載、驗證到安裝一路引導，用原生虛擬化在電腦裡多開一台作業系統。",
+     "forWho": "想在電腦裡試裝 Linux 等系統又怕麻煩的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "Rust",
+     "stars": 314,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "context-dot-dev/slopsans",
+     "does": "一套會在你打字時自動幫 AI 陳腔濫調畫底線的字型，提醒你哪些句子讀起來像 AI 寫的；也能在瀏覽器直接試。",
+     "forWho": "寫文章、想避免文字有 AI 腔的人",
+     "tryIt": "從 README 連結下載 SlopSans.ttf，打開後選「安裝」，在支援 OpenType 的編輯器換成這個字型。",
+     "warn": "只偵測英文寫作。",
+     "language": "Python",
+     "stars": 407,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "kevintngo/handcraft",
+     "does": "64 組雙手動畫（抓握、指物等），60 fps，可在瀏覽器預覽與匯出，也提供 Blender、glTF 和 Unreal Engine 5.9 用的資源庫。",
+     "forWho": "做 3D 動畫、遊戲或 VR 角色的人",
+     "tryIt": "在瀏覽器預覽匯出；用 Unreal 的話把 unreal/Plugins/Handcraft 複製進你的專案。",
+     "language": "JavaScript",
+     "stars": 443,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Return7-T/hd2d-world-builder",
+     "does": "給 AI 代理用的技能，從一句話描述開始，比較地圖布局、試走白模、做模型與貼圖，產出像《八方旅人》風格的 HD-2D 遊戲地圖。",
+     "forWho": "想用 AI 做像素加 3D 風格遊戲場景的人",
+     "tryIt": "到 GitHub Releases 下載 hd2d-world-builder.zip 技能安裝包，再照 SKILL.md 的主流程使用。",
+     "language": "JavaScript",
+     "stars": 337,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "ycwdjb599-hub/ThreadFit",
+     "does": "用 C++ 和 WebAssembly 寫的互動布料模擬，可在瀏覽器裡隨手剪布、試多層衣服，看風和慣性怎麼吹動布料。",
+     "forWho": "對物理模擬、服裝或遊戲特效好奇的人",
+     "tryIt": "下載 repo 的 study kit（約 179 MB），先讀 AGENTS.md 並跑範例檢查。",
+     "language": "C++",
+     "stars": 337,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "3merillon/mote",
+     "does": "用 WebGPU 把整個世界畫成高斯潑濺（Gaussian splats），直接從密度場生成，做出很有質感的 3D 場景。",
+     "forWho": "玩圖學、WebGPU 或 3D 生成藝術的人",
+     "tryIt": "clone 下來後輸入 npm install，再照 README 啟動。",
+     "warn": "需要支援 WebGPU 的瀏覽器。",
+     "language": "TypeScript",
+     "stars": 370,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "ycwdjb599-hub/anime-character-studio",
+     "does": "給 Codex 用的技能，把角色原畫和三視圖做成 Blender 裡可編輯的 3D 角色，附多角度檢查、轉面和表情測試。",
+     "forWho": "想把手繪角色變成 3D 模型的創作者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "需要 Codex 與 Blender。",
+     "language": "Python",
+     "stars": 319,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "21ar/open-ui",
+     "does": "精選真實產品裡的介面互動和動態效果，附設計指南，可直接參考按鈕、轉場、手勢等做法。",
+     "forWho": "做 App 或網頁介面、需要靈感的設計師和工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "Python",
+     "stars": 3573,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "LanRhyme/ReveriePaint",
+     "does": "以 Krita 核心引擎打造的 Android 原生繪畫 App，在平板上就有專業筆刷和圖層，還支援外掛與素材包。",
+     "forWho": "用 Android 平板畫畫的人",
+     "tryIt": "照 GitHub 頁面 README 的 Download Channels 下載，使用說明在 User Guide。",
+     "warn": "只支援 Android。",
+     "language": "Kotlin",
+     "stars": 549,
+     "gained": 13,
+     "since": "daily"
+    },
+    {
+     "repo": "adhikary97/RingScope",
+     "does": "用藍牙直接讀取 Oura Ring 4 資料的 iPhone 儀表板，資料只存在手機本機，可看即時心率等數據。",
+     "forWho": "戴 Oura 戒指、想自己掌握數據的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "非官方 App，只支援 Oura Ring 4，需自行編譯安裝。",
+     "language": "Swift",
+     "stars": 421,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "nova-video-player/aos-AVP",
+     "does": "NOVA 開源影片播放器的主程式碼，可播放手機、隨身碟和家中 NAS 上的影片，自動抓片名海報，手機和 Android TV 都能用。",
+     "forWho": "想要無廣告播放器管理自家影片的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "language": "HTML",
+     "stars": 4905,
+     "gained": 3,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "kalil0321/reverse-api-engineer",
+   "title": "一分鐘看懂：讓 AI 把任何網站變成你的 API（英文）",
+   "source": "Jonathan AI - The Lazy Leader",
+   "yt": "HT0JLaHInII"
+  },
+  {
+   "repo": "google/adk-java",
+   "title": "跟著 Google 雲端講師用 Java 寫出第一個 AI 代理（英文）",
+   "source": "Cloud with Karl",
+   "yt": "7ZM3jP80fOg"
+  },
+  {
+   "repo": "agentscope-ai/agentscope-java",
+   "title": "微軟 Java 團隊示範 AgentScope 打造企業 AI 代理（英文）",
+   "source": "Microsoft for Java Developers",
+   "yt": "t2-z1JmpOLk"
+  },
+  {
+   "repo": "nova-video-player/aos-AVP",
+   "title": "免費開源的 Infuse 替代品：NOVA 播放器實測（中文）",
+   "source": "工匠先森",
+   "yt": "SN7BbAiVObE"
+  },
+  {
+   "repo": "elalish/manifold",
+   "title": "Manifold 幾何核心接上網頁 CAD 平台的實際展示（英文）",
+   "source": "bitbybit dev",
+   "yt": "kFB-XwS79ws"
+  }
+ ]
+}
