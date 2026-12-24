@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-24T23:07:23.170Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "conorbronsdon/avoid-ai-writing",
+     "does": "一個 AI 代理技能，幫你檢查文章裡「很像 AI 寫的」句型與用詞，並改寫成比較自然的人話。",
+     "forWho": "常用 AI 幫忙寫文章、又怕被看出來的人",
+     "tryIt": "在 Claude Code 用 /plugin marketplace add conorbronsdon/avoid-ai-writing 加入後安裝",
+     "language": "JavaScript",
+     "stars": 7028,
+     "gained": 106,
+     "since": "daily"
+    },
+    {
+     "repo": "open-gsd/gsd-core",
+     "does": "讓 AI 寫程式代理先寫規格、再分步實作與驗證的工作流程，減少 AI 一路亂改的情況。",
+     "forWho": "用 Claude Code 做較大功能、想要流程更穩的人",
+     "tryIt": "在專案資料夾的終端機輸入 npx @opengsd/gsd-core@latest",
+     "language": "JavaScript",
+     "stars": 12568,
+     "gained": 26,
+     "since": "daily"
+    },
+    {
+     "repo": "jazzenchen/agent-hud-open",
+     "does": "把 Claude Code、Codex 等 20 多種 AI 代理的額度、用量和工作階段集中在一個小面板，有請求時一鍵回應。",
+     "forWho": "同時開好幾個 AI 寫程式代理的人",
+     "tryIt": "Mac 用 brew install --cask jazzenchen/tap/agent-hud，或有 Node.js 時輸入 npx @agenthud/install",
+     "warn": "會讀取各代理的工作階段資料，安裝前先看清楚權限",
+     "language": "Rust",
+     "stars": 1867,
+     "gained": 167,
+     "since": "daily"
+    },
+    {
+     "repo": "Thysrael/Horizon",
+     "does": "自己的 AI 新聞雷達：從你選的來源抓新聞，每天產生中英文的重點簡報。",
+     "forWho": "想每天看一份客製化新聞摘要的人",
+     "tryIt": "到 GitHub Releases 下載最新版，照 GitHub 頁面 README 的安裝說明設定來源",
+     "warn": "需要自備 AI 模型的 API 金鑰",
+     "language": "Python",
+     "stars": 16891,
+     "gained": 360,
+     "since": "daily"
+    },
+    {
+     "repo": "makecindy/cindy",
+     "does": "開源、開箱即用的桌面 AI 代理，幫你操作電腦完成交代的工作，例如整理檔案、查資料。",
+     "forWho": "想試試 AI 代理但不想自己架設的人",
+     "tryIt": "到官網 cindy.app/download 下載桌面版",
+     "warn": "會操作你的電腦；部分服務需付費",
+     "language": "TypeScript",
+     "stars": 11518,
+     "gained": 66,
+     "since": "daily"
+    },
+    {
+     "repo": "adaptyteam/paywall-expert",
+     "does": "Claude Code 技能，用業界付費牆數據幫 App 開發者判斷定價或付費牆改版該上線、暫緩還是撤回。",
+     "forWho": "在做訂閱制 App、煩惱定價的開發者",
+     "tryIt": "Codex、Cursor 等代理輸入 npx skills add adaptyteam/paywall-expert；Claude Code 用 /plugin 安裝",
+     "warn": "數據只涵蓋 App Store",
+     "language": "Python",
+     "stars": 1071,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "google-gemini/demolab",
+     "does": "Google 公開做 Gemini 示範時用的技能、提示詞和腳本，例如深度研究、前端設計、視差圖片效果。",
+     "forWho": "想學別人怎麼把 AI 做成漂亮示範的人",
+     "tryIt": "終端機輸入 npx skills add google-gemini/demolab --skill deep-research（可換其他技能名）",
+     "warn": "多數技能需要 Gemini API 金鑰",
+     "language": "JavaScript",
+     "stars": 9345,
+     "gained": 550,
+     "since": "daily"
+    },
+    {
+     "repo": "n8n-io/n8n",
+     "does": "用拖拉方塊做自動化流程，串接 400 多種服務並加入 AI 步驟，例如收到信就摘要後丟到聊天群組。",
+     "forWho": "想把重複的工作自動化的人",
+     "tryIt": "有 Docker 的話輸入 docker run -it --rm --name n8n -p 5678:5678 docker.n8n.io/n8nio/n8n，再開瀏覽器",
+     "warn": "商業使用要注意授權條款",
+     "language": "TypeScript",
+     "stars": 215415,
+     "gained": 139,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "OpenBMB/VoxCPM",
+     "does": "VoxCPM2 語音合成模型，可多語言唸稿、用文字描述設計新聲音，也能模仿一段錄音的音色。",
+     "forWho": "想做配音、有聲書或語音助理的人",
+     "tryIt": "終端機輸入 pip install voxcpm，照 README 範例產生第一段語音",
+     "warn": "建議有獨立顯示卡；複製他人聲音要取得同意",
+     "language": "Python",
+     "stars": 44612,
+     "gained": 104,
+     "since": "daily"
+    },
+    {
+     "repo": "docling-project/docling",
+     "does": "把 PDF、Word、簡報等文件轉成乾淨的 Markdown 或 JSON，表格和版面也能保留，方便餵給 AI。",
+     "forWho": "要讓 AI 讀大量文件的人",
+     "tryIt": "終端機輸入 pip install docling，再照 README 用一行指令轉換檔案",
+     "language": "Python",
+     "stars": 72407,
+     "gained": 47,
+     "since": "daily"
+    },
+    {
+     "repo": "confident-ai/deepeval",
+     "does": "像寫單元測試一樣替 AI 聊天機器人或 RAG 系統打分數，檢查答案是否正確、有沒有亂編。",
+     "forWho": "在開發 AI 應用、要確保品質的工程師",
+     "tryIt": "終端機輸入 pip install -U deepeval",
+     "warn": "部分評分方式需要呼叫付費模型 API",
+     "language": "Python",
+     "stars": 20466,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "google-deepmind/mujoco",
+     "does": "DeepMind 維護的物理模擬器，模擬機器人關節、碰撞與接觸，是機器人與強化學習研究常用工具。",
+     "forWho": "研究機器人、強化學習的學生和研究者",
+     "tryIt": "終端機輸入 pip install mujoco，或到 GitHub Releases 下載已編譯版本",
+     "language": "C++",
+     "stars": 19245,
+     "gained": 42,
+     "since": "daily"
+    },
+    {
+     "repo": "sgl-project/sglang-omni",
+     "does": "高效能的多模態 AI 推論引擎，能同時處理語音、文字等輸入輸出，也附 Mac 語音輸入工具 Voxt。",
+     "forWho": "要自己部署語音 AI 模型的工程師",
+     "tryIt": "終端機輸入 uv pip install --prerelease=allow \"sglang-omni==0.3.0\"",
+     "warn": "伺服器端需要高階顯示卡",
+     "language": "Python",
+     "stars": 2421,
+     "gained": 37,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "anthropics/sandbox-runtime",
+     "does": "不用容器就能在作業系統層級限制程式能讀哪些檔案、能連哪些網路，適合把 AI 代理或陌生指令關起來跑。",
+     "forWho": "讓 AI 代理執行指令、擔心安全的開發者",
+     "tryIt": "終端機輸入 npm install -g @anthropic-ai/sandbox-runtime，再用 srt 指令包住要跑的程式",
+     "warn": "支援 macOS 與 Linux",
+     "language": "TypeScript",
+     "stars": 8340,
+     "gained": 429,
+     "since": "daily"
+    },
+    {
+     "repo": "pydantic/monty",
+     "does": "用 Rust 寫的安全 Python 沙盒，讓 AI 產生的 Python 程式碼在隔離環境裡快速執行。",
+     "forWho": "要讓 AI 執行程式碼的應用開發者",
+     "tryIt": "Python 專案輸入 uv add pydantic-monty，JavaScript 專案輸入 npm install @pydantic/monty",
+     "warn": "只支援部分 Python 功能",
+     "language": "Rust",
+     "stars": 9838,
+     "gained": 124,
+     "since": "daily"
+    },
+    {
+     "repo": "microsoft/playwright",
+     "does": "用程式自動操作 Chromium、Firefox、WebKit 瀏覽器做網頁測試，現在也有給 AI 代理用的 CLI 和 MCP。",
+     "forWho": "寫網頁、要做自動化測試的人",
+     "tryIt": "網頁專案裡輸入 npm init playwright@latest；給 AI 代理用則輸入 npx @playwright/mcp@latest",
+     "language": "TypeScript",
+     "stars": 103352,
+     "gained": 119,
+     "since": "daily"
+    },
+    {
+     "repo": "onlook-dev/onlook",
+     "does": "給設計師用的視覺化編輯器：在畫面上直接點選、拖曳調整網頁樣式，背後同步改成真正的程式碼，也能叫 AI 幫忙改。",
+     "forWho": "懂設計、想直接改網頁成品的人",
+     "tryIt": "到 onlook.com/install 下載 macOS 或 Windows 桌面版",
+     "language": "TypeScript",
+     "stars": 28644,
+     "gained": 85,
+     "since": "daily"
+    },
+    {
+     "repo": "rclone/rclone",
+     "does": "命令列工具，在電腦和 Google Drive、Dropbox、OneDrive、S3 等雲端空間之間同步、搬移、備份檔案。",
+     "forWho": "有多個雲端硬碟要備份或搬家的人",
+     "tryIt": "到 rclone.org/downloads 下載，再照 README 用 rclone config 設定雲端帳號",
+     "language": "Go",
+     "stars": 61929,
+     "gained": 199,
+     "since": "weekly"
+    },
+    {
+     "repo": "podman-container-tools/podman",
+     "does": "管理容器的工具，指令和 docker 幾乎一樣，但不需要常駐的背景服務，也能不用管理員權限執行。",
+     "forWho": "想找 Docker 替代品的開發者",
+     "tryIt": "照 GitHub 頁面 README 的 Downloads 說明安裝，之後用 podman run 取代 docker run",
+     "language": "Go",
+     "stars": 33604,
+     "gained": 89,
+     "since": "weekly"
+    },
+    {
+     "repo": "binwiederhier/ntfy",
+     "does": "用一行 curl 指令就能推播通知到手機或電腦，例如備份跑完、伺服器出錯時通知你。",
+     "forWho": "想讓腳本或伺服器主動通知自己的人",
+     "tryIt": "手機到 App Store 或 Google Play 安裝 ntfy，訂閱一個主題名稱後用 curl 發訊息到該主題",
+     "warn": "用公開伺服器時主題名稱要取得難猜",
+     "language": "Go",
+     "stars": 36309,
+     "gained": 22,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "rime/weasel",
+     "does": "小狼毫，Rime 輸入法的 Windows 版，可以裝注音、倉頡、拼音等方案，詞庫和外觀都能自訂。",
+     "forWho": "想要乾淨、可自訂中文輸入法的 Windows 使用者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明下載安裝程式",
+     "warn": "只支援 Windows；進階設定要改設定檔",
+     "language": "C++",
+     "stars": 8664,
+     "gained": 21,
+     "since": "daily"
+    },
+    {
+     "repo": "utmapp/UTM",
+     "does": "在 Mac 或 iPad 上跑虛擬機，可以安裝 Windows、Linux 等其他作業系統。",
+     "forWho": "Mac 上偶爾需要用 Windows 或 Linux 的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明下載 Mac 版",
+     "warn": "iOS 版安裝較麻煩；效能依晶片而定",
+     "language": "Swift",
+     "stars": 37595,
+     "gained": 68,
+     "since": "daily"
+    },
+    {
+     "repo": "amir1376/ab-download-manager",
+     "does": "桌面下載管理工具，把大檔案分段同時下載加快速度，可以排程、暫停續傳並分類整理。",
+     "forWho": "常下載大檔案的人",
+     "tryIt": "到專案網站 abdownloadmanager.com 下載",
+     "language": "Kotlin",
+     "stars": 20050,
+     "gained": 24,
+     "since": "daily"
+    },
+    {
+     "repo": "opengeos/RustGIS",
+     "does": "用 Rust 寫的免費地理資訊系統，可在桌面或瀏覽器開啟地圖圖層、做空間分析和輸出地圖。",
+     "forWho": "做地圖、都市規劃或地理研究的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明下載桌面版，或用瀏覽器版",
+     "language": "Rust",
+     "stars": 3635,
+     "gained": 81,
+     "since": "daily",
+     "demo": "XFhqlSiKn6U"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "k4yt3x/video2x",
+     "does": "用機器學習把低解析度影片放大成高畫質，也能補幀讓畫面更流暢，有圖形介面。",
+     "forWho": "想修復舊影片或動畫畫質的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 安裝檔，Linux 可用 AppImage",
+     "warn": "需要支援 Vulkan 的顯示卡，處理很花時間",
+     "language": "C++",
+     "stars": 23264,
+     "gained": 21,
+     "since": "daily",
+     "demo": "mGEfasQl2Zo"
+    },
+    {
+     "repo": "islandmed/SculptForge",
+     "does": "免費的 3D 雕塑軟體，可捏出高面數模型、上色，內建 AI 從圖片或文字生成 3D，還能輸出到遊戲引擎。",
+     "forWho": "想入門 3D 建模或做遊戲角色的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 安裝檔或 macOS 的 dmg",
+     "language": "C++",
+     "stars": 918,
+     "gained": 16,
+     "since": "daily"
+    },
+    {
+     "repo": "pixijs/pixijs",
+     "does": "高效能的網頁 2D 繪圖引擎，用 WebGPU 或 WebGL 做網頁遊戲、互動動畫和資料視覺化。",
+     "forWho": "想用 JavaScript 做網頁小遊戲的人",
+     "tryIt": "網頁專案裡輸入 npm install pixi.js，照 README 範例畫出第一個圖",
+     "language": "TypeScript",
+     "stars": 49309,
+     "gained": 151,
+     "since": "weekly"
+    },
+    {
+     "repo": "Meenic/firing-order",
+     "does": "在終端機裡「開車」的小玩具，每台引擎的聲音都是 C++ 即時模擬出來的，可以踩油門、換檔聽聲音變化。",
+     "forWho": "喜歡車子或對聲音合成好奇的人",
+     "tryIt": "到 GitHub Releases 下載你系統的檔案並解壓縮",
+     "warn": "Linux、macOS 要用支援按鍵放開事件的終端機，如 kitty、Ghostty",
+     "language": "C++",
+     "stars": 328,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "Ranchero-Software/NetNewsWire",
+     "does": "免費的 RSS 閱讀器，把你追蹤的網站和部落格新文章集中在一起，沒有廣告和演算法。",
+     "forWho": "想自己決定看什麼新聞、部落格的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，iPhone 版可在 App Store 搜尋 NetNewsWire",
+     "language": "Swift",
+     "stars": 10639,
+     "gained": 5,
+     "since": "daily"
+    },
+    {
+     "repo": "RamazanKara/nightjar",
+     "does": "用手機、平板或電視串流遊玩電腦上的遊戲，延遲低、支援手把和 HDR，搭配 Sunshine 等主機端使用。",
+     "forWho": "想躺在沙發用手機玩電腦遊戲的人",
+     "tryIt": "在 Google Play 安裝，電腦端先裝好 Sunshine 或 Apollo 等主機程式",
+     "warn": "手機端目前以 Android 為主",
+     "language": "Rust",
+     "stars": 475,
+     "gained": 28,
+     "since": "daily"
+    },
+    {
+     "repo": "mavlink/qgroundcontrol",
+     "does": "無人機地面站軟體，規劃航線、即時看飛行資訊、調整參數，支援 PX4 和 ArduPilot 飛控。",
+     "forWho": "玩自組無人機或做空拍任務的人",
+     "tryIt": "到 GitHub Releases 頁面下載對應系統的版本",
+     "language": "C++",
+     "stars": 5215,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "pengchujin/aerial-tv",
+     "does": "仿 tvOS 設計的開源 Android TV 桌面，取代電視原本塞滿廣告的主畫面。",
+     "forWho": "受不了電視開機廣告的 Android TV 使用者",
+     "tryIt": "下載 aerial-standard.apk 安裝到電視（Android 5.0 以上），細節照 README",
+     "warn": "主要針對中國市場電視；需開啟 ADB 偵錯",
+     "language": "Kotlin",
+     "stars": 15378,
+     "gained": 75,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "karakeep-app/karakeep",
+     "does": "自架的「什麼都收藏」App：存網址、筆記和圖片，AI 自動加標籤，還能全文搜尋。",
+     "forWho": "收藏太多連結找不到、想自己保管資料的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明用 Docker 架設",
+     "warn": "AI 標籤需要設定模型 API 或本地模型",
+     "language": "TypeScript",
+     "stars": 31466,
+     "gained": 69,
+     "since": "daily"
+    },
+    {
+     "repo": "ulsklyc/yuvomi",
+     "does": "自架的家庭管理 App，把待辦、行事曆、預算、菜單、購物清單和健康紀錄放在同一個網頁 App 裡。",
+     "forWho": "想全家共用一套生活管理工具的人",
+     "tryIt": "用 curl 下載 README 裡的 docker-compose.yml 和 .env.example，再用 Docker 啟動；NAS 可從 App 商店安裝",
+     "language": "JavaScript",
+     "stars": 2708,
+     "gained": 25,
+     "since": "daily"
+    },
+    {
+     "repo": "directus/directus",
+     "does": "把現有資料庫變成好用的後台管理介面，並自動產生 API，非工程師也能編輯資料。",
+     "forWho": "要幫網站或 App 做後台的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，用 Docker 或 npm 架設",
+     "language": "TypeScript",
+     "stars": 39433,
+     "gained": 379,
+     "since": "weekly"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "n8n-io/n8n",
+   "title": "n8n 從零開始：用 Docker 架好免費自動化平台",
+   "source": "盧盈良",
+   "yt": "rnYxDVsjyKg"
+  },
+  {
+   "repo": "rclone/rclone",
+   "title": "rclone 實戰：設定指令一次搞懂，把資料備份到 OneDrive",
+   "source": "阿德的電腦資訊分享",
+   "yt": "b0qd36HsICA"
+  },
+  {
+   "repo": "utmapp/UTM",
+   "title": "M1 Mac 免費裝 Windows 11：UTM 虛擬機安裝全程示範",
+   "source": "跟著熊爸學開車",
+   "yt": "OW2AgOQPvgc"
+  },
+  {
+   "repo": "rime/weasel",
+   "title": "小狼毫輸入法怎麼裝？Windows 10 安裝步驟一次看",
+   "source": "Nien-Po Chen",
+   "yt": "9BlW2Swq7Q8"
+  },
+  {
+   "repo": "karakeep-app/karakeep",
+   "title": "收藏控必看：Karakeep 自架書籤 App 功能導覽（英文）",
+   "source": "Tailscale",
+   "yt": "cCC3PSBCkqk"
+  },
+  {
+   "repo": "docling-project/docling",
+   "title": "4 分鐘裝好 Docling，把 PDF 轉成 AI 讀得懂的格式（英文）",
+   "source": "OverClocked",
+   "yt": "6MiV393pel0"
+  },
+  {
+   "repo": "binwiederhier/ntfy",
+   "title": "自架 ntfy 推播伺服器，讓手機收到自己的通知（英文）",
+   "source": "sass drew",
+   "yt": "wDJDiAYZ3H0"
+  },
+  {
+   "repo": "microsoft/playwright",
+   "title": "5 分鐘寫出第一個 Playwright 自動化網頁測試（英文）",
+   "source": "Snippet Coder",
+   "yt": "kj64y-Vg-u4"
+  }
+ ]
+}
