@@ -138,25 +138,34 @@ function driver(PLAY) {
     };
     // Results = visible blocks with an id that hold numbers or a drawing and no controls.
     const results = () => { const o = {}; document.querySelectorAll('[id]').forEach(e => { if (seen(e) && !isField(e) && !e.closest('label,button') && !e.querySelector('button,input,select,textarea') && (/\d/.test(e.textContent) || e.querySelector('svg *') || e.ownerSVGElement || e.tagName === 'svg')) o[e.id] = e.innerHTML; }); return o; };
+    const hints = () => (document.body.innerText.match(/再按|再.{0,6}一次|重新/g) || []).length;
     const keys = () => controls().filter(isField).map(e => e.id || name(e) + e.value);
     for (const key of keys()) {
       const get = () => controls().filter(isField).find(e => (e.id || name(e) + e.value) === key);
       // In a step-by-step demo the field may be on an earlier step: go back until it shows.
       const reveal = async () => { for (let i = 0; i < 4 && !get(); i++) { const b = buttons().find(isBack); if (!b) break; press(b); await sleep(60); } return get(); };
       let el = await reveal(); if (!el || (el.type === 'radio' && el.checked)) continue;
-      const n = name(el), keep = val(el); all.add(n); let live = false, late = false;
+      const n = name(el), keep = val(el); all.add(n); let live = false, late = false; const part = new Set();
+      const rest = () => [...document.querySelectorAll('input,select,textarea')].filter(e => e !== el).map(val).join('|');
       const back = async () => { el = await reveal(); if (el && el.type !== 'radio' && val(el) !== keep) set(el, keep); return el; };
       for (const v of others(el)) {
         // Same buttons, same random numbers, old value then new value: any difference is this field's doing.
         await back(); await mains(); if (!await back()) { worked.add(n); break; }
-        const old = await mains(); if (!await back()) { worked.add(n); break; }
-        const before = await settle(), shown = results(), s0 = sans(val(el)); set(el, v); const after = await settle();
+        const old = await mains(), oldRest = rest(); if (!await back()) { worked.add(n); break; }
+        const before = await settle(), shown = results(), hints0 = hints(), s0 = sans(val(el)); set(el, v); const after = await settle();
         if (after !== before && sans(val(el)) !== s0) live = true;
+        const fresh = results(), hinted = hints() > hints0;
         checkView('把 ' + n + ' 改成 ' + v + ' 後');
-        const now = await mains(); checkView('把 ' + n + ' 改成 ' + v + ' 再按按鈕後');
+        const now = await mains(), nowRest = rest(); checkView('把 ' + n + ' 改成 ' + v + ' 再按按鈕後');
         for (let i = 0; i < Math.min(old.length, now.length); i += 2) if (old[i] !== now[i]) { worked.add(n); if (Object.keys(shown).some(k => k in now[i + 1] && k in old[i + 1] && old[i + 1][k] !== now[i + 1][k])) late = true; }
+        // Each result on its own: one that moves must not hide another that stays old. Only the last screen counts,
+        // because an earlier button may have shown something else in the same place. A button that fills in other fields
+        // itself ("find the best price") explains the difference, so nothing is stale then.
+        const a = old[old.length - 1] || {}, b = now[now.length - 1] || {};
+        if (!hinted && oldRest === nowRest) Object.keys(shown).forEach(k => { if (fresh[k] === shown[k] && k in a && k in b && a[k] !== b[k]) part.add(k); });
         if (el.type === 'checkbox' || el.type === 'radio') break;
       }
+      if (live && part.size) note('改了之後，只有一部分結果更新，其他還是舊的', n + '沒帶動 #' + [...part].join('、#'));
       if (live) worked.add(n); else if (late) { worked.add(n); stale.add(n); }
       await back();
     }
@@ -232,9 +241,15 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === join(process.argv[1]))
     const ui = '<p>情境</p><label for="n">數量</label><input id="n" type="number" min="1" max="9" value="2"><button id="go">計算</button><button id="rs">重來</button><p id="o"></p>';
     const js = b => ui + `<script>(function(){const $=i=>document.getElementById(i);${b}})()</script>`;
     const good = js("const f=()=>{$('o').textContent='總共 '+$('n').value*30+' 元'};$('go').onclick=f;$('n').oninput=()=>{if($('o').textContent)f()};$('rs').onclick=()=>{$('n').value=2;$('o').textContent=''}");
+    // Two results: #o always follows the field, #q only when the change handler also does `extra`.
+    const two = extra => js("const f=()=>{$('o').textContent='總共 '+$('n').value*30+' 元'},g=()=>{$('q').textContent='一年 '+$('n').value*360+' 元';$('h').textContent=''};f();$('go').onclick=g;$('n').oninput=()=>{f();" + extra + "};$('rs').onclick=()=>{$('n').value=2;f();$('q').textContent='';$('h').textContent=''}").replace('<p id="o"></p>', '<p id="o"></p><p id="q"></p><p id="h"></p>');
     const cases = [['好的模擬', good, null, null], ['演示步驟正確', good, [{ feature: '算', do: [['數量', '3'], '計算'], see: '總共 90 元' }], null],
       ['演示結果不符', good, [{ feature: '算', do: ['計算'], see: '總共 90 元' }], '核心功能演不出來'],
       ['舊結果沒更新', js("$('go').onclick=()=>{$('o').textContent='總共 '+$('n').value*30+' 元'};$('rs').onclick=()=>{$('n').value=2;$('o').textContent=''}"), null, '舊結果沒更新'],
+      ['只更新一部分', two(''), null, '只有一部分結果更新'],
+      ['兩個結果都更新', two("if($('q').textContent)g();"), null, null],
+      ['按鈕自己會改欄位', js("const f=()=>{$('o').textContent='共 '+$('n').value*30+' 元，用 '+$('m').value+' 天'};f();$('n').oninput=$('m').oninput=f;$('go').onclick=()=>{$('m').value=10-$('n').value;f();$('q').textContent='建議 '+$('m').value+' 天'};$('rs').onclick=()=>{$('n').value=2;$('m').value=5;f();$('q').textContent=''}").replace('<p id="o">', '<label for="m">天數</label><input id="m" type="number" min="1" max="20" value="5"><p id="q"></p><p id="o">'), null, null],
+      ['沒更新但有提示', two("if($('q').textContent)$('h').textContent='條件改了，請再按一次計算';"), null, null],
       ['按鈕沒反應', js("$('rs').onclick=()=>{$('n').value=2;$('o').textContent='好'}"), null, '沒有任何反應'],
       ['程式出錯', js("$('go').onclick=()=>{nope()};$('rs').onclick=()=>{$('n').value=2}"), null, '程式出錯'],
       ['壞掉的值', js("$('go').onclick=()=>{$('o').textContent=parseInt($('n').value)*30};$('rs').onclick=()=>{$('n').value=2}"), null, '壞掉的值']];
