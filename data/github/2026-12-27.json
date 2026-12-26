@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-27",
+ "generated": "2026-12-26T23:06:19.627Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "gptme/gptme",
+     "does": "在終端機裡跑的 AI 代理，能幫你寫程式、下指令、上網查資料，還能做成會記住事情、長期自己工作的個人代理。",
+     "forWho": "習慣用終端機、想要自己掌控 AI 代理的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，Releases 頁面有各版本更新說明。",
+     "warn": "需要自備 OpenAI、Anthropic 等 AI 服務的 API 金鑰，會直接在你的電腦執行指令。",
+     "language": "Python",
+     "stars": 4591,
+     "gained": 24,
+     "since": "daily"
+    },
+    {
+     "repo": "LodyAI/Lody",
+     "does": "把 Claude Code、Codex 等寫程式 AI 集中在一個工作區，用 Git worktree 讓多個代理平行開工，手機和電腦都能接著看進度。",
+     "forWho": "同時開好幾個 AI 寫程式代理、想統一管理的人",
+     "tryIt": "到 lody.ai/download 下載，macOS 也可在終端機輸入 brew install --cask lody，裝好後登入。",
+     "warn": "需要註冊帳號登入，並另外準備 Claude Code 或 Codex 等工具。",
+     "language": "TypeScript",
+     "stars": 2209,
+     "gained": 82,
+     "since": "daily"
+    },
+    {
+     "repo": "alphaXiv/OpenResearch",
+     "does": "把寫程式用的 AI 代理變成研究助理，幫你找論文、讀資料、跑實驗並整理成研究筆記。",
+     "forWho": "做研究、常要讀論文又想交給 AI 先跑一輪的人",
+     "tryIt": "官方建議下載 OpenResearch 桌面版，或在終端機輸入 curl -LsSf https://openresearch.sh/install.sh | sh。",
+     "warn": "需要搭配既有的 AI 寫程式代理與其付費方案或 API 金鑰。",
+     "language": "Rust",
+     "stars": 9319,
+     "gained": 184,
+     "since": "daily"
+    },
+    {
+     "repo": "mattprusak/autoresearch-genealogy",
+     "does": "給 Claude 用的族譜研究工具包，有提示詞、資料夾範本和檔案館查找指南，還能替族譜每一步證據打分數，告訴你先補哪一段。",
+     "forWho": "想整理家族族譜、追查祖先資料的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add mattprusak/autoresearch-genealogy 再安裝外掛。",
+     "language": "Python",
+     "stars": 1692,
+     "gained": 49,
+     "since": "daily"
+    },
+    {
+     "repo": "Bennettxai/FounderOS",
+     "does": "一人公司的指揮中心，把溝通、銷售漏斗、社群、財務和 AI 代理排成一個個部門，在同一個儀表板上管理。",
+     "forWho": "一個人經營小公司或副業、想用 AI 分工的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，macOS 需先用 brew 裝好 node、go、postgresql 等工具。",
+     "warn": "安裝步驟多、需要多種開發工具，適合有技術底子的人。",
+     "language": "TypeScript",
+     "stars": 2413,
+     "gained": 103,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "opendatalab/MinerU",
+     "does": "把 PDF、Word、PPT 這類排版複雜的文件轉成乾淨的 Markdown 或 JSON，表格、公式和版面都盡量保留，方便丟給 AI 讀。",
+     "forWho": "要把大量文件餵給 AI 或做知識庫的人",
+     "tryIt": "照 README 用 pip install uv 建好環境安裝後，執行 mineru-kit parse 轉檔。",
+     "warn": "第一次執行會下載模型，檔案較大。",
+     "language": "Python",
+     "stars": 86261,
+     "gained": 51,
+     "since": "daily"
+    },
+    {
+     "repo": "UKGovernmentBEIS/inspect_ai",
+     "does": "英國 AI 安全研究所開發的大型語言模型評測框架，可以自己寫題庫和評分方式，測模型的能力與安全性。",
+     "forWho": "要比較或檢驗 AI 模型表現的研究者與工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，開發版可在專案資料夾輸入 uv sync --locked。",
+     "warn": "需要會寫 Python，測商用模型要自備 API 金鑰。",
+     "language": "Python",
+     "stars": 3674,
+     "gained": 19,
+     "since": "daily"
+    },
+    {
+     "repo": "Ikaleio/dubias",
+     "does": "檢測一個 AI API 背後實際跑的是哪個模型，用指紋比對揪出「掛羊頭賣狗肉」的轉售服務，有網頁版和命令列版。",
+     "forWho": "買了第三方 AI API、想確認貨真價實的人",
+     "tryIt": "終端機輸入 npx lmfpd@latest -b 你的API網址 -k 你的金鑰 -m 模型名稱 開始檢測。",
+     "warn": "檢測時會用你的 API 金鑰送出請求，會消耗額度。",
+     "language": "TypeScript",
+     "stars": 7851,
+     "gained": 2773,
+     "since": "weekly"
+    },
+    {
+     "repo": "78/xiaozhi-esp32",
+     "does": "用便宜的 ESP32 開發板做出能即時語音對話的 AI 小裝置，可做陪伴機器人、AI 玩具，也支援用 MCP 控制其他設備。",
+     "forWho": "喜歡動手做硬體、想做會說話 AI 玩具的人",
+     "tryIt": "已有開發板的話，到官方文件依板子型號找韌體下載燒錄；要自己編譯需裝 ESP-IDF v6.0.1 以上。",
+     "warn": "需要購買支援的 ESP32 開發板，預設連線中國的後端服務。",
+     "language": "C++",
+     "stars": 35123,
+     "gained": 51,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "PrefectHQ/fastmcp",
+     "does": "用 Python 快速寫出 MCP 伺服器和用戶端，幾行程式就能讓 Claude 等 AI 呼叫你自己的工具或資料。",
+     "forWho": "想把自己的服務接給 AI 助理用的 Python 開發者",
+     "tryIt": "在 Python 專案裡輸入 uv add fastmcp，照 README 範例寫第一個工具。",
+     "language": "Python",
+     "stars": 29132,
+     "gained": 10,
+     "since": "daily"
+    },
+    {
+     "repo": "89luca89/distrobox",
+     "does": "在 Linux 終端機裡開出任何一種發行版的環境，例如在 Fedora 上用 Ubuntu 的套件，軟體互不干擾又能共用家目錄。",
+     "forWho": "用 Linux、常被套件相容問題卡住的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "只支援 Linux，需要先裝好 Podman 或 Docker。",
+     "language": "Go",
+     "stars": 13310,
+     "gained": 64,
+     "since": "daily"
+    },
+    {
+     "repo": "dgunning/edgartools",
+     "does": "用 Python 讀取美國 SEC 的上市公司財報與申報文件，10-K、8-K、內部人持股、13F 都能直接拿成整齊的資料。",
+     "forWho": "研究美股、想自己抓財報資料分析的人",
+     "tryIt": "終端機輸入 pip install edgartools，想讓 AI 助理用的話裝 pip install \"edgartools[ai]\"。",
+     "language": "Python",
+     "stars": 3052,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "realm/SwiftLint",
+     "does": "自動檢查 Swift 程式碼的寫法是否符合規範，在 Xcode 裡直接標出問題，部分還能一鍵修正。",
+     "forWho": "開發 iPhone 或 Mac App、想統一程式風格的人",
+     "tryIt": "macOS 終端機輸入 brew install swiftlint，再到專案資料夾執行 swiftlint。",
+     "warn": "只適用 Swift 專案。",
+     "language": "Swift",
+     "stars": 19828,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "checkstyle/checkstyle",
+     "does": "檢查 Java 程式碼是否符合 Google 或 Sun 等撰寫規範，可接在建置流程或命令列執行，規則能自己調整。",
+     "forWho": "帶 Java 團隊、想讓大家寫法一致的人",
+     "tryIt": "到 GitHub Releases 下載最新版，用命令列對程式碼資料夾執行檢查。",
+     "warn": "需要先安裝 Java。",
+     "language": "Java",
+     "stars": 9698,
+     "gained": 2,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "reactive-resume/reactive-resume",
+     "does": "免費開源的履歷編輯器，邊寫邊看排版好的成品，可匯出 PDF、Word，或用公開連結分享並看瀏覽次數。",
+     "forWho": "正在找工作、想快速做出好看履歷的人",
+     "tryIt": "直接打開官方網站 rxresu.me 註冊免費帳號開始寫，也能用 Docker 自己架。",
+     "language": "TypeScript",
+     "stars": 46978,
+     "gained": 15,
+     "since": "daily"
+    },
+    {
+     "repo": "TheBoredTeam/boring.notch",
+     "does": "把 MacBook 螢幕上方的瀏海變成小控制中心，播音樂時顯示封面和音波，還能看行事曆、暫放要用 AirDrop 傳的檔案。",
+     "forWho": "用有瀏海的 MacBook、想讓瀏海有用處的人",
+     "tryIt": "到 GitHub 下載 .dmg 拖進應用程式，或終端機輸入 brew install --cask TheBoredTeam/boring-notch/boring-notch。",
+     "warn": "只支援 macOS，手動安裝第一次開啟會跳出安全性警告。",
+     "language": "Swift",
+     "stars": 11669,
+     "gained": 7,
+     "since": "daily"
+    },
+    {
+     "repo": "mrkai77/Loop",
+     "does": "Mac 的視窗排版工具，按住快捷鍵轉一圈選方向，就能把視窗放到左半、右半或角落，比拖曳快很多。",
+     "forWho": "Mac 上常開很多視窗、想快速排版的人",
+     "tryIt": "終端機輸入 brew install loop，或到 GitHub Releases 下載最新的 .zip。",
+     "warn": "只支援 macOS，需要開啟輔助使用權限。",
+     "language": "Swift",
+     "stars": 12162,
+     "gained": 5,
+     "since": "daily"
+    },
+    {
+     "repo": "lwouis/alt-tab-macos",
+     "does": "讓 Mac 也有 Windows 那種 Alt-Tab 切換，會顯示每個視窗的縮圖，連縮到 Dock 的視窗都能切回來。",
+     "forWho": "從 Windows 換到 Mac、不習慣 Cmd-Tab 的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "只支援 macOS，需要開啟螢幕錄製與輔助使用權限。",
+     "language": "Swift",
+     "stars": 16693,
+     "gained": 0,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "Dokploy/dokploy",
+     "does": "自己的主機就能變成像 Vercel、Heroku 的部署平台，用網頁介面一鍵部署網站、資料庫和 Docker Compose 應用。",
+     "forWho": "有 VPS、想省下雲端部署平台月費的人",
+     "tryIt": "在 Linux 主機終端機輸入 curl -sSL https://dokploy.com/install.sh | bash，再用瀏覽器打開管理頁面。",
+     "warn": "需要一台有 root 權限的 Linux 主機。",
+     "language": "TypeScript",
+     "stars": 39217,
+     "gained": 14,
+     "since": "daily",
+     "demo": "mznYKPvhcfw"
+    },
+    {
+     "repo": "stalwartlabs/stalwart",
+     "does": "一個程式就包辦郵件伺服器與行事曆、通訊錄、檔案同步，支援 IMAP、SMTP、JMAP、CalDAV 等協定。",
+     "forWho": "想自己架公司或家庭信箱、不想把信交給大廠的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明。",
+     "warn": "架郵件伺服器需要自己的網域與設定 DNS，信件寄送設定較複雜。",
+     "language": "Rust",
+     "stars": 17276,
+     "gained": 43,
+     "since": "daily"
+    },
+    {
+     "repo": "EasyTier/EasyTier",
+     "does": "把散在各地的電腦、NAS 和手機連成一個虛擬區域網路，不一定要中心伺服器，在外面也能連回家裡的設備。",
+     "forWho": "想在外面連回家中 NAS 或電腦的人",
+     "tryIt": "macOS 輸入 brew install --cask easytier-gui 安裝圖形版，其他系統到 GitHub Releases 下載。",
+     "warn": "安裝腳本需要管理員權限，請只連自己的設備。",
+     "language": "Rust",
+     "stars": 15992,
+     "gained": 24,
+     "since": "daily"
+    },
+    {
+     "repo": "dexidp/dex",
+     "does": "幫你的服務加上統一登入，可串接 GitHub、Google、LDAP 等帳號來源，對外提供標準的 OpenID Connect 登入。",
+     "forWho": "管理多個內部系統、想做單一登入的工程師",
+     "tryIt": "到 GitHub Releases 下載，照 GitHub 頁面 README 的說明設定。",
+     "warn": "需要懂 OAuth 與 OIDC 概念，常搭配 Kubernetes 使用。",
+     "language": "Go",
+     "stars": 11346,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "frappe/lms",
+     "does": "開源的線上課程平台，可以開課、上傳影片與測驗、追蹤學員進度，適合學校、補習班或公司內訓自己架。",
+     "forWho": "想開線上課又不想付平台抽成的老師或公司",
+     "tryIt": "照 README 下載 easy install 腳本或 docker-compose 檔案，用 Docker 架起來。",
+     "warn": "需要自己的主機與 Docker 環境。",
+     "language": "Python",
+     "stars": 3556,
+     "gained": 25,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "opendatalab/MinerU",
+   "title": "一支影片看懂 MinerU 怎麼把 PDF 變成乾淨的 Markdown",
+   "source": "AI打工人",
+   "yt": "K-fibaJgSjg"
+  },
+  {
+   "repo": "lwouis/alt-tab-macos",
+   "title": "Mac 視窗切換與排版的免費解法：AltTab 加 Loop 實際示範",
+   "source": "Recents 最近使用",
+   "yt": "l5Vsnmzxmwo"
+  },
+  {
+   "repo": "mrkai77/Loop",
+   "title": "輕巧開源的 Mac 視窗排版工具 Loop 上手示範",
+   "source": "IT咖啡馆",
+   "yt": "xdvv3Ikx1yk"
+  },
+  {
+   "repo": "EasyTier/EasyTier",
+   "title": "用 EasyTier 免費組網，在外面也能連回家中 NAS",
+   "source": "唐朝",
+   "yt": "z5r28dWG67c"
+  },
+  {
+   "repo": "TheBoredTeam/boring.notch",
+   "title": "把 MacBook 瀏海變成音樂控制中心：boring.notch 實測（英文）",
+   "source": "Mya Way Mal",
+   "yt": "_dbb2lieKhw"
+  },
+  {
+   "repo": "reactive-resume/reactive-resume",
+   "title": "免費開源履歷工具 Reactive Resume 安裝與使用介紹（英文）",
+   "source": "Awesome Open Source",
+   "yt": "IFK1bjCfmQs"
+  }
+ ]
+}
