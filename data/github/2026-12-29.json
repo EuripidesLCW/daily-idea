@@ -1,0 +1,397 @@
+{
+ "date": "2026-12-29",
+ "generated": "2026-12-28T23:08:34.679Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "Companion-Inc/feynman",
+     "does": "開源的 AI 研究助理，會幫你到 arXiv、PubMed、Semantic Scholar 等學術資料庫找論文、讀本機 PDF，整理成研究摘要",
+     "forWho": "要快速查文獻、寫研究報告的人",
+     "tryIt": "終端機輸入 npm install -g @companion-ai/feynman（需 Node.js 22.22 以上），或用官方 curl 安裝腳本",
+     "warn": "需要自備 AI 模型的 API 金鑰或帳號",
+     "language": "TypeScript",
+     "stars": 10910,
+     "gained": 238,
+     "since": "daily"
+    },
+    {
+     "repo": "rahilp/second-brain-cloudflare",
+     "does": "一個共用的 AI 記憶庫：把筆記、想法存一次，就能在 Claude、ChatGPT、Cursor 等支援 MCP 的工具裡叫出來",
+     "forWho": "同時用好幾個 AI 工具、常要重講背景的人",
+     "tryIt": "到 GitHub Releases 下載最新版，打開後設定密碼並登入 Cloudflare，就會架在 Cloudflare 免費方案上",
+     "warn": "需要 Cloudflare 帳號，資料存在你自己的帳號裡",
+     "language": "TypeScript",
+     "stars": 1077,
+     "gained": 41,
+     "since": "daily",
+     "demo": "h0JqRM0UxHE"
+    },
+    {
+     "repo": "DaxPerera/after-effects-mcp",
+     "does": "讓 Claude 等 AI 透過 MCP 直接操作 Adobe After Effects，用說的就能建立合成、文字、形狀與調整屬性",
+     "forWho": "用 After Effects 做動態設計、想省重複操作的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，下載專案後執行 npm install，再把它加進 AI 工具的 MCP 設定",
+     "warn": "需要已安裝 Adobe After Effects（付費軟體）",
+     "language": "JavaScript",
+     "stars": 1426,
+     "gained": 243,
+     "since": "daily"
+    },
+    {
+     "repo": "Hacker-Valley-Media/Interceptor",
+     "does": "給 AI 代理用的自動化工具，一個 CLI 加 MCP 伺服器就能操作你已登入的瀏覽器、macOS App，甚至實體 iPhone",
+     "forWho": "想讓 AI 幫忙跑網頁或 App 重複流程的人",
+     "tryIt": "Mac 終端機輸入 README 提供的 curl -fsSL …/get-interceptor.sh | bash 安裝腳本，也可下載 .pkg 安裝檔",
+     "warn": "會用你已登入的帳號操作瀏覽器與 App，權限很大，主要支援 macOS",
+     "language": "TypeScript",
+     "stars": 876,
+     "gained": 52,
+     "since": "daily"
+    },
+    {
+     "repo": "sherwinvishesh/bungee",
+     "does": "開源的桌面 AI 代理：說出要做的事，看它在你的 App 裡一步步完成，做錯了還能一鍵倒帶還原",
+     "forWho": "想試 AI 操作電腦又怕它亂改東西的人",
+     "tryIt": "終端機輸入 npx bungee-irci，會打開 Bungee 或詢問是否安裝；也可到 Releases 下載 zip",
+     "warn": "這週才建立的新專案，會操作你電腦上的 App",
+     "language": "TypeScript",
+     "stars": 692,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "zts212653/clowder-ai",
+     "does": "把好幾個 AI 代理組成一個團隊，分工合作完成任務，並用規則限制每個代理能做的事",
+     "forWho": "想讓多個 AI 分工處理專案的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 安裝檔或 macOS 的 .dmg（Apple Silicon），拖進應用程式即可",
+     "warn": "介面與說明以簡體中文為主，需自備 AI 模型帳號",
+     "language": "Go",
+     "stars": 4518,
+     "gained": 25,
+     "since": "daily"
+    },
+    {
+     "repo": "AliSharjeell/BUADive",
+     "does": "用 Rust 寫的高速電腦操作 AI 代理，可以邊做邊用語音下指令，中途改主意也能即時轉向",
+     "forWho": "想用語音叫 AI 幫忙操作 Windows 的人",
+     "tryIt": "到 GitHub Releases 下載 BUA-Dive-Setup.exe，安裝後在設定裡選一個 AI 服務並登入",
+     "warn": "新專案，主要支援 Windows，需要登入 Codex 等 AI 服務帳號",
+     "language": "Rust",
+     "stars": 607,
+     "gained": 0,
+     "since": "new",
+     "demo": "T0ufoQ_AD7Q"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "charmbracelet/gum",
+     "does": "不用寫 Go，就能在 shell 腳本裡加上選單、輸入框、進度轉圈與彩色輸出，讓小工具變得好用又好看",
+     "forWho": "常寫 bash 腳本、想做互動式小工具的人",
+     "tryIt": "Mac 用 brew install gum，Windows 用 winget install charmbracelet.gum",
+     "language": "Go",
+     "stars": 24824,
+     "gained": 3,
+     "since": "daily"
+    },
+    {
+     "repo": "gotenberg/gotenberg",
+     "does": "用 Docker 跑起來的 PDF 轉檔 API，能把 Word、HTML、網頁轉成 PDF，還能合併、簽章與封存",
+     "forWho": "系統要自動產生 PDF 報表或文件的開發者",
+     "tryIt": "終端機輸入 docker run --rm -p 3000:3000 gotenberg/gotenberg:9，再對 3000 埠送 API 請求",
+     "warn": "需要先安裝 Docker",
+     "language": "Go",
+     "stars": 13861,
+     "gained": 5,
+     "since": "daily"
+    },
+    {
+     "repo": "2hjaito/davish",
+     "does": "把遠端伺服器變成像桌面作業系統的畫面來操作的 SSH 工具，伺服器端什麼都不用裝",
+     "forWho": "要管理 Linux 主機又不想只看黑畫面的人",
+     "tryIt": "到 GitHub Releases 下載 macOS、Windows 或 Linux 版，Mac 也可用 Homebrew 安裝",
+     "language": "Go",
+     "stars": 949,
+     "gained": 23,
+     "since": "daily"
+    },
+    {
+     "repo": "oapi-codegen/oapi-codegen",
+     "does": "讀 OpenAPI 3 規格檔，自動產生 Go 語言的用戶端與伺服器樣板程式，省去手寫 API 介面",
+     "forWho": "用 Go 開發 API、想讓規格和程式同步的人",
+     "tryIt": "終端機輸入 go install github.com/oapi-codegen/oapi-codegen/v2/cmd/oapi-codegen@latest",
+     "language": "Go",
+     "stars": 8718,
+     "gained": 0,
+     "since": "daily"
+    },
+    {
+     "repo": "meshery/meshery",
+     "does": "雲端原生管理平台，用視覺化介面設計、部署與管理 Kubernetes 上的服務和設定",
+     "forWho": "維運 Kubernetes 叢集的工程師",
+     "tryIt": "終端機輸入 curl -L https://meshery.io/install | bash -",
+     "warn": "需要已有 Kubernetes 環境才能發揮",
+     "language": "Go",
+     "stars": 12738,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "jenkinsci/jenkins",
+     "does": "老牌的自動化伺服器，程式一推上去就自動編譯、測試、部署，有兩千多個外掛可擴充",
+     "forWho": "想幫團隊建立自動測試與部署流程的人",
+     "tryIt": "到官網 Downloads 頁面（jenkins.io/download）下載安裝",
+     "language": "Java",
+     "stars": 26877,
+     "gained": 8,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "UCSLabs/mailcraft",
+     "does": "用 Rust 寫的開源郵件、行事曆與聯絡人程式，支援 Microsoft 365、Outlook.com 與 IMAP 信箱",
+     "forWho": "想找 Outlook 以外免費收信軟體的人",
+     "tryIt": "到 GitHub Releases 頁面下載 Windows 安裝檔（.msi）或其他系統版本",
+     "warn": "還是公開測試版",
+     "language": "Rust",
+     "stars": 1377,
+     "gained": 32,
+     "since": "daily"
+    },
+    {
+     "repo": "linearmouse/linearmouse",
+     "does": "Mac 的滑鼠與觸控板設定工具，可關掉滑鼠加速、分開設定滾輪方向與速度",
+     "forWho": "在 Mac 上用外接滑鼠覺得不順手的人",
+     "tryIt": "到 GitHub Releases 下載 LinearMouse.dmg，或到 linearmouse.app 下載",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 7403,
+     "gained": 11,
+     "since": "daily"
+    },
+    {
+     "repo": "wingedpanther/cleanmytv",
+     "does": "清掉 Android TV、Google TV 內建的廣告和用不到的 App，換上乾淨的桌面，可從電腦或電視上設定",
+     "forWho": "覺得電視盒首頁廣告太多的人",
+     "tryIt": "到 GitHub Releases 下載對應電腦系統的版本，例如 Apple 晶片 Mac 用 CleanMyTV--arm64.dmg",
+     "warn": "會改動電視的系統 App 設定，操作前先看清楚說明",
+     "language": "Kotlin",
+     "stars": 1152,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "xbmc/xbmc",
+     "does": "Kodi 開源家庭劇院軟體，把你電腦或硬碟裡的影片、音樂、照片整理成漂亮的媒體庫在電視上播",
+     "forWho": "有一堆自己的影片音樂想在電視上看的人",
+     "tryIt": "照 GitHub 頁面 README 的說明到 Kodi 官方下載頁，選對應系統的版本安裝",
+     "language": "C++",
+     "stars": 21695,
+     "gained": 11,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "supermosh/supermosh.github.io",
+     "does": "在瀏覽器裡做 datamosh 故障藝術特效，把影片畫面融化、拖影，做出 MV 常見的數位錯亂效果",
+     "forWho": "想做實驗性影像、故障風格短片的人",
+     "tryIt": "照 GitHub 頁面 README 的說明，直接在瀏覽器打開網頁版使用",
+     "language": "TypeScript",
+     "stars": 565,
+     "gained": 18,
+     "since": "daily",
+     "demo": "XRUw0BtkUXc"
+    },
+    {
+     "repo": "OrcaSlicer/OrcaSlicer",
+     "does": "免費的 3D 列印切片軟體，把模型轉成印表機要的 G-code，支援 Bambu、Prusa、Creality 等多家機型",
+     "forWho": "有 3D 印表機、想要更多調整選項的人",
+     "tryIt": "到 GitHub Releases 下載最新穩定版",
+     "warn": "小心假冒的官方網站，請只從 GitHub 下載",
+     "language": "C++",
+     "stars": 17120,
+     "gained": 29,
+     "since": "daily"
+    },
+    {
+     "repo": "sugarlabs/musicblocks",
+     "does": "用拼積木的方式寫音樂，邊排旋律節奏邊學程式邏輯與樂理，打開網頁就能玩",
+     "forWho": "想帶小孩用音樂學程式的家長或老師",
+     "tryIt": "可從 Google Play 下載 Music Blocks，或下載原始碼後執行 npm install",
+     "language": "JavaScript",
+     "stars": 979,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "PixarAnimationStudios/OpenUSD",
+     "does": "Pixar 開源的 3D 場景描述格式與工具，讓不同 3D 軟體之間能交換、組合大型場景",
+     "forWho": "做 3D 動畫、遊戲或特效管線的技術人員",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，下載原始碼後用內附的 build 腳本編譯",
+     "warn": "要自己編譯，適合有開發經驗的人",
+     "language": "C++",
+     "stars": 7830,
+     "gained": 42,
+     "since": "daily"
+    },
+    {
+     "repo": "pmndrs/postprocessing",
+     "does": "three.js 的後製特效函式庫，幫網頁 3D 場景加上光暈、景深、色調等電影感效果",
+     "forWho": "用 three.js 做網頁 3D 的前端工程師",
+     "tryIt": "在專案裡執行 npm install three postprocessing",
+     "language": "JavaScript",
+     "stars": 3228,
+     "gained": 25,
+     "since": "daily"
+    },
+    {
+     "repo": "EddizEge/nobody",
+     "does": "在瀏覽器裡即時畫出一個不存在的人，可以捏他的臉、潑水、下雪，或把他從 8 歲拖到 90 歲",
+     "forWho": "喜歡互動網頁藝術與 WebGPU 實驗的人",
+     "tryIt": "照 GitHub 頁面 README 的說明打開網頁版體驗",
+     "warn": "需要支援 WebGPU 的較新瀏覽器",
+     "language": "TypeScript",
+     "stars": 585,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "HeyPuter/puter",
+     "does": "開源的「網路電腦」，在瀏覽器裡就有完整桌面、檔案與 App，也能架在自己的主機上",
+     "forWho": "想擁有自己雲端桌面與雲端硬碟的人",
+     "tryIt": "自架可在終端機輸入 curl -fsSL https://puter.com/selfhost | sh",
+     "language": "TypeScript",
+     "stars": 44460,
+     "gained": 36,
+     "since": "daily"
+    },
+    {
+     "repo": "M-Abozaid/esp32-c3-adblock",
+     "does": "用一片約 2 美元的 ESP32-C3 開發板做全家用的 DNS 廣告阻擋器，內建五十多萬個廣告網域與網頁儀表板",
+     "forWho": "想低成本擋掉家中網路廣告的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，用 pip install -U platformio 安裝工具後燒錄到開發板",
+     "warn": "需要購買 ESP32-C3 開發板並會燒錄韌體",
+     "language": "C++",
+     "stars": 3997,
+     "gained": 79,
+     "since": "daily"
+    },
+    {
+     "repo": "MagicMirrorOrg/MagicMirror",
+     "does": "開源的智慧鏡子平台，把天氣、行事曆、新聞等模組顯示在鏡子後面的螢幕上",
+     "forWho": "想用樹莓派做智慧家居小專案的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要樹莓派等硬體與一面單向鏡",
+     "language": "JavaScript",
+     "stars": 24338,
+     "gained": 13,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "cdyforever/how-to-live-better",
+     "does": "《高性價比人生指南》528 條生活建議的單頁閱讀版，手機可讀、可搜尋，也能離線看",
+     "forWho": "想找省錢省力生活技巧的人",
+     "tryIt": "照 GitHub 頁面 README 的說明打開線上閱讀版",
+     "warn": "內容為簡體中文，部分建議以中國生活情境為主",
+     "language": "HTML",
+     "stars": 15769,
+     "gained": 31,
+     "since": "daily"
+    },
+    {
+     "repo": "hades217/awesome-ai",
+     "does": "整理 AI 課程、工具、App 與開源專案的精選清單，一頁看完各類 AI 資源",
+     "forWho": "想入門 AI、不知道從哪學起的人",
+     "tryIt": "直接在 GitHub 頁面瀏覽清單，點有興趣的連結",
+     "language": "HTML",
+     "stars": 619,
+     "gained": 2,
+     "since": "daily"
+    },
+    {
+     "repo": "SimplifyJobs/Summer2027-Internships",
+     "does": "每天更新的 2027 夏季實習職缺總表，涵蓋軟體、資料科學、AI、產品管理與硬體",
+     "forWho": "想申請美國科技業實習的學生",
+     "tryIt": "直接在 GitHub 頁面看表格，點職缺連結去申請",
+     "warn": "職缺以美國為主",
+     "language": "Python",
+     "stars": 48900,
+     "gained": 114,
+     "since": "daily"
+    },
+    {
+     "repo": "wuwangzhang1216/congcong-school",
+     "does": "免費的小學學習平台，整理一到六年級課本知識點，附練習與語音",
+     "forWho": "想幫小學孩子複習課本內容的家長",
+     "tryIt": "照 GitHub 頁面 README 的說明，從 App Store 下載或使用網頁版",
+     "warn": "依中國大陸教材編排，與台灣課綱不同",
+     "language": "Swift",
+     "stars": 2031,
+     "gained": 461,
+     "since": "weekly"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "jenkinsci/jenkins",
+   "title": "一小時學會 Jenkins：從安裝到自動化流程",
+   "source": "GeekHour",
+   "yt": "GKLuQtni6Ok"
+  },
+  {
+   "repo": "OrcaSlicer/OrcaSlicer",
+   "title": "OrcaSlicer 新手完整教學：一支看懂切片設定（英文）",
+   "source": "3D Print Dood",
+   "yt": "kg6cdhySnyM"
+  },
+  {
+   "repo": "HeyPuter/puter",
+   "title": "Puter 開源網路作業系統：自己架一台雲端桌面（英文）",
+   "source": "Renegade Bit",
+   "yt": "ghJcE9stxj4"
+  },
+  {
+   "repo": "linearmouse/linearmouse",
+   "title": "免費關掉 Mac 滑鼠加速：LinearMouse 設定教學（英文）",
+   "source": "Andrew Tsai's Tips",
+   "yt": "AO6HHk0-i3g"
+  },
+  {
+   "repo": "charmbracelet/gum",
+   "title": "用 Gum 把 shell 腳本變漂亮：選單與輸入框實作（英文）",
+   "source": "Andrew Burgess",
+   "yt": "tnikefEuArQ"
+  },
+  {
+   "repo": "MagicMirrorOrg/MagicMirror",
+   "title": "MagicMirror 智慧魔鏡新手安裝：從樹莓派開到第一次啟動（英文）",
+   "source": "The KODO - Gaming and Random Tutorials",
+   "yt": "LpbZwSDRLIE"
+  }
+ ]
+}
