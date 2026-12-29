@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-29T23:08:04.054Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "bytedance/deer-flow",
+     "does": "字節跳動開源的 AI「超級代理人」框架，能拆解任務、開子代理、在沙盒裡跑程式，幫你做研究、寫程式、產出報告",
+     "forWho": "想自己架一套 AI 代理來做長任務的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "需要自備大型語言模型的 API 金鑰，安裝步驟較多",
+     "language": "Python",
+     "stars": 87456,
+     "gained": 448,
+     "since": "daily"
+    },
+    {
+     "repo": "runkids/skillshare",
+     "does": "一個指令就把 skills、MCP、外掛同步到 Claude Code、Codex 等多個 AI 寫程式工具，也方便整個團隊共用同一套設定",
+     "forWho": "同時用好幾個 AI 寫程式工具的人",
+     "tryIt": "Mac 終端機輸入 brew install --cask skillshare-app，Windows／Linux 到 GitHub Releases 下載桌面版",
+     "language": "Go",
+     "stars": 3902,
+     "gained": 9,
+     "since": "daily"
+    },
+    {
+     "repo": "EL4CTEO/blender-skills",
+     "does": "把 Blender 建模、UV、材質烘焙、綁骨架、動畫到匯出的專業流程寫成 Agent Skills，讓 AI 照步驟幫你操作 Blender",
+     "forWho": "想讓 AI 幫忙做 3D 模型的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add EL4CTEO/blender-skills 再用 /plugin install 安裝",
+     "warn": "需要另外安裝 Blender 5.3",
+     "language": "Python",
+     "stars": 8267,
+     "gained": 5075,
+     "since": "monthly"
+    },
+    {
+     "repo": "mohitagw15856/pm-claude-skills",
+     "does": "收錄上千個現成的 AI 技能，寫產品需求文件、事故檢討、檢查帳單或薪資單、晨間簡報都有範本可直接套用",
+     "forWho": "想讓 AI 助理直接套用工作範本的人",
+     "tryIt": "終端機輸入 npx pm-claude-skills add；Claude Code 裡用 /plugin 搜尋 pm-skills",
+     "language": "HTML",
+     "stars": 1757,
+     "gained": 36,
+     "since": "weekly"
+    },
+    {
+     "repo": "onehumanbeing/esp32-iphone-agent",
+     "does": "Manina AI：用一塊約 7 美元的 ESP32 板子，透過 AirPlay 看畫面、模擬鍵盤滑鼠操作，讓 AI 真的去點一支沒越獄的 iPhone",
+     "forWho": "喜歡玩硬體、想讓 AI 幫忙操作手機的人",
+     "tryIt": "買一塊 Seeed XIAO ESP32S3 照 README 一鍵燒錄；Mac 上可用 npm i -g manina 安裝命令列工具",
+     "warn": "AI 會實際操作你的手機，請先用不重要的裝置測試",
+     "language": "Swift",
+     "stars": 6519,
+     "gained": 24,
+     "since": "daily",
+     "demo": "Ly4im-P4jYg"
+    },
+    {
+     "repo": "farrashaykar/not-just-x",
+     "does": "幫 AI 寫出來的文字「去 AI 味」的技能：找出機器常見的套話和句型，改得像人寫的，同時保留事實和原本語氣，支援中英文",
+     "forWho": "常用 AI 寫文章又怕被看出來的人",
+     "tryIt": "在 Claude Code 的 /plugin 加入 not-just-x 外掛市集後安裝",
+     "warn": "中文版還在測試階段",
+     "language": "JavaScript",
+     "stars": 658,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "google/langextract",
+     "does": "Google 出的 Python 工具，用大型語言模型從一大段文字裡抽出人名、日期、金額等資料，每筆都標出原文出處，還能產生互動檢視頁",
+     "forWho": "要從大量文件整理出表格資料的人",
+     "tryIt": "終端機輸入 pip install langextract",
+     "warn": "需要 Gemini 或 OpenAI 等模型的 API 金鑰",
+     "language": "Python",
+     "stars": 40112,
+     "gained": 122,
+     "since": "daily"
+    },
+    {
+     "repo": "facebookresearch/stem-fission",
+     "does": "Meta 研究團隊的音樂分軌模型，丟一首歌進去，自動拆成人聲、貝斯、鼓和其他樂器四條音軌",
+     "forWho": "想做伴唱帶、扒譜或重新混音的人",
+     "tryIt": "終端機輸入 uv tool install --python 3.12 git+https://github.com/facebookresearch/stem-fission",
+     "warn": "第一次使用會自動下載模型檔",
+     "language": "Python",
+     "stars": 510,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "SandAI-org/MAGI-2",
+     "does": "開放權重的影音生成模型推論程式，可以用文字、圖片或參考素材生成有聲音的短影片",
+     "forWho": "研究 AI 影片生成、有高階顯示卡的人",
+     "tryIt": "照 README 用 docker run --gpus all 跑官方映像檔，並把模型檔下載到 ckpt 資料夾",
+     "warn": "需要高階 NVIDIA 顯示卡和大量儲存空間",
+     "language": "Python",
+     "stars": 656,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "oy-ai/konyok",
+     "does": "專為 Apple 晶片 Mac 寫的本地大型語言模型推論引擎，支援 GGUF 模型和 OpenAI 相容的 API，大量同時請求時比 llama.cpp 快",
+     "forWho": "想在 Mac 上自己跑 AI 模型的人",
+     "tryIt": "到 GitHub Releases 下載 Mac 版，或終端機輸入 curl -fsSL https://oy-ai.dev/install.sh | sh",
+     "warn": "只支援 Apple 晶片的 Mac",
+     "language": "Rust",
+     "stars": 804,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "liabru/matter-js",
+     "does": "網頁用的 2D 物理引擎，讓方塊、球會碰撞、彈跳、堆疊，適合做小遊戲或有趣的網頁互動效果",
+     "forWho": "想在網頁加上物理效果或做小遊戲的人",
+     "tryIt": "終端機輸入 npm install matter-js",
+     "language": "JavaScript",
+     "stars": 18896,
+     "gained": 28,
+     "since": "daily"
+    },
+    {
+     "repo": "evanw/esbuild",
+     "does": "速度極快的網頁打包工具，把 JavaScript、TypeScript、CSS 打包成上線用的檔案，內建本機伺服器和監看模式",
+     "forWho": "覺得前端專案打包太慢的工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Go",
+     "stars": 40411,
+     "gained": 153,
+     "since": "weekly"
+    },
+    {
+     "repo": "google/filament",
+     "does": "Google 的即時 3D 渲染引擎，能在 Android、iOS、桌機和網頁上畫出有真實光影質感的 3D 畫面",
+     "forWho": "要在 App 或網頁顯示 3D 模型的開發者",
+     "tryIt": "到 GitHub Releases 下載穩定版",
+     "language": "C++",
+     "stars": 21462,
+     "gained": 92,
+     "since": "daily"
+    },
+    {
+     "repo": "wagtail/wagtail",
+     "does": "以 Django 打造的網站內容管理系統，編輯介面好用，適合做企業官網、新聞網站等需要常更新內容的網站",
+     "forWho": "會 Python、要幫客戶架網站的人",
+     "tryIt": "終端機輸入 pip install wagtail",
+     "language": "Python",
+     "stars": 21002,
+     "gained": 162,
+     "since": "weekly"
+    },
+    {
+     "repo": "nestjs/nest",
+     "does": "用 TypeScript 寫 Node.js 後端的框架，從一個檔案的小 API 到大型系統都有固定的架構可循",
+     "forWho": "想用 TypeScript 寫後端服務的工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "TypeScript",
+     "stars": 77514,
+     "gained": 239,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "jgraph/drawio",
+     "does": "免費的畫圖工具 draw.io，流程圖、組織圖、網站架構圖都能拖拉畫好，可在網頁或桌面版使用",
+     "forWho": "常要畫流程圖或架構圖的人",
+     "tryIt": "到 get.diagrams.net 下載 draw.io Desktop 桌面版",
+     "language": "JavaScript",
+     "stars": 10112,
+     "gained": 20,
+     "since": "daily"
+    },
+    {
+     "repo": "codeforreal1/compressO",
+     "does": "免費開源的壓縮工具，把影片、圖片、音檔壓成很小的檔案，方便傳訊息或上傳",
+     "forWho": "常被檔案太大傳不出去困擾的人",
+     "tryIt": "到 GitHub Releases 下載對應系統的安裝檔，Mac 也可用 brew install --cask codeforreal1/tap/compresso",
+     "language": "TypeScript",
+     "stars": 5238,
+     "gained": 23,
+     "since": "daily"
+    },
+    {
+     "repo": "AprilNEA/OpenLogi",
+     "does": "取代羅技 Options+ 的輕量軟體，可以自訂羅技滑鼠按鍵、DPI 和滾輪模式，不用登入帳號也不回傳資料",
+     "forWho": "用羅技滑鼠、嫌官方軟體太肥的人",
+     "tryIt": "Mac 終端機輸入 brew install --cask openlogi",
+     "language": "Rust",
+     "stars": 28017,
+     "gained": 115,
+     "since": "daily"
+    },
+    {
+     "repo": "sw33tLie/macshot",
+     "does": "功能齊全的 Mac 截圖錄影工具：標註、自動遮住個資、錄 GIF、文字辨識加翻譯、長截圖都有，不用訂閱",
+     "forWho": "常截圖做說明文件的 Mac 使用者",
+     "tryIt": "終端機輸入 brew install --cask macshot，或到 GitHub Releases 下載 .dmg",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 4781,
+     "gained": 50,
+     "since": "daily"
+    },
+    {
+     "repo": "qarmin/czkawka",
+     "does": "幫電腦大掃除：找出重複檔案、空資料夾、相似照片和影片，一次清出硬碟空間",
+     "forWho": "硬碟快滿、照片備份重複一堆的人",
+     "tryIt": "到 GitHub Releases 下載 Krokiet 或 Czkawka",
+     "language": "Rust",
+     "stars": 36821,
+     "gained": 367,
+     "since": "weekly"
+    },
+    {
+     "repo": "zhinea/tinydroid",
+     "does": "只用約 50 MB 記憶體的 Android 模擬器，不用虛擬機就能在 Windows、Linux 或瀏覽器裡跑 Android 11 App",
+     "forWho": "想在電腦上試用 Android App 的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 版 ZIP，解壓後執行 tinydroid-v.exe",
+     "warn": "沒有 Google Play，相機、藍牙不能用，3D 遊戲會卡",
+     "language": "C",
+     "stars": 2189,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "remotion-dev/remotion",
+     "does": "用 React 寫程式來做影片，字幕、圖表動畫、片頭都能用程式控制，資料一換就能批次產出很多支影片",
+     "forWho": "會寫網頁、想自動化做影片的人",
+     "tryIt": "終端機輸入 npx create-video@latest",
+     "warn": "公司使用可能需要購買授權",
+     "language": "TypeScript",
+     "stars": 82324,
+     "gained": 214,
+     "since": "daily"
+    },
+    {
+     "repo": "shinyobjectz/raea",
+     "does": "告訴 AI 你想要什麼，它就做出影片、動態圖像、3D 或小遊戲，並在你自己的顯示卡上算圖，還能逐格標註意見再修改",
+     "forWho": "想用 AI 做動態影像的創作者",
+     "tryIt": "到 raea.io 或 GitHub Releases 下載 Mac、Windows 版",
+     "warn": "還在實驗階段，版本不穩定",
+     "language": "TypeScript",
+     "stars": 7702,
+     "gained": 222,
+     "since": "daily"
+    },
+    {
+     "repo": "turanszkij/WickedEngine",
+     "does": "開源 3D 遊戲引擎，內建現代光影效果和場景編輯器，可以拿來做 3D 遊戲或展示",
+     "forWho": "想學做 3D 遊戲的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "C++",
+     "stars": 7575,
+     "gained": 12,
+     "since": "daily"
+    },
+    {
+     "repo": "op7418/guizang-ppt-skill",
+     "does": "讓 AI 做出雜誌風、瑞士風版面的網頁簡報，還會產生配圖提示詞和社群封面，可直接在瀏覽器播放",
+     "forWho": "想讓 AI 幫忙做漂亮簡報的人",
+     "tryIt": "終端機輸入 npx skills add https://github.com/op7418/guizang-ppt-skill --skill guizang-ppt-skill",
+     "language": "HTML",
+     "stars": 31872,
+     "gained": 44,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "weenas/castbay",
+     "does": "把 Android 電視、電視盒或車機變成投影接收器，iPhone、Mac 可以用 AirPlay 鏡像畫面、播音樂和影片",
+     "forWho": "家裡是 Android 電視、想用 iPhone 投影的人",
+     "tryIt": "到 castbay.app 下載或 GitHub Releases 下載 APK",
+     "language": "Kotlin",
+     "stars": 305,
+     "gained": 62,
+     "since": "daily"
+    },
+    {
+     "repo": "everettjf/PocketNT",
+     "does": "不用虛擬機就能在 Android 手機上跑 Windows 程式，連 Word、Excel 文件也能打開來看",
+     "forWho": "想在手機上用 Windows 程式的玩家",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，在手機上下載 Windows 並設定",
+     "warn": "需要 ARM64 Android 手機，還在早期版本",
+     "language": "C++",
+     "stars": 2368,
+     "gained": 0,
+     "since": "new",
+     "demo": "SWrLO1bKi5s"
+    },
+    {
+     "repo": "WindySha/WinDroid",
+     "does": "在 Android 手機上用一般 App 的方式執行 Windows 10 Mobile，不用 Root 也不用虛擬機",
+     "forWho": "懷念 Windows Phone、愛折騰手機的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，第一次開啟會自動下載系統映像",
+     "warn": "研究用預覽版，微軟線上服務多半不能用",
+     "language": "C++",
+     "stars": 506,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "jgraph/drawio",
+   "title": "不想再用 Office 畫流程圖？draw.io 免費上手教學",
+   "source": "PAPAYA 電腦教室",
+   "yt": "CU0ZhMoXz7k"
+  },
+  {
+   "repo": "remotion-dev/remotion",
+   "title": "Claude Code 搭配 Remotion，自動產出影片不用手動剪",
+   "source": "AI 加菲特 (ipas 中級 & 證券分析師)",
+   "yt": "4nUmNEHpZfY"
+  },
+  {
+   "repo": "bytedance/deer-flow",
+   "title": "DeerFlow 2.0 解說：AI 代理人真的幫你把事做完",
+   "source": "AI 論文白話文",
+   "yt": "P8uYTIyA0A8"
+  },
+  {
+   "repo": "google/langextract",
+   "title": "LangExtract 實際示範：AI 自動從文字抽出結構化資料",
+   "source": "AGI_Ananas",
+   "yt": "OOPT0NvPBAk"
+  },
+  {
+   "repo": "qarmin/czkawka",
+   "title": "用 Czkawka 揪出重複檔案，替資料夾大掃除（英文）",
+   "source": "Linux Ort",
+   "yt": "Jefle-6KfMc"
+  },
+  {
+   "repo": "liabru/matter-js",
+   "title": "Coding Train 帶你入門 Matter.js 網頁物理引擎（英文）",
+   "source": "The Coding Train",
+   "yt": "urR596FsU68"
+  },
+  {
+   "repo": "sw33tLie/macshot",
+   "title": "開源截圖工具 macshot 能取代付費的 CleanShot X 嗎（英文）",
+   "source": "linkarzu",
+   "yt": "ocJU8q0wiSc"
+  }
+ ]
+}
