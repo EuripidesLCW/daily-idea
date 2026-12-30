@@ -1,0 +1,474 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-30T23:08:01.285Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "NVIDIA/SkillSpector",
+     "does": "在安裝 Claude Code、Codex 或 MCP 的技能前先掃描一遍，找出提示注入、偷傳資料、可疑指令等風險",
+     "forWho": "常從網路上抓 AI 技能來裝的人",
+     "tryIt": "終端機輸入 uv tool install --python 3.13 skillspector 安裝後，對要裝的技能資料夾執行掃描",
+     "warn": "需要先裝好 uv 與 Python 3.13；掃描結果只是提醒，不保證百分之百安全",
+     "language": "Python",
+     "stars": 31253,
+     "gained": 121,
+     "since": "daily"
+    },
+    {
+     "repo": "heydamir/unslop",
+     "does": "Claude 技能，把一看就是 AI 生成的網頁介面（紫色光暈、滿滿 emoji）重新設計成有質感的版面",
+     "forWho": "用 AI 寫網頁但覺得畫面很廉價的人",
+     "tryIt": "在 Claude Code 的 /plugin 加入 heydamir 的 marketplace 安裝 unslop，再請它改你的頁面",
+     "warn": "需要 Claude Code；截圖比對要另外安裝 playwright",
+     "language": "JavaScript",
+     "stars": 35596,
+     "gained": 393,
+     "since": "daily"
+    },
+    {
+     "repo": "Barty-Bart/motion-graphics",
+     "does": "給 Claude Code 和 Codex 用的動態圖像技能包，讓 AI 幫你做片頭、標題動畫等動態設計",
+     "forWho": "想用 AI 做短片動畫素材的人",
+     "tryIt": "終端機輸入 npx skills add Barty-Bart/motion-graphics 安裝技能",
+     "language": "HTML",
+     "stars": 2024,
+     "gained": 15,
+     "since": "daily"
+    },
+    {
+     "repo": "Motionsites-AI/cinematic-scroll",
+     "does": "讓 AI 代理做出「捲動就像在看電影」的網站，內含十種捲動設計和對應的製作提示詞",
+     "forWho": "想做吸睛產品頁或作品集的人",
+     "tryIt": "在 Claude Code 輸入 /plugin marketplace add Motionsites-AI/cinematic-scroll 後安裝",
+     "language": "JavaScript",
+     "stars": 589,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "atharvamhaske/viral-hook-launch",
+     "does": "給一個網站連結，AI 會讀取你的 logo、配色、字型和截圖，產出一支 7 秒的產品發表短片",
+     "forWho": "要幫自己的產品做宣傳短片的人",
+     "tryIt": "終端機輸入 npx skills add atharvamhaske/viral-hook-launch 安裝技能",
+     "language": "TypeScript",
+     "stars": 444,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "aimrdy/dotta-experiments",
+     "does": "Claude Code 技能，把真實的 3D 物件畫成清晰的高解析像素風，附武士刀、可拆解手槍和戰機範例",
+     "forWho": "喜歡像素美術或做獨立遊戲的人",
+     "tryIt": "Claude Code 輸入 /plugin marketplace add aimrdy/dotta-experiments 再 /plugin install",
+     "warn": "用到 WebGPU，瀏覽器和顯示卡要支援",
+     "language": "JavaScript",
+     "stars": 441,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "gastownhall/gascity",
+     "does": "用來組裝「多個 AI 寫程式代理一起分工」流程的工具組，指令是 gc，可以設計誰負責什麼",
+     "forWho": "想讓多個 AI 代理同時幫你寫程式的開發者",
+     "tryIt": "終端機輸入 brew install gascity 安裝，另外需要 tmux 和 git",
+     "warn": "適合已經熟悉 AI 寫程式工具的人，上手門檻較高",
+     "language": "Go",
+     "stars": 1748,
+     "gained": 51,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "kevinzhow/mili-tts",
+     "does": "很小的中文語音合成模型，把文字轉成 24 kHz 語音，用 Rust 和 GGUF 寫成，連網頁裡都能跑",
+     "forWho": "想在自己電腦離線做中文配音的人",
+     "tryIt": "先打開 README 裡的網頁 demo 試聽，要在電腦上用就照說明執行 pip install -e .",
+     "language": "Python",
+     "stars": 521,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Lenfaa/SayHand",
+     "does": "用說的操控 Windows 桌面，搭配視覺模型看懂畫面，幫你點按鈕、開程式、打字",
+     "forWho": "想動口不動手操作電腦的人",
+     "tryIt": "到 GitHub Releases 下載 windows-x64.zip，解壓後執行 sayhand.exe，在設定裡填模型",
+     "warn": "需要自備 AI 模型的 API 金鑰；程式沒有簽章，會被 SmartScreen 擋一下",
+     "language": "Rust",
+     "stars": 425,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "SSS-Sunshine/QwenDive",
+     "does": "可以邊聽邊說、看得到螢幕的 Windows 桌面助理，用 Qwen 模型幫你操作視窗",
+     "forWho": "想試試語音加視覺 AI 助理的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 安裝檔 QwenDive-Beta-Setup，Ubuntu 有 .deb 可裝",
+     "warn": "還是測試版，會操作你的電腦視窗",
+     "language": "Python",
+     "stars": 416,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "alesha-pro/Tundra",
+     "does": "專為 NVIDIA Ampere 世代顯示卡（RTX 30 系列等）最佳化的大型語言模型推論引擎",
+     "forWho": "有 RTX 30 系列顯卡、想在本機跑模型的人",
+     "tryIt": "到 GitHub Releases 下載 Linux 或 Windows 的 cuda12.8 壓縮檔，照 README 用 Python 環境執行",
+     "warn": "需要 NVIDIA 顯示卡與 CUDA",
+     "language": "C++",
+     "stars": 452,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "markedjs/marked",
+     "does": "速度很快的 Markdown 解析器，把 Markdown 文字轉成 HTML，網頁和 Node.js 都能用",
+     "forWho": "網站要顯示 Markdown 內容的開發者",
+     "tryIt": "專案裡輸入 npm install marked，或 npm install -g marked 在終端機直接轉檔",
+     "language": "JavaScript",
+     "stars": 37389,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "s-kris/transfuse",
+     "does": "只有 1.9 MB 的 API 測試工具，可以匯入 Postman 和 Bruno 的集合，不用註冊帳號",
+     "forWho": "覺得 Postman 太肥又要登入的開發者",
+     "tryIt": "到 GitHub Releases 下載，Windows 用 setup.exe 安裝，Ubuntu 用 .deb",
+     "warn": "Windows 版還是測試版",
+     "language": "Shell",
+     "stars": 549,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "DavidHDev/react-bits",
+     "does": "大量免費的 React 動畫元件，文字特效、背景、互動效果都有，可直接複製進專案",
+     "forWho": "想讓 React 網站更有動感的前端工程師",
+     "tryIt": "終端機輸入 npx shadcn@latest add @react-bits/SplitText-TS-TW 加入第一個元件",
+     "language": "JavaScript",
+     "stars": 55587,
+     "gained": 184,
+     "since": "daily"
+    },
+    {
+     "repo": "rdev/liquid-glass-react",
+     "does": "在 React 網頁裡做出 Apple「液態玻璃」那種半透明折射效果的元件",
+     "forWho": "想做出 iOS 風格介面的前端工程師",
+     "tryIt": "專案裡輸入 npm install liquid-glass-react 安裝",
+     "language": "TypeScript",
+     "stars": 7265,
+     "gained": 132,
+     "since": "daily"
+    },
+    {
+     "repo": "erkamyaman/blood-native",
+     "does": "用 Blood 語言搭配 Expo 開發 iOS 和 Android 原生 App，主打比 React Native 快很多",
+     "forWho": "想嘗鮮新語言做手機 App 的開發者",
+     "tryIt": "裝好 Node 與 Blood 後，終端機輸入 npx blood-native doctor 檢查環境",
+     "warn": "需要特定版本的 Node、Blood 與 clang，環境設定較多",
+     "language": "TypeScript",
+     "stars": 658,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "langchain4j/langchain4j",
+     "does": "給 Java 用的 AI 應用開發函式庫，一套寫法串接各家大型語言模型，做工具呼叫、代理和 RAG",
+     "forWho": "要在 Java 或 Spring Boot 專案加 AI 功能的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，把套件加進 Maven 或 Gradle 專案",
+     "warn": "呼叫雲端模型需要各家的 API 金鑰",
+     "language": "Java",
+     "stars": 13581,
+     "gained": 5,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "thtbee/nectarlink",
+     "does": "讓 Android 手機和電腦合體：在電腦上看通知、傳檔案、同步剪貼簿，資料只走本機並加密",
+     "forWho": "手機是 Android、常要把東西傳到電腦的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 安裝檔（.exe），Mac 與 Linux 也有版本",
+     "language": "Rust",
+     "stars": 11440,
+     "gained": 137,
+     "since": "daily"
+    },
+    {
+     "repo": "huanfeng/WindInput",
+     "does": "清風輸入法：輕快可自訂的開源中文輸入法，專為五笔與碼表設計，也支援全拼與雙拼",
+     "forWho": "習慣用五笔或想要乾淨輸入法的人",
+     "tryIt": "到 windinput.com/download 下載，或 Windows 終端機輸入 winget install WindInput.WindInput",
+     "warn": "以簡體中文與大陸輸入方案為主，沒有注音",
+     "language": "Rust",
+     "stars": 2253,
+     "gained": 86,
+     "since": "daily"
+    },
+    {
+     "repo": "perfree/deskglaze",
+     "does": "琉璃桌面：替 Windows 10/11 加上可自訂的 Dock 和頂欄，還有靈動島、桌面小工具和主題",
+     "forWho": "想把 Windows 桌面弄得像 Mac 的人",
+     "tryIt": "到 GitHub Releases 下載結尾是 setup.exe 的安裝檔，或下載便攜版 zip 解壓執行",
+     "language": "Rust",
+     "stars": 1001,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "anomalyco/switchblade",
+     "does": "跨平台的鍵盤啟動器，按快捷鍵就能搜尋開程式，類似 Spotlight 或 Alfred，可加外掛",
+     "forWho": "喜歡用鍵盤快速開程式的人",
+     "tryIt": "macOS 終端機輸入 brew install --cask anomalyco/tap/switchblade",
+     "warn": "Windows 版目前要自己編譯",
+     "language": "C",
+     "stars": 860,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "canraenn9/solis",
+     "does": "Windows 11 的自訂工作列，內建 100 多種小工具與 32 種主題，不用帳號、不收資料",
+     "forWho": "不喜歡 Windows 11 預設工作列的人",
+     "tryIt": "照 GitHub 頁面 README 的「Download for Windows」下載安裝",
+     "warn": "只支援 Windows 11",
+     "language": "Rust",
+     "stars": 414,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Itskorrah/system-lens",
+     "does": "幫你看懂 Windows 電腦：已裝的程式、可更新的軟體、有問題的驅動程式，改動前都會先列給你看",
+     "forWho": "電腦變慢又不知道從哪下手的人",
+     "tryIt": "到 GitHub Releases 下載 zip，解壓後執行 SystemLens.exe",
+     "warn": "只支援 Windows；移除或更新程式前請看清楚清單",
+     "language": "C#",
+     "stars": 433,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "OpenBoard-org/OpenBoard",
+     "does": "免費開源的互動式電子白板，有畫筆、螢光筆、雷射指標，可以邊寫邊上課或錄影",
+     "forWho": "要上線上課或在教室投影講解的老師",
+     "tryIt": "到 GitHub 頁面 Wiki 的 Downloads 頁下載 Windows、macOS 或 Debian 安裝檔",
+     "language": "C++",
+     "stars": 3188,
+     "gained": 10,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "anomalyco/bleed",
+     "does": "在瀏覽器裡用的設計工具，排版、修圖、即時特效和程式碼都在同一張畫布上，免費免帳號",
+     "forWho": "想找免費 Figma 替代品的設計師",
+     "tryIt": "照 README 下載 macOS 或 Windows 桌面版，或用 docker run 自己架",
+     "warn": "桌面版還是 alpha 預覽版",
+     "language": "",
+     "stars": 417,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "thumanggors/cancut",
+     "does": "免費開源的影片剪輯軟體，Windows 和 Android 都能用，輸出沒有浮水印",
+     "forWho": "想找免費無浮水印剪片工具的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 的 .exe 或 Android 的 .apk",
+     "warn": "Android 版需要 Android 10 以上、arm64 手機",
+     "language": "Rust",
+     "stars": 429,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Ajian-Motion/ajian-motion",
+     "does": "用程式產生人物動作動畫，可以編輯手勢、還原姿勢，附離線檢視器和 Codex 技能",
+     "forWho": "做 3D 動畫或遊戲角色動作的人",
+     "tryIt": "到 GitHub Releases 下載 Full Kit ZIP，照 README 設定",
+     "language": "HTML",
+     "stars": 418,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "CheshireMew/character-3d",
+     "does": "讓 AI 助手對照角色原畫，在 Blender 裡做出並修正可編輯的 3D 模型，還會整理建模手冊",
+     "forWho": "想把角色設定圖變成 3D 模型的人",
+     "tryIt": "終端機輸入 npx skills add CheshireMew/character-3d 安裝技能",
+     "warn": "需要安裝 Blender 和支援技能的 AI 助手",
+     "language": "Python",
+     "stars": 438,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "DeadInternetStudios/wet-pixels",
+     "does": "像素美術工具組加 AI 技能，讓像素圖有即時 3D 光影和天氣效果，可用在 Godot 等遊戲引擎",
+     "forWho": "做像素風獨立遊戲的人",
+     "tryIt": "下載專案後在資料夾裡輸入 python -m pip install . 安裝",
+     "language": "Python",
+     "stars": 1709,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "usememos/memos",
+     "does": "自己架的輕量筆記服務，像私人的動態時間軸，隨手記想法，自己決定哪些公開",
+     "forWho": "想要筆記資料完全自己掌握的人",
+     "tryIt": "有 Docker 的話照 README 用一行 docker run 啟動，其他方式看官方部署說明",
+     "language": "Go",
+     "stars": 65390,
+     "gained": 31,
+     "since": "daily"
+    },
+    {
+     "repo": "glanceapp/glance",
+     "does": "自架的個人首頁儀表板，把 RSS、天氣、股價、YouTube、Reddit 等資訊整理在同一頁",
+     "forWho": "每天要看很多網站、想一頁看完的人",
+     "tryIt": "照 README 下載 docker compose 範本，再輸入 docker compose up -d 啟動",
+     "language": "Go",
+     "stars": 38882,
+     "gained": 140,
+     "since": "weekly"
+    },
+    {
+     "repo": "every-app/openhawk",
+     "does": "開源的網站流量與使用者行為分析服務，定位是更便宜、更好自架的 PostHog 替代品",
+     "forWho": "想自己掌握網站分析資料的站長",
+     "tryIt": "終端機輸入 npm install -g everyapp，再照 README 部署",
+     "language": "TypeScript",
+     "stars": 620,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "colombo-77/Trapman",
+     "does": "放在自己伺服器上的無底迷宮誘捕器，讓來亂掃的 AI 攻擊程式在假頁面裡打轉、浪費資源",
+     "forWho": "架網站、常被機器人亂掃的站長",
+     "tryIt": "下載專案後在資料夾裡輸入 docker compose up --build 啟動",
+     "warn": "要放在自己管理的伺服器，設定錯可能影響正常訪客",
+     "language": "JavaScript",
+     "stars": 714,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "Moh4696/300-free-resource-websites",
+     "does": "整理 300 個免費好用的網站，分成 19 類，每個都附一句誠實短評，從設計到學習都有",
+     "forWho": "想找免費好工具又怕踩雷的人",
+     "tryIt": "直接在 GitHub 頁面瀏覽清單，點有興趣的網站",
+     "language": "HTML",
+     "stars": 3046,
+     "gained": 514,
+     "since": "weekly"
+    },
+    {
+     "repo": "Snailclimb/JavaGuide",
+     "does": "從 Java 面試準備到後端與 AI 應用開發的完整中文學習指南，涵蓋資料庫、分散式和系統設計",
+     "forWho": "準備後端工程師面試的人",
+     "tryIt": "直接在 GitHub 頁面閱讀，或照 README 開啟線上閱讀網站",
+     "warn": "內容是簡體中文",
+     "language": "JavaScript",
+     "stars": 160082,
+     "gained": 173,
+     "since": "weekly"
+    },
+    {
+     "repo": "hmason/pretraining-handbook",
+     "does": "從零開始訓練大型語言模型的預訓練手冊，一步步說明資料、模型、訓練流程",
+     "forWho": "想真正搞懂 LLM 怎麼訓練出來的人",
+     "tryIt": "直接在 GitHub 頁面閱讀，範例程式照 README 的安裝說明",
+     "language": "Python",
+     "stars": 442,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "dxu/wobble-fx",
+     "does": "把遊戲裡的特效與機制拆解成互動教學，用 three.js 重做，可以邊玩邊看原理",
+     "forWho": "想學遊戲特效怎麼做的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明在本機打開範例",
+     "language": "JavaScript",
+     "stars": 405,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "usememos/memos",
+   "title": "Memos 不只是筆記：輕量自架備忘錄功能一次看",
+   "source": "cpolar内网穿透",
+   "yt": "JJCBz14jU_0"
+  },
+  {
+   "repo": "NVIDIA/SkillSpector",
+   "title": "實測 SkillSpector：你裝的 Claude 技能安全嗎（英文）",
+   "source": "Stef from Samayas",
+   "yt": "v6v3ZUX8rUM"
+  },
+  {
+   "repo": "heydamir/unslop",
+   "title": "用 unslop 把 AI 感很重的介面改到像設計師做的（英文）",
+   "source": "Yash Thakker",
+   "yt": "6uShRo3QLAo"
+  },
+  {
+   "repo": "glanceapp/glance",
+   "title": "Glance 儀表板：自架一頁看完所有資訊（英文）",
+   "source": "Barmine Tech",
+   "yt": "9QCdPP9rujc"
+  },
+  {
+   "repo": "DavidHDev/react-bits",
+   "title": "React Bits 一百多個動畫元件與背景特效展示（英文）",
+   "source": "jQueryScript",
+   "yt": "CbADLfqKaOM"
+  },
+  {
+   "repo": "OpenBoard-org/OpenBoard",
+   "title": "OpenBoard 電子白板新手入門：畫筆到頁面管理（英文）",
+   "source": "OSTechHelp",
+   "yt": "dRIco4NwgQ4"
+  },
+  {
+   "repo": "langchain4j/langchain4j",
+   "title": "微軟示範用 LangChain4j 在 Java 裡串大型語言模型（英文）",
+   "source": "Microsoft for Java Developers",
+   "yt": "x8kkjmCZTaw"
+  }
+ ]
+}
