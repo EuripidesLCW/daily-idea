@@ -1,0 +1,483 @@
+{
+ "date": "2027-01-01",
+ "generated": "2026-12-31T23:08:26.486Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "headroomlabs-ai/headroom",
+     "does": "把工具輸出、日誌、JSON 和 RAG 片段先壓縮再送進 LLM，讓 Claude Code 這類寫程式代理省下大量 token，答案維持不變",
+     "forWho": "AI 代理帳單太貴、常撞到上下文上限的開發者",
+     "tryIt": "終端機輸入 pip install headroom-ai；要當代理伺服器用就裝 headroom-ai[proxy] 再執行 headroom proxy --port 8787",
+     "language": "Python",
+     "stars": 82864,
+     "gained": 61,
+     "since": "daily"
+    },
+    {
+     "repo": "citrolabs/ego-lite",
+     "does": "專給 AI 代理用的瀏覽器，讓 Codex、Claude Code 直接沿用你已登入的瀏覽器狀態去跑網頁自動化，而且不搶你正在用的視窗",
+     "forWho": "想讓 AI 代理幫忙操作需要登入網站的人",
+     "tryIt": "到 GitHub 頁面下載 App 安裝，或終端機輸入 npx skills add citrolabs/ego-lite 加入技能",
+     "warn": "代理會用到你的登入狀態，等於能操作你的帳號，請只給信任的任務",
+     "language": "JavaScript",
+     "stars": 30780,
+     "gained": 178,
+     "since": "daily"
+    },
+    {
+     "repo": "luisMDev/game-mechanics-skill",
+     "does": "一包 Claude Code 技能，收錄 20 種讓遊戲變好玩的設計機制，做小遊戲時讓 AI 主動套用回饋、難度曲線等手法",
+     "forWho": "用 AI 做小遊戲、想讓作品更耐玩的人",
+     "tryIt": "終端機輸入 npx skills add luisMDev/game-mechanics-skill，之後在 Claude Code 請它設計遊戲",
+     "language": "",
+     "stars": 623,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Abomination81/magic-scraper",
+     "does": "在自己電腦跑的 Python 網頁擷取工具，可從網站、API 和文件抓出 JSON 或 CSV，中斷了還能接著抓，也能交給 AI 助理呼叫",
+     "forWho": "常需要把網頁資料整理成表格的人",
+     "tryIt": "下載原始碼後在資料夾內執行 python -m pip install .，詳細用法照 GitHub 頁面 README",
+     "warn": "仍是 v3 alpha 預覽版；抓取前請確認網站條款允許",
+     "language": "Python",
+     "stars": 656,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "SenmuuuuW/dsh-Grind",
+     "does": "DeepSeek Harness 的白板家教外掛：看不懂的地方圈起來就能問，聽完解說還會要你用自己的話講一遍確認真的懂",
+     "forWho": "用 AI 自學、怕自己只是看過不是真懂的人",
+     "tryIt": "到 GitHub Releases 下載 dsh-grind 的 .tgz 檔（不要解壓），再照 README 裝進 DSH",
+     "warn": "需要先裝好 DeepSeek Harness（DSH），介面以簡體中文為主",
+     "language": "TypeScript",
+     "stars": 815,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "OpenBMB/MiniCPM-o",
+     "does": "面壁智能開源的全模態模型，能同時看畫面、聽你說話、開口回答，對話中還能呼叫工具，也接受你中途插話",
+     "forWho": "想在自己電腦跑會看會聽會說的 AI 的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "模型很大，需要高記憶體或獨立顯示卡才跑得順",
+     "language": "Python",
+     "stars": 28024,
+     "gained": 208,
+     "since": "daily"
+    },
+    {
+     "repo": "MakazhanAlpamys/Soup",
+     "does": "只寫一個 YAML 設定檔就能微調大型語言模型，用分層串流的方式，4 GB 顯示卡的筆電也能訓練 8B 模型",
+     "forWho": "想用自己資料微調模型、但沒有高階顯卡的人",
+     "tryIt": "終端機輸入 pip install \"soup-cli[train]\"，再照 README 寫 YAML 開始訓練",
+     "warn": "需要 NVIDIA 顯示卡，訓練時間會比高階卡久很多",
+     "language": "Python",
+     "stars": 11497,
+     "gained": 36,
+     "since": "daily",
+     "demo": "T1LCErE943E"
+    },
+    {
+     "repo": "huggingface/speech-to-speech",
+     "does": "Hugging Face 的開源語音助理流程，把語音辨識、語言模型、語音合成串起來，裝好後對著麥克風講話就會回話",
+     "forWho": "想自己組一個本地語音助理的開發者",
+     "tryIt": "終端機輸入 pip install speech-to-speech 後啟動，第一次會下載模型，講完停頓一下就會回答",
+     "language": "Python",
+     "stars": 14367,
+     "gained": 214,
+     "since": "daily"
+    },
+    {
+     "repo": "alibaba/MNN",
+     "does": "阿里巴巴的輕量推論引擎，讓大型語言模型與影像 AI 在手機和小裝置上本機執行，也有現成的 Android 聊天 App",
+     "forWho": "想讓 AI 模型在手機或邊緣裝置離線跑的人",
+     "tryIt": "Android 使用者可照 README 下載 MNN Chat App 體驗；開發者照 GitHub 頁面 README 的編譯說明",
+     "language": "C++",
+     "stars": 16890,
+     "gained": 10,
+     "since": "daily"
+    },
+    {
+     "repo": "kantiai/kanti-tts",
+     "does": "只有 254 KB 的英文文字轉語音引擎，純 C99 寫成，可以塞進網頁、Node 或小型裝置裡離線發音",
+     "forWho": "需要輕量英文語音播報功能的開發者",
+     "tryIt": "Python 輸入 pip install kanti-tts；網頁或 Node 專案輸入 npm install kanti-tts",
+     "warn": "目前只支援英文",
+     "language": "C",
+     "stars": 415,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "ai-forever/Kandinsky3D",
+     "does": "把一張圖片轉成帶有 PBR 材質的 3D 模型，產出的物件可直接拿去 3D 軟體或遊戲引擎用",
+     "forWho": "想從概念圖快速做出 3D 物件的創作者",
+     "tryIt": "照 README 先安裝 torch 2.7.1，再執行 python -m pip install -r requirements.txt",
+     "warn": "需要支援 CUDA 的 NVIDIA 顯示卡",
+     "language": "Python",
+     "stars": 413,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "withastro/astro",
+     "does": "專為部落格、文件、作品集這類內容型網站設計的網頁框架，預設輸出幾乎不帶 JavaScript，網站開得很快",
+     "forWho": "想架快速部落格或文件網站的前端開發者",
+     "tryIt": "終端機輸入 npm install astro，或照 README 建立新專案",
+     "language": "TypeScript",
+     "stars": 65114,
+     "gained": 45,
+     "since": "daily"
+    },
+    {
+     "repo": "nocobase/nocobase",
+     "does": "開源的無程式碼平台，內建登入、權限、組織架構和簽核流程，用拖拉就能做出 CRM、內部管理系統，也能交給 AI 代理擴充",
+     "forWho": "要幫公司快速做內部系統的工程師或 IT 人員",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "TypeScript",
+     "stars": 25500,
+     "gained": 23,
+     "since": "daily"
+    },
+    {
+     "repo": "uiverse-io/galaxy",
+     "does": "社群貢獻的大型開源 UI 元件庫，按鈕、卡片、載入動畫等數千個元件，都有純 CSS 或 Tailwind 版本可直接複製",
+     "forWho": "想幫網頁加點漂亮元件又不想從頭寫的人",
+     "tryIt": "照 GitHub 頁面 README 的說明，挑喜歡的元件複製 HTML 與 CSS",
+     "language": "HTML",
+     "stars": 15840,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "debezium/debezium",
+     "does": "即時監聽資料庫的每一筆新增、修改、刪除，轉成事件串流送給其他系統，常用來同步資料或做即時報表",
+     "forWho": "要讓多個系統資料即時同步的後端工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "屬於企業級基礎設施，通常要搭配 Kafka 與 Docker",
+     "language": "Java",
+     "stars": 13466,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "cloudflare/kitesurf",
+     "does": "Cloudflare 的實驗性瀏覽器引擎，直接在 Cloudflare Workers 上跑，可在雲端解析與渲染網頁",
+     "forWho": "對瀏覽器引擎或邊緣運算有興趣的工程師",
+     "tryIt": "照 README 用 npm install --global pnpm@9.15.4 再 pnpm install --frozen-lockfile，接著以 Bazel 編譯",
+     "warn": "實驗性專案，編譯環境需求多，不適合正式使用",
+     "language": "TypeScript",
+     "stars": 3375,
+     "gained": 172,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "schlagmichdoch/PairDrop",
+     "does": "打開網頁就能在 iPhone、Android、Windows、Mac 之間互傳檔案，像跨平台的 AirDrop，不用裝軟體也不用註冊",
+     "forWho": "家裡手機電腦品牌不同、常要互傳照片的人",
+     "tryIt": "兩台裝置在同一個網路下打開 PairDrop 網頁，點對方的圖示選檔案，對方按接受就開始傳",
+     "language": "JavaScript",
+     "stars": 12148,
+     "gained": 9,
+     "since": "daily"
+    },
+    {
+     "repo": "p0deje/Maccy",
+     "does": "Mac 的輕量剪貼簿管理工具，記住你複製過的每一筆文字和圖片，按快捷鍵就能搜尋、貼上以前複製的內容",
+     "forWho": "每天大量複製貼上的 Mac 使用者",
+     "tryIt": "到 GitHub Releases 下載最新版，或終端機輸入 brew install maccy",
+     "warn": "只支援 macOS",
+     "language": "Swift",
+     "stars": 22844,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "laogou717/dogsc",
+     "does": "Mac 截圖與錄影工具，截完可以直接加框線、箭頭、文字做簡單編輯，操作流暢",
+     "forWho": "常要截圖做說明或回報問題的 Mac 使用者",
+     "tryIt": "到 GitHub Releases 下載 .dmg 檔，打開後把 DogSC 拖進「應用程式」",
+     "warn": "只支援 macOS，介面以簡體中文為主",
+     "language": "Swift",
+     "stars": 1353,
+     "gained": 38,
+     "since": "daily"
+    },
+    {
+     "repo": "storytold/gridcraft",
+     "does": "用 Rust 從頭寫的開源試算表軟體，有 macOS、Windows、Linux 版，也有網頁版可直接開啟和儲存試算表檔",
+     "forWho": "想找免費輕量試算表替代品的人",
+     "tryIt": "到 GitHub Releases 的 latest release 下載對應系統的版本",
+     "language": "Rust",
+     "stars": 8528,
+     "gained": 34,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "nexu-io/openmotion",
+     "does": "開源的動態影片工作室：丟一支參考影片，就能套用你的品牌色與字型做成可編輯的動態圖像，輸出 YouTube、Reels 等格式",
+     "forWho": "要大量做短影音或品牌動畫的創作者",
+     "tryIt": "到 GitHub Releases 下載 macOS 的 .dmg 或 Windows 的安裝檔",
+     "warn": "AI 功能需要搭配 Claude Code、Codex 等代理或 API",
+     "language": "TypeScript",
+     "stars": 21872,
+     "gained": 105,
+     "since": "daily"
+    },
+    {
+     "repo": "palmier-io/palmier-pro",
+     "does": "為 AI 設計的 Mac 剪片軟體，可讓 Claude Code 或 Codex 透過 MCP 直接幫你剪輯時間軸",
+     "forWho": "想用對話方式讓 AI 協助剪片的 Mac 使用者",
+     "tryIt": "下載安裝後，終端機輸入 claude mcp add --transport http palmier-pro http://127.0.0.1:19789/mcp",
+     "warn": "只支援 macOS；v0.7.6 之後的版本改為非開源",
+     "language": "Swift",
+     "stars": 14966,
+     "gained": 82,
+     "since": "weekly"
+    },
+    {
+     "repo": "MengTo/fil",
+     "does": "在自己電腦跑的創作畫布，用你自己的 API 金鑰呼叫各家 AI 模型做圖片、影片、3D、程式和音訊，還能手動改版面",
+     "forWho": "想把各種 AI 生成工具集中在一處的設計師",
+     "tryIt": "下載原始碼後執行 npm install，再照 README 啟動；也可用 claude mcp add 接上 Claude Code",
+     "warn": "需要自備各 AI 服務的 API 金鑰，會依用量付費",
+     "language": "JavaScript",
+     "stars": 406,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "lukaizj/prompt-gallery",
+     "does": "收錄兩萬七千多條 AI 繪圖提示詞的線上畫廊，每條都附實際生成圖，分 14 大類可搜尋，不用登入",
+     "forWho": "想找 AI 繪圖靈感或學寫提示詞的人",
+     "tryIt": "直接打開 GitHub 頁面上的線上畫廊搜尋；要原圖可到 GitHub Releases 下載",
+     "language": "JavaScript",
+     "stars": 679,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "gokayfem/conceptual-smooth-rigging",
+     "does": "Blender 角色綁骨的 AI 技能與工作流程，附變形檢查方法和一個獸人跑酷的完整範例場景",
+     "forWho": "用 Blender 做角色動畫、想讓 AI 幫忙綁骨的人",
+     "tryIt": "終端機輸入 npx skills add gokayfem/conceptual-smooth-rigging，或到 Releases 下載技能 ZIP",
+     "warn": "需要會基本的 Blender 操作",
+     "language": "Python",
+     "stars": 391,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "手機 App",
+   "items": [
+    {
+     "repo": "organicmaps/organicmaps",
+     "does": "免費的離線地圖 App，用 OpenStreetMap 資料，先下載地區地圖，沒訊號也能導航、找步道，沒有廣告也不追蹤",
+     "forWho": "愛爬山、騎車、出國怕沒網路的人",
+     "tryIt": "到 App Store 或 Google Play 搜尋 Organic Maps 安裝，打開後先下載要去的地區地圖",
+     "language": "C++",
+     "stars": 16541,
+     "gained": 114,
+     "since": "weekly"
+    },
+    {
+     "repo": "shibten/SOLBE",
+     "does": "iPhone 拍照後製 App，把照片套上底片色調，還能模擬哈蘇等鏡頭的淺景深散景",
+     "forWho": "喜歡底片感與散景效果的 iPhone 攝影玩家",
+     "tryIt": "到 GitHub Releases 下載 IPA，用 AltStore 側載安裝",
+     "warn": "需 iOS 26 以上，要用 AltStore 側載，不在 App Store 上架",
+     "language": "Swift",
+     "stars": 582,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "hypery11/muse-gadget-everywhere",
+     "does": "把家裡閒置的 Android 手機、平板或電視變成 Meta 助理 Muse 的周邊，可當鬧鐘、顯示資訊卡、來電響鈴",
+     "forWho": "有用 Meta Muse、又有舊 Android 裝置的人",
+     "tryIt": "到 GitHub Releases 下載 APK，在手機上打開並允許安裝；需 Android 7.0 以上",
+     "warn": "非官方社群專案，仍是 beta 版",
+     "language": "Kotlin",
+     "stars": 167,
+     "gained": 5,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "louislam/uptime-kuma",
+     "does": "自己架的網站監控面板，定時檢查網站、伺服器、連接埠是否正常，掛掉就透過 LINE、Telegram 等通知你",
+     "forWho": "有自己網站或家用伺服器、想第一時間知道當機的人",
+     "tryIt": "裝好 Docker 後，照 README 下載 compose.yaml 並執行 docker compose up -d，再開 3001 埠的網頁",
+     "language": "JavaScript",
+     "stars": 96135,
+     "gained": 56,
+     "since": "daily"
+    },
+    {
+     "repo": "google/osv-scanner",
+     "does": "Google 的弱點掃描工具，檢查你專案用到的套件有沒有已知漏洞，也能下載資料庫離線掃描",
+     "forWho": "想定期檢查自己專案套件安全的開發者",
+     "tryIt": "到 GitHub Releases 下載對應系統的執行檔，或用 go install 安裝（指令見 README）",
+     "language": "Go",
+     "stars": 12332,
+     "gained": 310,
+     "since": "daily"
+    },
+    {
+     "repo": "gogs/gogs",
+     "does": "超輕量的自架 Git 服務，像自己的小型 GitHub，有網頁介面、Wiki 和 Releases，舊電腦或樹莓派也跑得動",
+     "forWho": "想把程式碼放在自己主機上的個人或小團隊",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Go",
+     "stars": 48102,
+     "gained": 7,
+     "since": "daily"
+    },
+    {
+     "repo": "Gamer92000/echo-dot-assist",
+     "does": "把舊款 Amazon Echo 音箱改成 Home Assistant 的本地語音裝置，保留原本的麥克風與喚醒詞，資料不上雲",
+     "forWho": "有舊 Echo 音箱、在用 Home Assistant 的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "會清除原本系統、可能需要接線或焊接，只支援 Echo Dot 2、3 與 Echo 2",
+     "language": "C",
+     "stars": 4824,
+     "gained": 1662,
+     "since": "weekly"
+    },
+    {
+     "repo": "jomjol/AI-on-the-edge-device",
+     "does": "用一片便宜的 ESP32 相機板對準家裡的水錶、電錶、瓦斯錶，靠 AI 辨識數字，把舊錶變成能上網記錄的智慧錶",
+     "forWho": "想追蹤家裡水電用量、喜歡動手做的人",
+     "tryIt": "到 GitHub Releases 下載最新韌體，照 README 燒進 ESP32-CAM",
+     "warn": "需要自備 ESP32-CAM 硬體並會基本燒錄",
+     "language": "C++",
+     "stars": 9142,
+     "gained": 10,
+     "since": "daily"
+    },
+    {
+     "repo": "Akkudoktor-EOS/EOS",
+     "does": "家用能源最佳化系統，依用電預測調度電池、熱泵和家電的用電時段，盡量省電費",
+     "forWho": "家裡有太陽能、儲能電池或熱泵的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "warn": "主要針對歐洲電價與設備設計",
+     "language": "Python",
+     "stars": 2063,
+     "gained": 15,
+     "since": "daily"
+    }
+   ]
+  },
+  {
+   "name": "學習資源",
+   "items": [
+    {
+     "repo": "PKUanonym/REKCARC-TSC-UHT",
+     "does": "清華大學資工系學長姐整理的課程攻略，包含各科筆記、作業、考古題和修課心得",
+     "forWho": "自學資工課程或準備相關考試的學生",
+     "tryIt": "直接在 GitHub 瀏覽資料夾；只要單一資料夾可照 README 用 DownGit 下載",
+     "warn": "內容為簡體中文",
+     "language": "HTML",
+     "stars": 38243,
+     "gained": 23,
+     "since": "daily"
+    },
+    {
+     "repo": "jotage0410/genealogia-brasil",
+     "does": "教你查巴西家族史的方法整理，列出各地檔案館、教會紀錄和查詢步驟，還能把連結丟給 Claude 一起對話研究",
+     "forWho": "有巴西家族淵源、想追溯祖先的人",
+     "tryIt": "直接在 GitHub 頁面閱讀，或把專案連結貼給 Claude 開始提問",
+     "warn": "內容為葡萄牙文",
+     "language": "Python",
+     "stars": 595,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "toyxyz/Anime-Character-AI-Guide",
+     "does": "3D 動漫角色建模指南，附臉部擬合工具組，讓 AI 代理照步驟幫你建出動漫風格角色",
+     "forWho": "想學 3D 動漫角色建模的創作者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "HTML",
+     "stars": 563,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "schlagmichdoch/PairDrop",
+   "title": "不用裝軟體也不用帳號，一分鐘看 PairDrop 跨平台傳檔",
+   "source": "台中Tom",
+   "yt": "JRWwIJ2ESlE"
+  },
+  {
+   "repo": "p0deje/Maccy",
+   "title": "複製過的東西全都找得回來：Mac 剪貼簿神器實測",
+   "source": "傑森 非線性 Jason Nonlinear",
+   "yt": "8BdQSlwGVOU"
+  },
+  {
+   "repo": "louislam/uptime-kuma",
+   "title": "用 Docker 架起 Uptime Kuma，網站掛掉馬上知道",
+   "source": "天要下雨",
+   "yt": "AxqSP6YP8BU"
+  },
+  {
+   "repo": "nocobase/nocobase",
+   "title": "三分鐘看懂 NocoBase：拖拉就能做出公司內部系統",
+   "source": "NocoBase",
+   "yt": "E47R1C3_Wfc"
+  },
+  {
+   "repo": "OpenBMB/MiniCPM-o",
+   "title": "邊看邊聊還能用工具：MiniCPM-o 5.5 實測與硬體門檻",
+   "source": "好家伙",
+   "yt": "orGkqSHMh28"
+  },
+  {
+   "repo": "withastro/astro",
+   "title": "為什麼選 Astro？從安裝開始的入門課第一集（英文）",
+   "source": "Net Ninja",
+   "yt": "CF3drb6H3Yw"
+  },
+  {
+   "repo": "gogs/gogs",
+   "title": "在 VPS 上幾分鐘架好自己的 Git 服務（Gogs）",
+   "source": "代码真香",
+   "yt": "IN8q1wzYpxY"
+  }
+ ]
+}
