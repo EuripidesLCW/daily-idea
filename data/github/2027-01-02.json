@@ -1,0 +1,356 @@
+{
+ "date": "2027-01-02",
+ "generated": "2027-01-01T23:08:41.819Z",
+ "groups": [
+  {
+   "name": "AI 助理與 Claude 工具",
+   "items": [
+    {
+     "repo": "NVIDIA/SkillEvaluator",
+     "does": "替 AI 代理的技能與外掛打分數：檢查品質、掃描資安風險、找出功能重疊的技能，還能實際跑代理看技能有沒有讓它變好",
+     "forWho": "自己寫 Claude Code 或 Codex 技能、想知道好不好用的人",
+     "tryIt": "終端機輸入 pip install skillevaluator，或用 uv tool install --python 3.13 skillevaluator 安裝",
+     "warn": "實測代理行為時會呼叫 AI 模型，可能需要 API 金鑰與費用",
+     "language": "Python",
+     "stars": 5824,
+     "gained": 153,
+     "since": "daily"
+    },
+    {
+     "repo": "zhayujie/CowAgent",
+     "does": "開源的個人 AI 助理，能規劃任務、呼叫工具與技能，會記住對話與知識，可接多種模型，也能接到聊天軟體裡用",
+     "forWho": "想架一個自己專屬 AI 助理的人",
+     "tryIt": "終端機執行 README 的一行安裝指令（bash 加 curl 下載 run.sh），或下載 docker-compose.yml 後 docker compose up -d",
+     "warn": "需要自備 AI 模型的 API 金鑰；接上聊天帳號後會代你收發訊息",
+     "language": "Python",
+     "stars": 48672,
+     "gained": 35,
+     "since": "daily"
+    },
+    {
+     "repo": "yasirnoori/unslop-dashboard",
+     "does": "一個 Claude 技能，把 AI 隨手生成、看起來很陽春的儀表板，重新整理成像設計師做過的版面",
+     "forWho": "用 AI 做後台或數據儀表板、嫌畫面醜的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，把技能加進 Claude Code",
+     "warn": "新專案，說明還不多",
+     "language": "CSS",
+     "stars": 1075,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "rileycx/better-microcopy",
+     "does": "讓寫程式的 AI 代理寫出更清楚的按鈕文字、對話框與錯誤訊息，不再出現「發生錯誤，請稍後再試」這種話",
+     "forWho": "做網站或 App、常讓 AI 幫忙寫介面文字的人",
+     "tryIt": "終端機輸入 npx skills add rileycx/better-microcopy",
+     "language": "Python",
+     "stars": 380,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "lusor-ai/phone-cli",
+     "does": "用指令列或 MCP 操控真的 iPhone 和 Android 手機：點擊、截圖、開 App，讓 AI 代理幫你測試手機 App",
+     "forWho": "開發手機 App、想讓 AI 自動測試畫面的人",
+     "tryIt": "終端機輸入 npm install -g phone-cli，或不安裝直接 npx -y phone-cli devices 列出手機",
+     "warn": "iPhone 需 iOS 27 以上；AI 會直接操作你的手機",
+     "language": "Rust",
+     "stars": 700,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "AI 模型與研究",
+   "items": [
+    {
+     "repo": "stanfordnlp/dspy",
+     "does": "史丹佛出的框架，用寫程式的方式組合語言模型，讓它自動幫你調整提示詞，不用一直手改 prompt",
+     "forWho": "會寫 Python、在做 AI 應用想讓效果更穩的人",
+     "tryIt": "終端機輸入 pip install dspy",
+     "warn": "需要接一個語言模型（API 金鑰或本機模型）",
+     "language": "Python",
+     "stars": 40092,
+     "gained": 34,
+     "since": "daily"
+    },
+    {
+     "repo": "OHF-Voice/piper1-gpl",
+     "does": "快速的本機文字轉語音引擎，不用連網就能把文字唸出來，樹莓派這種小電腦也跑得動，常用在智慧家庭",
+     "forWho": "想在自己電腦或樹莓派上做語音播報的人",
+     "tryIt": "終端機輸入 pip install piper-tts，再下載想要的語音模型",
+     "language": "C++",
+     "stars": 6875,
+     "gained": 18,
+     "since": "daily"
+    },
+    {
+     "repo": "mw00/MayaEngine",
+     "does": "在你現有的 NVIDIA、AMD 或 Intel 顯示卡上本機跑大型語言模型，有模型頁面可以下載、載入、刪除模型",
+     "forWho": "想在自己電腦離線跑 AI 聊天模型的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 的 MayaEngine-Setup-2.0.0-win-x64.exe，或 Linux 的 .sh 安裝檔",
+     "warn": "需要有一定記憶體的獨立顯示卡",
+     "language": "C++",
+     "stars": 4636,
+     "gained": 14,
+     "since": "daily"
+    },
+    {
+     "repo": "di404/lvdou-tts",
+     "does": "「綠豆 TTS」：只有 89 KB 的中文語音合成模型，可以直接在瀏覽器裡離線把中文唸出來",
+     "forWho": "想研究超小型中文語音合成的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明；訓練環境用 uv 建 Python 3.12 虛擬環境再裝 torch 等套件",
+     "warn": "新專案；目前以簡體中文為主",
+     "language": "Python",
+     "stars": 458,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "Accio-org/SkyCUA",
+     "does": "讓 AI 即時操作電腦畫面的研究專案，簡單動作馬上做，遇到難題才停下來思考，追求又快又準",
+     "forWho": "研究 AI 自動操作電腦的人",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明，用 uv 建 Python 3.12 環境並安裝 requirements-vllm.txt",
+     "warn": "需要能跑 vLLM 的獨立顯示卡；偏研究用途",
+     "language": "Python",
+     "stars": 965,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "開發者工具",
+   "items": [
+    {
+     "repo": "antithesishq/bombadil",
+     "does": "替網頁和終端機介面做「性質測試」：自動亂點各種操作組合，找出你沒想到的會壞掉的情況",
+     "forWho": "做網頁前端、想抓出隱藏 bug 的工程師",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Rust",
+     "stars": 4928,
+     "gained": 62,
+     "since": "daily"
+    },
+    {
+     "repo": "sunmodza/picgrep",
+     "does": "像 grep 一樣搜尋電腦裡的圖片：用物體、版面、圖中文字（OCR）或一句描述找到想要的照片",
+     "forWho": "電腦裡截圖和照片太多、常找不到的人",
+     "tryIt": "macOS 用 brew install sunmodza/picgrep/picgrep，或執行 README 的 install.sh 安裝腳本",
+     "warn": "新專案；在終端機使用",
+     "language": "Rust",
+     "stars": 419,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "dimforge/rapier",
+     "does": "高效能的 2D 與 3D 物理引擎，處理碰撞、重力、關節，Rust 寫的，也能在網頁 JavaScript 裡用",
+     "forWho": "做遊戲或物理模擬的開發者",
+     "tryIt": "照 GitHub 頁面 README 的安裝說明",
+     "language": "Rust",
+     "stars": 6727,
+     "gained": 204,
+     "since": "weekly"
+    }
+   ]
+  },
+  {
+   "name": "直接能用的軟體",
+   "items": [
+    {
+     "repo": "s1dashu/quiet-md",
+     "does": "輕巧快速的本機筆記軟體，筆記就是你電腦裡的一般檔案，不用帳號，也能讓 AI 代理一起讀寫",
+     "forWho": "想要簡單、不綁雲端的筆記軟體的人",
+     "tryIt": "到 GitHub 頁面的 Download 下載 macOS、Windows 或 Linux 版",
+     "language": "Rust",
+     "stars": 5427,
+     "gained": 190,
+     "since": "daily"
+    },
+    {
+     "repo": "eythaann/Seelen-UI",
+     "does": "把 Windows 10／11 桌面整個改造：加上 Dock、頂部工具列、視窗自動排列與各種主題",
+     "forWho": "想讓 Windows 桌面更好看、更好用的人",
+     "tryIt": "到 Microsoft Store 搜尋 Seelen UI 安裝，或用 winget 安裝",
+     "warn": "只支援 Windows；會改變桌面操作方式",
+     "language": "Rust",
+     "stars": 19428,
+     "gained": 259,
+     "since": "weekly"
+    },
+    {
+     "repo": "iagoesteevezz/toysRust",
+     "does": "用 Rust 寫的 PowerToys 替代品，把 42 個 Windows 小工具（如視窗排版、取色等）塞進一個很小的程式",
+     "forWho": "喜歡 PowerToys 但嫌它吃資源的 Windows 使用者",
+     "tryIt": "到 GitHub Releases 下載 toysrust-x64.exe（ARM 電腦選 arm64）後執行",
+     "warn": "新專案；開啟時 Windows 可能跳出安全警告，請只從官方 Releases 下載",
+     "language": "Rust",
+     "stars": 995,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "影音與創作",
+   "items": [
+    {
+     "repo": "lucide-icons/lucide",
+     "does": "2000 多個風格一致的開源向量圖示，網頁、App、簡報、印刷品都能免費使用",
+     "forWho": "做網站、App 或簡報需要圖示的人",
+     "tryIt": "到 Figma 社群安裝 Lucide Icons 外掛，或照 README 安裝對應的程式套件",
+     "language": "TypeScript",
+     "stars": 26943,
+     "gained": 27,
+     "since": "daily"
+    },
+    {
+     "repo": "paper-design/shaders",
+     "does": "一組不需要其他套件的網頁動態背景特效（漸層、流體、顆粒等），可以用 npm 安裝或在 Paper 設計工具裡調",
+     "forWho": "想讓網頁背景更有質感的前端與設計師",
+     "tryIt": "終端機輸入 npm i @paper-design/shaders 或 React 版 npm i @paper-design/shaders-react",
+     "language": "TypeScript",
+     "stars": 4380,
+     "gained": 17,
+     "since": "daily"
+    },
+    {
+     "repo": "dgreenheck/ez-tree",
+     "does": "用 Three.js 程式自動長出一棵樹：調整樹幹、枝葉、季節等參數，就能做出各種 3D 樹模型",
+     "forWho": "做 3D 網頁、遊戲場景的人",
+     "tryIt": "終端機輸入 npm i @dgreenheck/ez-tree，或下載專案後用 docker compose up -d 開啟編輯器",
+     "language": "JavaScript",
+     "stars": 2007,
+     "gained": 38,
+     "since": "daily"
+    },
+    {
+     "repo": "PavelDoGreat/WebGL-Fluid-Simulation",
+     "does": "在瀏覽器裡玩流體模擬，用手指或滑鼠一劃就噴出彩色煙霧，手機也能玩",
+     "forWho": "想看酷炫視覺效果或學 WebGL 的人",
+     "tryIt": "照 GitHub 頁面 README 的連結打開網頁版直接玩",
+     "language": "JavaScript",
+     "stars": 17177,
+     "gained": 40,
+     "since": "daily"
+    },
+    {
+     "repo": "colmap/colmap",
+     "does": "把一堆從不同角度拍的照片，重建成 3D 點雲與模型，是攝影測量和 3D 掃描常用的開源工具",
+     "forWho": "想用手機照片做 3D 模型的人",
+     "tryIt": "到 GitHub Releases 下載 Windows 版執行檔",
+     "warn": "密集重建最好有 NVIDIA 顯示卡",
+     "language": "C++",
+     "stars": 13602,
+     "gained": 3,
+     "since": "daily"
+    },
+    {
+     "repo": "marcohildebrandmh-ops/booca-all-sports",
+     "does": "免費的 3D 人體動作圖鑑：414 種運動、1928 個動作，在瀏覽器看每個動作用到哪些肌肉",
+     "forWho": "做動畫、遊戲或想了解運動時肌肉怎麼用的人",
+     "tryIt": "下載專案 ZIP，把 app 資料夾上傳到任何靜態網頁空間後打開",
+     "warn": "肌肉數值多為計算結果，不是醫療或訓練建議",
+     "language": "JavaScript",
+     "stars": 505,
+     "gained": 0,
+     "since": "new"
+    }
+   ]
+  },
+  {
+   "name": "自架與資安",
+   "items": [
+    {
+     "repo": "rcourtman/Pulse",
+     "does": "自架的即時監控面板，一頁看 Proxmox、Docker、Kubernetes、TrueNAS 狀態，備份失敗或硬碟滿了會通知你",
+     "forWho": "家裡或公司有自架伺服器的人",
+     "tryIt": "用 docker run 或 Docker Compose 跑一個容器，開 7655 埠就能用",
+     "language": "Go",
+     "stars": 7440,
+     "gained": 4,
+     "since": "daily"
+    },
+    {
+     "repo": "gorhill/uBlock",
+     "does": "uBlock Origin：輕巧的瀏覽器廣告與追蹤器封鎖外掛，擋掉惡意腳本，也能自己點選要隱藏的網頁元素",
+     "forWho": "想讓網頁乾淨、減少被追蹤的人",
+     "tryIt": "在 Firefox 附加元件商店安裝，或到 GitHub Releases 下載",
+     "warn": "Chrome 新版已限制，Chromium 上要手動安裝",
+     "language": "JavaScript",
+     "stars": 70735,
+     "gained": 31,
+     "since": "daily"
+    },
+    {
+     "repo": "ogentoai/bloodstat",
+     "does": "PostHog 網站分析的自架替代品，只有一個 2 MB 的程式，原本的 PostHog SDK 改兩行就能接上",
+     "forWho": "想自己保管網站訪客數據的網站主",
+     "tryIt": "終端機執行 README 的 install.sh 安裝腳本（curl 下載後用 sh 執行）",
+     "warn": "新專案",
+     "language": "JavaScript",
+     "stars": 428,
+     "gained": 0,
+     "since": "new"
+    },
+    {
+     "repo": "KeygraphHQ/shannon",
+     "does": "AI 滲透測試員：讀你的網站原始碼，找出可能的攻擊路徑，再實際打一次證明漏洞存在，上線前先補洞",
+     "forWho": "要在上線前檢查自家網站與 API 安全的開發團隊",
+     "tryIt": "終端機輸入 npx @keygraph/shannon@latest setup，再用 start 對測試環境執行",
+     "warn": "會真的攻擊目標，只能用在自己的測試環境；需 AI API 金鑰",
+     "language": "TypeScript",
+     "stars": 56426,
+     "gained": 450,
+     "since": "daily"
+    }
+   ]
+  }
+ ],
+ "videos": [
+  {
+   "repo": "colmap/colmap",
+   "title": "用 COLMAP 把照片變成 3D 模型，再用 MeshLab 修點雲",
+   "source": "各申機械設計工作室",
+   "yt": "dV5Dt5H-7_M"
+  },
+  {
+   "repo": "eythaann/Seelen-UI",
+   "title": "Seelen UI 完整安裝與設定：把 Windows 11 桌面大改造（英文）",
+   "source": "Techy Druid",
+   "yt": "gjuBB7-M_vE"
+  },
+  {
+   "repo": "KeygraphHQ/shannon",
+   "title": "官方介紹 Shannon：全自動 AI 滲透測試怎麼找漏洞（英文）",
+   "source": "Keygraph",
+   "yt": "keGiVN889AM"
+  },
+  {
+   "repo": "stanfordnlp/dspy",
+   "title": "DSPy 入門：用 Python 組出 AI 代理，不再手調提示詞（英文）",
+   "source": "Maxime Rivest",
+   "yt": "fXjCleTYUm8"
+  },
+  {
+   "repo": "rcourtman/Pulse",
+   "title": "免費的 Proxmox 監控面板 Pulse 實際安裝與畫面導覽（英文）",
+   "source": "VirtualizationHowto",
+   "yt": "TLuhw_ixbkc"
+  },
+  {
+   "repo": "zhayujie/CowAgent",
+   "title": "零成本部署 CowAgent：把 AI 助理接進聊天軟體的完整教學",
+   "source": "三十槽",
+   "yt": "_zyrKM9aq6I"
+  },
+  {
+   "repo": "dimforge/rapier",
+   "title": "用 rapier.js 幫 Three.js 場景快速加上物理效果（英文）",
+   "source": "The Shujaa",
+   "yt": "4Ly4_-KRNiQ"
+  }
+ ]
+}
